@@ -1,0 +1,51 @@
+# ==========================================
+# Tasks e anotações individuais de trabalho
+# ==========================================
+tasks/
+KELVIN_TASKS.md
+*tasks*.md
+task-*.md
+
+# ==========================================
+# Ambientes virtuais e dependências
+# ==========================================
+.venv/
+venv/
+env/
+ENV/
+
+# ==========================================
+# Bytecode, caches e qualidade de código
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# ==========================================
+# Logs, documentos e arquivos temporários
+# ==========================================
+*.log
+*.tmp
+*.docx
+~$*.docx
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ==========================================
+# Variáveis de ambiente e segredos
+# ==========================================
+.env
+*.env
+
+# ==========================================
+# Anexos binários pesados do espelho CVM
+# ==========================================
+docs/**/anexos/
