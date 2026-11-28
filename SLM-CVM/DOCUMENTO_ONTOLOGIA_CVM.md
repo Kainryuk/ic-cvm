@@ -21,17 +21,17 @@ Esta ontologia define um **vocabulário controlado (taxonomia)** e um **modelo f
 Hierarquia baseada nas categorias oficiais coletadas do portal da CVM:
 
 1. **Norma Vinculante / Regulamentar**
-   * **Resolução CVM** (`resolucoes` — 292 arquivos no espelho bruto; 253 limpos em `data_lake/processed/`): principal ato normativo vigente pós-Decreto nº 10.139/2019 (consolidação normativa).
-   * **Instrução CVM** (`instrucoes` — 661 arquivos): atos normativos históricos anteriores às Resoluções (muitas revogadas ou consolidadas por Resoluções).
-   * **Deliberação CVM** (`deliberacoes` — 922 arquivos): decisões do Colegiado, aprovações de pronunciamentos contábeis (CPC) e atos específicos.
+   * **Resolução CVM** (`resolucoes` — 292 arquivos `.md` no espelho bruto; 253 limpos em `data_lake/processed/`): principal ato normativo vigente pós-Decreto nº 10.139/2019 (consolidação normativa).
+   * **Instrução CVM** (`instrucoes` — 661 arquivos `.md`): atos normativos históricos anteriores às Resoluções (muitas revogadas ou consolidadas por Resoluções).
+   * **Deliberação CVM** (`deliberacoes` — 922 arquivos `.md`): decisões do Colegiado, aprovações de pronunciamentos contábeis (CPC) e atos específicos.
 2. **Ato Orientador / Interpretativo**
-   * **Ofício Circular** (`oficios-circulares` — 600 arquivos): orientações anuais ou temáticas das áreas técnicas (SEP, SIN, SSE, SMI, SNC, SRE) sobre procedimentos e prazos.
-   * **Parecer de Orientação** (`pareceres-orientacao` — 87 arquivos): interpretação oficial da CVM sobre dispositivos legais e regulamentares.
-   * **Nota Explicativa** (`notas-explicativas` — 83 arquivos): justificativa técnica e contextualização de normas editadas.
+   * **Ofício Circular** (`oficios-circulares` — 600 arquivos `.md`): orientações anuais ou temáticas das áreas técnicas (SEP, SIN, SSE, SMI, SNC, SRE) sobre procedimentos e prazos.
+   * **Parecer de Orientação** (`pareceres-orientacao` — 87 arquivos `.md`): interpretação oficial da CVM sobre dispositivos legais e regulamentares.
+   * **Nota Explicativa** (`notas-explicativas` — 83 arquivos `.md`): justificativa técnica e contextualização de normas editadas.
 3. **Ato Administrativo / Consulta**
-   * **Portaria** (`portarias` — 69 arquivos): atos administrativos e delegações internas.
-   * **Audiência Pública / Consulta** (`audiencias-publicas` — 12 arquivos): minutas normativas submetidas a comentários do mercado.
-   * **Documentos Institucionais `gov.br`** (`gov-br` — 5 arquivos): páginas temáticas de Revisão e Consolidação, Custo de Observância e Sandbox Regulatório.
+   * **Portaria** (`portarias` — 69 arquivos `.md`): atos administrativos e delegações internas.
+   * **Audiência Pública / Consulta** (`audiencias-publicas` — 12 arquivos `.md`): minutas normativas submetidas a comentários do mercado.
+   * **Documentos Institucionais `gov.br`** (`gov-br` — 5 arquivos `.md`): páginas temáticas de Revisão e Consolidação, Custo de Observância e Sandbox Regulatório.
 
 ### Ciclo de Vida da Norma (`StatusNorma`)
 * `Vigente`: norma em pleno vigor.
@@ -54,7 +54,9 @@ Padronização dos sujeitos encontrados nas 253 Resoluções (normalizando varia
 | **Intermediário e Distribuidor** | Corretora, DTVM, Banco de investimento, Agente autônomo / Assessor de investimento | `Intermediários`, `Assessores de Investimento` |
 | **Infraestrutura de Mercado** | Bolsa de valores, Mercado de balcão organizado, Depositária central, Câmara de compensação | `Mercados Organizados`, `Entidades administradoras` |
 | **Prestador de Serviço Regulado** | Auditor independente, Agência de classificação de risco de crédito, Consultor de valores mobiliários, Escriturador, Custodiante | `Agências de rating`, `Auditores` |
-| **Público Geral / Regulador** | Investidores, Colegiado da CVM, Áreas técnicas da CVM | `Participantes do mercado de valores mobiliários` |
+| **Público Geral / Investidores** | Investidores em geral, Investidores não residentes, Investidores qualificados/profissionais | `Participantes do mercado de valores mobiliários`, `Investidores` |
+
+*(Nota: Colegiado e áreas técnicas da CVM atuam como entidade emissora/fiscalizadora — `ORGAO / AREA TECNICA` na Seção 6 — e não como participantes regulados.)*
 
 ---
 
@@ -62,13 +64,14 @@ Padronização dos sujeitos encontrados nas 253 Resoluções (normalizando varia
 
 Baseada nas etiquetas oficiais presentes no índice das Resoluções (`_indice_assuntos.json`):
 
-* **Normas Contábeis e Auditoria** (98 ocorrências — maior volume das Resoluções, incluindo aprovações de CPCs)
-* **Companhias e Governança** (`Companhia`, `Companhias Securitizadoras`)
-* **Ofertas Públicas** (`Ofertas Publicas`)
+* **Normas Contábeis e Auditoria** (`Normas Contabeis` — 98 ocorrências, maior volume das Resoluções, incluindo aprovações de CPCs; `Auditor Independente`)
+* **Companhias e Governança** (`Companhia`, `Companhias Securitizadoras`, `Companhias Incentivadas`)
+* **Ofertas Públicas e BDR** (`Ofertas Publicas`, `BDR`)
 * **Fundos e Gestão de Recursos** (`Fundos de Investimento`, `Administradores de Carteiras`, `Clubes de Investimento`)
-* **Mercados e Infraestrutura** (`Mercados Organizados`, `Infraestrutura do Mercado`, `Intermediários`, `Assessores de Investimento`)
-* **Processo Sancionador e Taxas** (`Ritos Processuais`, `Ritos CVM`, `Taxas/Débitos/Restituições`)
-* **Cadastro e Agentes Auxiliares** (`Cadastro de Participantes Regulados`, `Agências de Classificação de Risco de Crédito`)
+* **Mercados, Infraestrutura e Intermediários** (`Mercados Organizados`, `Infraestrutura do Mercado`, `Intermediários`, `Assessores de Investimento`, `Portabilidade`, `Suitability`)
+* **Conduta, PLD e Atendimento** (`PLD/FTP`, `Ouvidoria`, `Sandbox Regulatório`)
+* **Processo Sancionador, Taxas e Gestão Institucional** (`Ritos Processuais`, `Ritos CVM`, `Taxas/Débitos/Restituições`, `Atos expedidos pela CVM`, `Regimento Interno`)
+* **Cadastro e Agentes Auxiliares** (`Cadastro de Participantes Regulados`, `Cadastro de Investidores`, `Agencias de Classificacao de Risco de Credito`, `Agentes Fiduciarios`, `Consultores de Valores Mobiliarios`, `Analistas de Valores Mobiliarios`)
 * **Sem Classificação Prévia** (`(Sem Tag)` — 78 Resoluções que exigem classificação automática por NLP/LLM)
 
 ---
@@ -100,7 +103,7 @@ Das 253 Resoluções analisadas, **34 normas** foram sinalizadas com presença e
 
 ## 6. Modelo Ontológico (Entidades e Relacionamentos)
 
-Nas ementas das 253 Resoluções, os verbos estruturais dominantes observados foram: **`aprova`** (75), **`altera`** (73), **`dispõe`** (67) e **`revoga`** (60). Isso define diretamente as arestas do grafo normativo:
+Nas ementas originais das 253 Resoluções (`_indice_assuntos.json`), os verbos estruturais dominantes observados (busca por radical/ocorrência no texto) foram: **`aprova`** (75), **`altera`** (73), **`dispõe`** (67) e **`revoga`** (60). Isso define diretamente as arestas do grafo normativo:
 
 ```text
                     +-------------------------------+
@@ -141,7 +144,7 @@ Nas ementas das 253 Resoluções, os verbos estruturais dominantes observados fo
 
 ## 7. Contrato Estruturado Alvo para NLP/LLM (Schema de Extração)
 
-Para as próximas etapas de extração automatizada (evoluindo o schema simples da S02), cada norma processada deverá gerar uma estrutura compatível com o seguinte contrato JSON:
+Para as próximas etapas de extração automatizada (evoluindo o schema atual da S02 em [`src/schemas_regulatorios.py`](./src/schemas_regulatorios.py), `MetadadosExtraidosNorma`), cada norma processada deverá gerar uma estrutura compatível com o seguinte contrato JSON:
 
 ```json
 {
@@ -184,7 +187,7 @@ Para as próximas etapas de extração automatizada (evoluindo o schema simples 
    * **Prazo/Multa explícito na ficha:** Não (`false`).
 
 2. **Resolução CVM nº 51** (`Cadastro_de_Participantes_Regulados/resol051.md`)
-   * **Participante:** Todos os participantes regulados sujeitos a cadastro na CVM.
+   * **Participante:** Todos os participantes regulados sujeitos a cadastro na CVM (`Participantes do mercado de valores mobiliários`).
    * **Relação Normativa:** `revoga` → `Instrução CVM nº 510, de 5 de dezembro de 2011`.
    * **Obrigação:** Registro e atualização cadastral (`Registro / Autorização`).
    * **Prazo/Multa:** Sim (`true` — possui prazos de atualização cadastral e cominação de multa).
@@ -194,7 +197,7 @@ Para as próximas etapas de extração automatizada (evoluindo o schema simples 
    * **Obrigação:** Envio de informações periódicas e eventuais (`Informação Periódica`, `Informação Eventual`).
    * **Prazo/Multa:** Sim (`true`).
 
-4. **Resolução CVM nº 202** (`Companhia/resol202.md`)
+4. **Resolução CVM nº 202** (`Companhia/resol202.md` e `Ritos_CVM/resol202.md`)
    * **Participante:** Emissor / Companhia Aberta (recorte geográfico: sede ou domicílio no Estado do Rio Grande do Sul).
    * **Obrigação:** Entrega de informações regulatórias.
    * **Prazo:** `Excepcional / Prorrogação` (prorrogação de prazos por calamidade climática).
