@@ -68,9 +68,12 @@ def _modelo(cliente, host: str, preferido: str = "qwen2.5-coder:7b") -> str:
         import urllib.request
         with urllib.request.urlopen(host + "/api/tags", timeout=20) as r:
             nomes = [m["name"] for m in json.loads(r.read().decode()).get("models", [])]
-    for n in nomes:
-        if n == preferido or (n.startswith("qwen2.5") and n.endswith(":7b")):
-            return n
+    if preferido in nomes:
+        return preferido
+    if preferido == "qwen2.5-coder:7b":
+        for n in nomes:
+            if n.startswith("qwen2.5") and n.endswith(":7b"):
+                return n
     return preferido
 
 
@@ -94,6 +97,9 @@ def main() -> int:
     ap = argparse.ArgumentParser(description="Compreende o assunto das resoluções CVM via SLM")
     ap.add_argument("--limite", type=int, default=0, help="processar apenas N arquivos (0 = todos)")
     ap.add_argument("--limitar", default=None, help="restreinar a uma subpasta (ex.: 'Normas_Contabeis')")
+    ap.add_argument(
+        "--modelo", default="qwen2.5-coder:7b", help="modelo Ollama (padrão: qwen2.5-coder:7b)"
+    )
     ap.add_argument("--host", default=os.environ.get("OLLAMA_HOST", "http://127.0.0.1:11434"))
     ap.add_argument("--out", default=str(ROOT / "tests" / "compreensao_resolucoes.json"))
     args = ap.parse_args()
@@ -110,7 +116,7 @@ def main() -> int:
         arquivos = arquivos[: args.limite]
 
     cliente = ollama.Client(host=args.host)
-    modelo = _modelo(cliente, args.host)
+    modelo = _modelo(cliente, args.host, args.modelo)
     print(f"[backend] {args.host} | modelo: {modelo} | {len(arquivos)} documento(s) organizado(s)")
 
     resultados, erros = [], []

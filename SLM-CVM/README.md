@@ -142,9 +142,11 @@ Para a **Resolução CVM nº 21** (dados organizados em `data_lake/processed/`):
 > cada etapa entrega), use **[`instrucao.md`](./instrucao.md)**. Resumo abaixo.
 
 ### 1. Pré-requisitos
-- [Python 3.10+](https://python.org/) (este projeto usa 3.11).
-- Ollama **nativo** (recomendado aqui) — verifique: `ollama list` mostra `qwen2.5-coder:7b`
-  e a porta `11434` responde. Alternativa: Docker (`docker-compose.yml`).
+- [Python 3.11+](https://python.org/) (CI validada em 3.11 e 3.12).
+- Docker Engine/Desktop com Docker Compose, ou Ollama instalado nativamente.
+- Espaço livre para as imagens Docker e os modelos locais. O modelo `qwen2.5:3b`
+  é a alternativa para máquinas com menos recursos; `qwen2.5-coder:7b` é o padrão
+  recomendado quando há memória e armazenamento suficientes.
 - Git (com suporte a caminhos longos habilitado no Windows).
 
 > [!IMPORTANT]
@@ -159,23 +161,27 @@ Para a **Resolução CVM nº 21** (dados organizados em `data_lake/processed/`):
 
 ### 2. Subir o Ollama
 
-**Nativo (como está neste ambiente):** o Ollama já roda como app da bandeja do Windows. Confirme:
+**Docker (PostgreSQL + pgvector e Ollama):** execute na raiz `SLM-CVM/`:
 
 ```bash
+docker compose up -d postgres_vector ollama
 curl http://127.0.0.1:11434/api/version
-ollama list
+docker exec ollama ollama pull qwen2.5-coder:7b
+docker exec ollama ollama pull bge-m3
 ```
 
-**Docker (alternativa — Postgres + Ollama em container):**
+Se a máquina tiver pouco espaço ou memória, use o modelo menor no lugar do 7b:
 
 ```bash
-docker compose up -d
-docker exec -it ollama ollama pull qwen2.5:3b
+docker exec ollama ollama pull qwen2.5:3b
 ```
+
+**Ollama nativo:** inicie o serviço Ollama, confirme `curl http://127.0.0.1:11434/api/version`
+e baixe os modelos com `ollama pull qwen2.5-coder:7b` e `ollama pull bge-m3`.
 
 ### 3. Configurar o Ambiente Python
 
-Crie e ative um ambiente virtual:
+Na raiz `SLM-CVM/`, crie e ative um ambiente virtual:
 
 ```bash
 # Windows (PowerShell)
@@ -183,20 +189,21 @@ python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 
 # Linux / macOS
-python -m venv .venv
+python3 -m venv .venv
 source .venv/bin/activate
 ```
 
 Instale as dependências:
 
 ```bash
-pip install -r requirements.txt
+python -m pip install -r requirements.txt
+python -m pip install ruff pytest
 ```
 
 ### 4. Etapa 1 — Organizar o acervo (dado limpo para o modelo)
 
 ```bash
-.venv/Scripts/python src/organizar_resolucoes.py
+python src/organizar_resolucoes.py
 # -> data_lake/processed/<subpasta>/resolNNN.md   (texto normativo puro)
 # -> data_lake/processed/_indice_assuntos.json
 ```
@@ -204,17 +211,20 @@ pip install -r requirements.txt
 ### 5. Etapa 2 — Compreender o assunto (SLM, PT-BR, trava de schema)
 
 ```bash
-.venv/Scripts/python src/compreender_resolucoes.py               # todos (253)
-.venv/Scripts/python src/compreender_resolucoes.py --limite 5    # amostra
-.venv/Scripts/python src/compreender_resolucoes.py --limitar "Companhia"
+python src/compreender_resolucoes.py --limite 5
+python src/compreender_resolucoes.py                 # todos (253), modelo padrão 7b
+python src/compreender_resolucoes.py --limitar "Companhia"
 # -> tests/compreensao_resolucoes.json
 ```
+
+Para usar o modelo menor, acrescente `--modelo qwen2.5:3b` (por exemplo,
+`python src/compreender_resolucoes.py --limite 5 --modelo qwen2.5:3b`).
 
 ### 6. Extração de metadados (ficha rígida p/ um trecho)
 
 ```bash
-.venv/Scripts/python src/teste_extracao_slm.py
-.venv/Scripts/python src/teste_extracao_slm.py --texto-arquivo docs/resolucoes/Atos expedidos pela CVM/resol001.md
+python src/teste_extracao_slm.py
+python src/teste_extracao_slm.py --texto-arquivo "docs/resolucoes/Atos expedidos pela CVM/resol001.md"
 # -> tests/evidencia_extracao.json
 ```
 
@@ -236,9 +246,46 @@ python src/testar_trava_cvm.py
 ollama run cvm-resolucoes
 ```
 
+Em Linux/macOS, com o ambiente virtual ativado e o Ollama local disponível na porta
+`11434`, os mesmos comandos são:
+
+```bash
+ollama pull qwen2.5-coder:7b
+python src/criar_modelo_trava.py
+python src/testar_trava_cvm.py
+ollama run cvm-resolucoes
+```
+
+Se estiver usando o serviço Ollama do Docker, use `docker exec ollama ollama pull ...`
+para baixar modelos e defina `OLLAMA_HOST=http://127.0.0.1:11434` ao executar scripts Python.
+O modelo `qwen2.5:3b` pode substituir o 7b em `criar_modelo_trava.py` com
+`--base qwen2.5:3b`.
+
 ### 8. Tutorial Prático de Execução (Modos `!super`, `!hibrido`, `!antes`, `!depois` e RAG `pgvector`)
 
 > **Guias completos:** [`TUTORIAL_EXECUCAO.md`](./TUTORIAL_EXECUCAO.md) · **Gabarito:** [`GABARITO_AVALIACAO.md`](./GABARITO_AVALIACAO.md) · **Relatório de Testes:** [`RELATORIO_CONSOLIDADO_TESTES.md`](./RELATORIO_CONSOLIDADO_TESTES.md)
+
+#### Execução em Linux/macOS ou Codespaces (lote RAG)
+
+Execute na raiz `SLM-CVM/`. Use `qwen2.5:3b` se o modelo 7b não couber nos recursos
+disponíveis; `bge-m3` é necessário para gerar embeddings:
+
+```bash
+docker compose up -d postgres_vector ollama
+docker exec ollama ollama pull qwen2.5:3b
+docker exec ollama ollama pull bge-m3
+
+# Carrega cinco normas; use --limite 253 para processar todo o acervo.
+OLLAMA_HOST=http://127.0.0.1:11434 python -m src.pipeline_lote_piloto \
+  --modelo-slm qwen2.5:3b --limite 5
+
+# Consulta as normas que foram carregadas no banco.
+OLLAMA_HOST=http://127.0.0.1:11434 python src/consultar_cvm.py \
+  --rag --modelo qwen2.5:3b -p "O que dispõe a Resolução CVM nº 1?"
+
+ruff check .
+python -m pytest -v
+```
 
 #### Passo 1 — Subir o PostgreSQL (`pgvector`) e carregar as normas (Sem04)
 ```powershell
