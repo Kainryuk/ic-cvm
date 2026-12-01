@@ -41,6 +41,7 @@ def listar_normas_cvm(limite: int = 5) -> list[Path]:
 def extrair_metadados_norma(
     trecho: str,
     modelo: str = "qwen2.5:3b",
+    host: str | None = None,
 ) -> MetadadosExtraidosNorma:
     """Extrai metadados estruturados via Ollama validados com Pydantic v2."""
     prompt = (
@@ -48,17 +49,18 @@ def extrair_metadados_norma(
         "Use orgao='CVM'.\n\n"
         f"{trecho}"
     )
-    resposta = ollama.chat(
-        model=modelo,
-        messages=[{"role": "user", "content": prompt}],
-        format=MetadadosExtraidosNorma.model_json_schema(),
-        options={
+    kwargs = {
+        "model": modelo,
+        "messages": [{"role": "user", "content": prompt}],
+        "format": MetadadosExtraidosNorma.model_json_schema(),
+        "options": {
             "num_gpu": 16,
             "num_thread": 4,
             "num_ctx": 2048,
             "num_predict": 800,
         },
-    )
+    }
+    resposta = ollama.Client(host=host).chat(**kwargs) if host else ollama.chat(**kwargs)
     msg = resposta["message"] if isinstance(resposta, dict) else resposta.message
     conteudo = msg["content"] if isinstance(msg, dict) else msg.content
     dados = json.loads(conteudo.strip())

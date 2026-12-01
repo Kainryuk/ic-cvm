@@ -236,20 +236,65 @@ python src/testar_trava_cvm.py
 ollama run cvm-resolucoes
 ```
 
-### 8. Consulta com Pré-Filtro Automático (100% de precisão sem RAG/pgvector)
+### 8. Tutorial Prático de Execução (Modos `!super`, `!hibrido`, `!antes`, `!depois` e RAG `pgvector`)
 
-Para evitar erros de ponteiro (*Lost in the Middle*) do modelo 7B ao consultar 250 resoluções no mesmo prompt, use o pré-filtro determinístico em Python (que também inicia o `ollama serve` automaticamente se estiver fechado):
+> **Guias completos:** [`TUTORIAL_EXECUCAO.md`](./TUTORIAL_EXECUCAO.md) · **Gabarito:** [`GABARITO_AVALIACAO.md`](./GABARITO_AVALIACAO.md) · **Relatório de Testes:** [`RELATORIO_CONSOLIDADO_TESTES.md`](./RELATORIO_CONSOLIDADO_TESTES.md)
+
+#### Passo 1 — Subir o PostgreSQL (`pgvector`) e carregar as normas (Sem04)
+```powershell
+# 1. Subir o container PostgreSQL + pgvector (porta 5432)
+docker compose up -d postgres_vector
+
+# 2. Garantir modelo de embeddings (1024 dimensões)
+ollama pull bge-m3
+
+# 3. Carregar lote piloto (5 normas) ou acervo completo (253 resoluções)
+#    (pula automaticamente normas já vetorizadas em execuções anteriores)
+C:\Python314\python.exe -m src.pipeline_lote_piloto --limite 5
+# ou todas as 253:
+C:\Python314\python.exe -m src.pipeline_lote_piloto --limite 253
+```
+
+#### Passo 2 — Rodar no Chat Python (`cvm-chat.cmd`)
+Abre no modo **`super`** (fusão inteligente entre Índice panorâmico + RAG `pgvector` + Acervo local) e sobe o `ollama serve` automaticamente se estiver fechado:
 
 ```powershell
-# Chat interativo no terminal (ou comando global `cvm-chat` de qualquer pasta)
-python src/consultar_cvm.py --num-gpu 16
+.\cvm-chat.cmd
+```
+Comandos dentro do chat: `/super`, `/hibrido`, `/antes`, `/depois` (ou `/rag`), `/gpu <N>`, `/sair`.
 
-# Pergunta única ou bateria de validação
-python src/consultar_cvm.py -p "O que faz a Resolução CVM nº 86?" --num-gpu 16
-python src/consultar_cvm.py --lote-teste --num-gpu 16
+Consultas diretas por linha de comando:
+```powershell
+C:\Python314\python.exe src\consultar_cvm.py -p "Qual é o valor mínimo de patrimônio líquido exigido para pessoa jurídica atuar como administrador fiduciário?"
+C:\Python314\python.exe src\consultar_cvm.py --rag -p "O que dispõe a Resolução CVM nº 17?"
+C:\Python314\python.exe src\consultar_cvm.py --antes -p "Quais as principais e mais recentes normas da CVM?"
+```
 
-# Proxy automático compatível com Ollama (/api/chat, /api/generate) e OpenAI (/v1/chat/completions)
-python src/proxy_cvm.py --port 11435 --num-gpu 16
+#### Passo 3 — Rodar diretamente pelo Ollama (`ollama run cvm-resolucoes` ou App)
+1. Em um terminal, inicie o proxy na porta `11435` (com `num_gpu=16` e `num_thread=4`):
+   ```powershell
+   C:\Python314\python.exe src\proxy_cvm.py
+   ```
+   *(Se a porta `11435` acusar `WinError 10013`, encerre o processo antigo antes: `netstat -ano | findstr 11435` → `Stop-Process -Id <PID> -Force`.)*
+2. Em outro terminal (com `OLLAMA_HOST=http://127.0.0.1:11435`), rode:
+   ```powershell
+   ollama run cvm-resolucoes
+   ```
+Comandos dentro do `ollama run` (use `!` para não conflitar com `/bye` do Ollama):
+* `!super` — orquestrador padrão (Fusão Índice + RAG `pgvector` + Acervo local)
+* `!hibrido` — roteamento automático (`limiar_rag=0.50` + fallback local)
+* `!antes` — pré-filtro determinístico Python
+* `!depois` (ou `!rag`) — RAG `pgvector` + `bge-m3`
+* `!gpu <N>` / `!thread <N>` / `!modo` / `!ajuda`
+
+*(Sem proxy, para falar direto com o Ollama na porta `11434`: `$env:OLLAMA_HOST="http://127.0.0.1:11434"; ollama run cvm-resolucoes`.)*
+
+#### Passo 4 — Validar Lint, Testes Unitários e Bateria Híbrida
+```powershell
+ruff check .
+C:\Python314\python.exe -m pytest -v
+C:\Python314\python.exe -m src.avaliar_hibrido          # 62 casos (roteamento + pgvector)
+C:\Python314\python.exe -m src.avaliar_hibrido --online # ponta a ponta com Ollama
 ```
 
 > **Requisitos e Desempenho:** consulte **[`DESEMPENHO.md`](./DESEMPENHO.md)** para ver os testes reais de consumo de RAM/VRAM, limite de núcleos (`num_thread`) e simulação em GPU de 4 GB (`num_gpu=16`).

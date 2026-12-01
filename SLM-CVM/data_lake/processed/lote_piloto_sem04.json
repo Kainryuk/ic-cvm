@@ -1,0 +1,4861 @@
+[
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "178",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "CVM"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "CVM nº 16, de 9 de fevereiro de 2021"
+    ],
+    "resumo_tecnico": "Regula a atividade de assessor de investimento, considerando que ele é uma pessoa natural ou jurídica registrada para realizar atividades sob a responsabilidade e como preposto de intermediário integrante do sistema de distribuição de valores mobiliários.",
+    "hash_sha256": "6dc13b9bd447d3041b5bc6a38cefaf367aca6e7e3443d7f78ecd8f434cf54a2d",
+    "caminho_arquivo": "data_lake/processed/Assessores_de_Investimento/resol178.md",
+    "documento_id": 20,
+    "total_chunks": 118,
+    "chunks_vetorizados": 118
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "1",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Lei nº 6.385",
+      "Decreto nº 10.139"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "nenhuma"
+    ],
+    "resumo_tecnico": "Aprova nomenclatura de atos a serem expedidos pela Comissão de Valores Mobiliários",
+    "hash_sha256": "bc780e6527804ed12d85d5560e66e388b8acdc82fc2d32cc53a460fa68cb7018",
+    "caminho_arquivo": "data_lake/processed/Atos_expedidos_pela_CVM/resol001.md",
+    "documento_id": 21,
+    "total_chunks": 6,
+    "chunks_vetorizados": 6
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "23",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Lei nº 6.385, de 7 de dezembro de 1976",
+      "Lei nº 6.404, de 15 de dezembro de 1976"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "nenhuma"
+    ],
+    "resumo_tecnico": "Esta resolução visa regularizar o registro e o exercício da atividade de auditoria independente no âmbito do mercado de valores mobiliários, além de estabelecer os deveres e responsabilidades dos administradores das entidades auditadas em relação aos auditores independentes.",
+    "hash_sha256": "de40b65b78346db7a277677aa885d11f53b796370388499137e77e9b76033ea9",
+    "caminho_arquivo": "data_lake/processed/Auditor_Independente/resol023.md",
+    "documento_id": 22,
+    "total_chunks": 122,
+    "chunks_vetorizados": 122
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "182",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Instrucao_CVM_nº_332"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Instrucao_CVM_nº_332"
+    ],
+    "resumo_tecnico": "Dispõe sobre certificados de depósito emitidos no Brasil com lastro em ações, certificados de depósito de ações ou em valores mobiliários representativos de dívida emitidos no exterior (BDR)",
+    "hash_sha256": "6d2103c912e1205797da17c87cf0afbd47a09bed970601c1537f0ce980e8364c",
+    "caminho_arquivo": "data_lake/processed/BDR/resol182.md",
+    "documento_id": 23,
+    "total_chunks": 85,
+    "chunks_vetorizados": 85
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "225",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "B3_S.A._Brasil_Bolsa_e_Balcão"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Resolução CVM nº 50"
+    ],
+    "resumo_tecnico": "O documento apresenta um Ofício Interno da CVM em que um projeto estratégico busca aprimorar a abordagem regulatória e a dinâmica operacional relacionada aos procedimentos cadastrais no mercado de valores mobiliários, com foco em facilitar a entrada de novos investidores.",
+    "hash_sha256": "fd86fd68638a11a0fcfde75f18941d2b2a327e06d528ba33c26d39715d23699e",
+    "caminho_arquivo": "data_lake/processed/Cadastro_de_Investidores/resol225.md",
+    "documento_id": 24,
+    "total_chunks": 12,
+    "chunks_vetorizados": 12
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "Resolução CVM nº 51",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Intrução CVM nº 510"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Instrução CVM nº 510"
+    ],
+    "resumo_tecnico": "Dispõe sobre o cadastro de participantes do mercado de valores mobiliários na Comissão de Valores Mobiliários e revoga a Instrução CVM nº 510, de 5 de dezembro de 2011.",
+    "hash_sha256": "b7445ef17d33dae3b86a86fe6663fa6757b6019acd05264094c3af05b996780b",
+    "caminho_arquivo": "data_lake/processed/Cadastro_de_Participantes_Regulados/resol051.md",
+    "documento_id": 25,
+    "total_chunks": 17,
+    "chunks_vetorizados": 17
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "nº 234",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Resolução CVM nº 51"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Resolução CVM nº 51 de 2021"
+    ],
+    "resumo_tecnico": "Esta resolução estabelece as normas para o cadastro de participantes no mercado de valores mobiliários, substituindo a Resolução CVM nº 51 de 2021. Não há alterações significativas em relação à anterior.",
+    "hash_sha256": "017d53dd7b05cb62d15ef1891b872a6bec383ee06746228335498cfcbffb79f5",
+    "caminho_arquivo": "data_lake/processed/Cadastro_de_Participantes_Regulados/resol234.md",
+    "documento_id": 26,
+    "total_chunks": 14,
+    "chunks_vetorizados": 14
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "11",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "LEI 6.385/1976"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "RESOLUÇÃO CVM Nº 1179/23"
+    ],
+    "resumo_tecnico": "Dispõe sobre a constituição, administração, funcionamento, divulgação de informações e distribuição de cotas dos Clubes de Investimento",
+    "hash_sha256": "f4e32e0c12993a46c9531b0869ac6716401dda9a10d9e7ebe6a64bde41045219",
+    "caminho_arquivo": "data_lake/processed/Clubes_de_Investimento/resol011.md",
+    "documento_id": 27,
+    "total_chunks": 120,
+    "chunks_vetorizados": 120
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "25",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Lei_6404",
+      "Lei_6385",
+      "Medida_Provisoria_1040"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Art. 124, § 1º, II da Lei nº 6.404"
+    ],
+    "resumo_tecnico": "Regra transitória para aplicação do disposto no art. 124, § 1º, II da Lei nº 6.404, de 15 de dezembro de 1976.",
+    "hash_sha256": "9dd53dc80941b0bafdccc480ea96397c732e82abfd52c8fbc29f36f19c456069",
+    "caminho_arquivo": "data_lake/processed/Companhia/resol025.md",
+    "documento_id": 28,
+    "total_chunks": 5,
+    "chunks_vetorizados": 5
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "CVM nº 44",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "CVM"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Instruções CVM nº 358",
+      "Instruções CVM nº 369",
+      "Instruções CVM nº 449"
+    ],
+    "resumo_tecnico": "Esta resolução aborda a divulgação de informações sobre atos ou fatos relevantes e negociações de valores mobiliários em pendência. Ela também revoga várias instruções CVM anteriores.",
+    "hash_sha256": "686a7f317d64e1fb9284c6154216cc4e278c63d2829df48dda3b0a10666730a1",
+    "caminho_arquivo": "data_lake/processed/Companhia/resol044.md",
+    "documento_id": 29,
+    "total_chunks": 108,
+    "chunks_vetorizados": 108
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "70",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "LEI 6.404",
+      "Instruções CVM nº 165",
+      "Instruções CVM nº 282",
+      "Instruções CVM nº 324",
+      "Instruções CVM nº 627"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Instruções CVM nº 165",
+      "Instruções CVM nº 282",
+      "Instruções CVM nº 324",
+      "Instruções CVM nº 627"
+    ],
+    "resumo_tecnico": "A resolução CVM nº 70 fixa uma escala para determinar o percentual mínimo de participação acionária necessária para exercer direitos previstos na Lei 6.404, de 15 de dezembro de 1976, e revoga várias instruções CVM anteriores.",
+    "hash_sha256": "13c4aae8f05f4c0fb70b46cbb7ea3fa947077a2a8494bc8a6c5838fd300ed7f6",
+    "caminho_arquivo": "data_lake/processed/Companhia/resol070.md",
+    "documento_id": 30,
+    "total_chunks": 12,
+    "chunks_vetorizados": 12
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "77",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Lei nº 6.385",
+      "Lei nº 6.404"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "CVM nº 567",
+      "CVM nº 620"
+    ],
+    "resumo_tecnico": "Esta resolução dispõe sobre a negociação de ações e a aquisição de debêntures de própria emissão, revogando as Instruções CVM nº 567 e nº 620.",
+    "hash_sha256": "dd0478c41fdc9e784582a90488a1d4791ba257863683eb2ad15d87c87398058c",
+    "caminho_arquivo": "data_lake/processed/Companhia/resol077.md",
+    "documento_id": 31,
+    "total_chunks": 79,
+    "chunks_vetorizados": 79
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "78",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Instruções_CVM_319",
+      "Instruções_CVM_349",
+      "Instruções_CVM_565"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Instruções_CVM_319",
+      "Instruções_CVM_349",
+      "Instruções_CVM_565"
+    ],
+    "resumo_tecnico": "Esta resolução dispõe sobre as operações de fusão, cisão, incorporação e incorporação de ações. Ela revoga as Instruções CVM nº 319, nº 349 e nº 565.",
+    "hash_sha256": "ed967149d3a5a11d1721dc543b044e1def4b81734326d5120e6dd0b9de8ee73f",
+    "caminho_arquivo": "data_lake/processed/Companhia/resol078.md",
+    "documento_id": 32,
+    "total_chunks": 44,
+    "chunks_vetorizados": 44
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "80",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [],
+    "normas_revogadas_ou_alteradas": [
+      "59/21",
+      "162/22",
+      "168/22",
+      "173/22",
+      "180/23",
+      "183/23",
+      "198/24",
+      "204/24",
+      "207/24",
+      "226/25",
+      "231/25"
+    ],
+    "resumo_tecnico": "Esta resolução do CVM dispõe sobre o registro e a prestação de informações periódicas e eventuais dos emissores de valores mobiliários admitidos à negociação em mercados regulamentados de valores mobiliários.",
+    "hash_sha256": "a92ce7e0cbc2f33096c9be8144a3f36cb6c507e0a8467694074379f317d4625c",
+    "caminho_arquivo": "data_lake/processed/Companhia/resol080.md",
+    "documento_id": 33,
+    "total_chunks": 278,
+    "chunks_vetorizados": 278
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "Resolução CVM nº 81",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [],
+    "normas_revogadas_ou_alteradas": [
+      "RESOLUÇÕES CVM Nº 59/21",
+      "RESOLUÇÕES CVM Nº 204/24"
+    ],
+    "resumo_tecnico": "Esta resolução dispõe sobre assembleias de acionistas, debenturistas e de titulares de notas promissórias e notas comerciais.",
+    "hash_sha256": "6983b133d602cab5271060658f5ef72ed5ad75bc2e3eb70aa76ff50a2861e16b",
+    "caminho_arquivo": "data_lake/processed/Companhia/resol081.md",
+    "documento_id": 34,
+    "total_chunks": 288,
+    "chunks_vetorizados": 288
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "CVM nº 166",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Lei nº 6.404"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "CVM nº 231/25"
+    ],
+    "resumo_tecnico": "Dispõe sobre a forma de realização das publicações ordenadas pela Lei nº 6.404, de 15 de dezembro de 1976, por parte das companhias abertas de menor porte.",
+    "hash_sha256": "6fe1079f6ed3e6f9ce02bac7f842b925b581423a782b1a07d0a1aecbc0859bdf",
+    "caminho_arquivo": "data_lake/processed/Companhia/resol166.md",
+    "documento_id": 35,
+    "total_chunks": 14,
+    "chunks_vetorizados": 14
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "Resolução CVM nº 202",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Decreto Estadual nº 57.596"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "--- Nenhuma norma foi indicada como revogada ou alterada ---"
+    ],
+    "resumo_tecnico": "Proorrogação de prazos em razão de calamidade climática no Rio Grande do Sul",
+    "hash_sha256": "30f0039affacfad6ab5859197c07ca8d8e53be0a3160d11fb988d59672df44d1",
+    "caminho_arquivo": "data_lake/processed/Companhia/resol202.md",
+    "documento_id": 36,
+    "total_chunks": 5,
+    "chunks_vetorizados": 5
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "232",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "CVM"
+    ],
+    "normas_revogadas_ou_alteradas": [],
+    "resumo_tecnico": "Esta Resolução do Conselho de Administração da Comissão de Valores Mobiliários (CVM) trata especificamente sobre o regime de Facilitação do Acesso a Capital e de Incentivos a Listagens – FÁCIL no âmbito do mercado de capitais.",
+    "hash_sha256": "46bb07c5c450f40e643dda7ece1dcfda94e57926f3d97e37402aeb23421a5c9f",
+    "caminho_arquivo": "data_lake/processed/Companhia/resol232.md",
+    "documento_id": 37,
+    "total_chunks": 10,
+    "chunks_vetorizados": 10
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "10",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Decreto-Lei nº 2.298, de 21 de novembro de 1986",
+      "Decreto-Lei nº 10.138, de 28 de novembro de 2019",
+      "Decreto-Lei nº 1.376, de 12 de dezembro de 1974"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Decreto-Lei nº 2.298, de 21 de novembro de 1986",
+      "Decreto-Lei nº 10.138, de 28 de novembro de 2019",
+      "Decreto-Lei nº 1.376, de 12 de dezembro de 1974"
+    ],
+    "resumo_tecnico": "Esta resolução dispõe sobre as sociedades beneficiárias de recursos oriundos de incentivos fiscais, estabelecendo as normas e as modalidades de aplicação de tais incentivos de acordo com os dispositivos legais mencionados.",
+    "hash_sha256": "15aa2cac501f9fe0f020a266db43827188e283d54a4f74d28f405842544f8ef8",
+    "caminho_arquivo": "data_lake/processed/Companhias_Incentivadas/resol010.md",
+    "documento_id": 38,
+    "total_chunks": 104,
+    "chunks_vetorizados": 104
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "60",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "CVM"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "CVM_414",
+      "CVM_443",
+      "CVM_600",
+      "CVM_603"
+    ],
+    "resumo_tecnico": "Dispõe sobre as companhias securitizadoras de direitos creditórios registradas na CVM e revoga as Instruções CVM nºs. 414, de 30 de dezembro de 2004, 443, de 8 de dezembro de 2006, 600, de 1º de agosto de 2018, e 603, de 31 de outubro de 2018.",
+    "hash_sha256": "beb65b8b2e8d80debf4a1cf078f637fcfe6aaf3885f44ddec6be0f9496d5d823",
+    "caminho_arquivo": "data_lake/processed/Companhias_Securitizadoras/resol060.md",
+    "documento_id": 39,
+    "total_chunks": 283,
+    "chunks_vetorizados": 283
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "Resolução CVM nº 165",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Lei nº 14.430, de 3 de agosto de 2022",
+      "Instrução CVM nº 476, de 16 de janeiro de 2009",
+      "Lei nº 6.385, de 7 de dezembro de 1976"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Instrução CVM nº 476, de 16 de janeiro de 2009"
+    ],
+    "resumo_tecnico": "Equipara os Certificados de Recebíveis a que se refere a Lei nº 14.430, de 3 de agosto de 2022, aos certificados de recebíveis imobiliários e do agronegócio para fins de aplicação da Instrução CVM nº 476, de 16 de janeiro de 2009.",
+    "hash_sha256": "7debc6425df8ccf481677dbb9483cfd38cfd256bb4fe073c134cd330115bc78a",
+    "caminho_arquivo": "data_lake/processed/Companhias_Securitizadoras/resol165.md",
+    "documento_id": 40,
+    "total_chunks": 5,
+    "chunks_vetorizados": 5
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "19",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Instrucao_CVM_592",
+      "Instrucao_CVM_619",
+      "Deliberacao_CVM_783"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Instrucao_CVM_592",
+      "Instrucao_CVM_619",
+      "Deliberacao_CVM_783"
+    ],
+    "resumo_tecnico": "Dispõe sobre a atividade de consultoria de valores mobiliários e revoga a Instrução CVM nº 592, de 17 de novembro de 2017, a Instrução CVM nº 619, de 6 de fevereiro de 2020 e a Deliberação CVM nº 783, de 17 de novembro de 2017.",
+    "hash_sha256": "7e9340cf04741eba9fbd58b4b17c39241cbb5a4e28344d199785aa575377e168",
+    "caminho_arquivo": "data_lake/processed/Consultores_de_Valores_Mobiliarios/resol019.md",
+    "documento_id": 41,
+    "total_chunks": 117,
+    "chunks_vetorizados": 117
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "Resolução CVM nº 26",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Decreto nº 60.131",
+      "Lei nº 6.385"
+    ],
+    "normas_revogadas_ou_alteradas": [],
+    "resumo_tecnico": "Esta resolução dispõe sobre a postergação dos prazos para entrega de determinadas informações dos fundos de investimento e do formulário de referência dos administradores de carteiras de valores mobiliários.",
+    "hash_sha256": "733c7c871004da77ed9082316f27f03568b7e4e1dc701f6e7a5f0dc90d74dcc3",
+    "caminho_arquivo": "data_lake/processed/Fundos_de_Investimento/resol026.md",
+    "documento_id": 42,
+    "total_chunks": 6,
+    "chunks_vetorizados": 6
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "39",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Lei nº 6.385",
+      "Lei nº 8.668",
+      "Lei nº 10.406",
+      "Portaria CVM/PTE nº 190"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Lei nº 8.668",
+      "Portaria CVM/PTE nº 190",
+      "Lei nº 10.406",
+      "Lei nº 6.385"
+    ],
+    "resumo_tecnico": "A resolução CVM nº 39 estabelece regras temporárias para o registro dos Fundos de Investimento nas Cadeias Produtivas Agroindustriais, considerando as recentes alterações legislativas na área.",
+    "hash_sha256": "8f75848b1573e20f2e014dbfdaef476d1ad78f3cfe3e18d755a376be009f2b04",
+    "caminho_arquivo": "data_lake/processed/Fundos_de_Investimento/resol039.md",
+    "documento_id": 43,
+    "total_chunks": 12,
+    "chunks_vetorizados": 12
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "CVM nº 82",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Decreto nº 10.139",
+      "Lei nº 11.491",
+      "Lei nº 6.385"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Instrução CVM nº 462"
+    ],
+    "resumo_tecnico": "Esta resolução do CVM estabelece os termos e diretrizes para a administração, operação e divulgação de informações do FI-FGTS, sob a supervisão do órgão regulador.",
+    "hash_sha256": "f37b77a083978340db246473bce7ee1a217707c9880287f3cc5d5780144d9183",
+    "caminho_arquivo": "data_lake/processed/Fundos_de_Investimento/resol082.md",
+    "documento_id": 44,
+    "total_chunks": 90,
+    "chunks_vetorizados": 90
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "172",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [],
+    "normas_revogadas_ou_alteradas": [
+      "Resolução CVM nº 67, de 10 de março de 2022",
+      "Lei nº 6.385, de 7 de dezembro de 1976"
+    ],
+    "resumo_tecnico": "Promove alterações temporárias, em caráter experimental, em requisitos regulatórios relacionados ao envio e à publicidade de demonstrativos de composição e diversificação de carteira dos fundos de investimento que especifica.",
+    "hash_sha256": "69bfe909bed6d3e6231ec4177d364bbd6a169b5401f862701256a1de6275eb7c",
+    "caminho_arquivo": "data_lake/processed/Fundos_de_Investimento/resol172.md",
+    "documento_id": 45,
+    "total_chunks": 7,
+    "chunks_vetorizados": 7
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "CVM nº 175",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "DOU"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "normas_especificadas"
+    ],
+    "resumo_tecnico": "Dispõe sobre a constituição, o funcionamento e a divulgação de informações dos fundos de investimento, bem como sobre a prestação de serviços para os fundos, e revoga as normas que especifica.",
+    "hash_sha256": "9bf4c1212bef75c65b2a7fbfb6401605d440198d40b7b79f7bb25f4480664013",
+    "caminho_arquivo": "data_lake/processed/Fundos_de_Investimento/resol175.md",
+    "documento_id": 46,
+    "total_chunks": 700,
+    "chunks_vetorizados": 700
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "nº 49",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Decretos da Presidência da República (Decreto nº 10.139)"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Deliberação CVM nº 749, de 15 de janeiro de 2016",
+      "Deliberação CVM nº 857, de 2 de junho de 2020"
+    ],
+    "resumo_tecnico": "A resolução aprovada dispõe sobre a autorização para reprodução e utilização da sigla, do logotipo e do slogan da CVM. Ela revoga as Deliberações CVM nº 749 de 15 de janeiro de 2016 e nº 857 de 2 de junho de 2020.",
+    "hash_sha256": "726af2ef9cbc8e7232740fd0621deeff0befa25e3735729520a7a1734d584e23",
+    "caminho_arquivo": "data_lake/processed/Identidade_Visual_Institucional/resol049.md",
+    "documento_id": 47,
+    "total_chunks": 16,
+    "chunks_vetorizados": 16
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "31",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Resolução CVM nº 174/22",
+      "Resolução CVM nº 209/24",
+      "Resolução CVM nº 220/24",
+      "Instrução CVM nº 541"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Instrução CVM nº 541"
+    ],
+    "resumo_tecnico": "Dispõe sobre a prestação de serviços de depósito centralizado de valores mobiliários e revoga a Instrução CVM nº 541, de 20 de dezembro de 2013.",
+    "hash_sha256": "817991573e81986cdbc5c321b27753e2cf3003ded18edd2852ac4ba678e0e07f",
+    "caminho_arquivo": "data_lake/processed/Infraestrutura_do_Mercado/resol031.md",
+    "documento_id": 48,
+    "total_chunks": 181,
+    "chunks_vetorizados": 181
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "Resolução CVM nº 32",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "CVM"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Instrução CVM nº 542, de 20 de dezembro de 2013"
+    ],
+    "resumo_tecnico": "Dispõe sobre a prestação de serviços de custódia de valores mobiliários e revoga a Instrução CVM nº 542, de 20 de dezembro de 2013.",
+    "hash_sha256": "ac61e4541f1cf026ae3687fdc0597d93f6768df88e43a5c10d2579c90ddfda37",
+    "caminho_arquivo": "data_lake/processed/Infraestrutura_do_Mercado/resol032.md",
+    "documento_id": 49,
+    "total_chunks": 90,
+    "chunks_vetorizados": 90
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "nº 33",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Lei nº 6.385",
+      "Lei nº 6.404",
+      "Lei nº 12.810",
+      "Decreto nº 10.139"
+    ],
+    "normas_revogadas_ou_alteradas": [],
+    "resumo_tecnico": "Dispõe sobre a prestação de serviços de escrituração de valores mobiliários e de emissão de certificados de valores mobiliários e revoga a Instrução CVM nº 543, de 20 de dezembro de 2013.",
+    "hash_sha256": "de05eb6ea7ac723b3e5a98f6ad3a761fa75a0bc12d6baba6288bb0123b46e086",
+    "caminho_arquivo": "data_lake/processed/Infraestrutura_do_Mercado/resol033.md",
+    "documento_id": 50,
+    "total_chunks": 94,
+    "chunks_vetorizados": 94
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "34",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Instruções_CVM_nº_441",
+      "Instruções_CVM_nº_466"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Instruções_CVM_nº_441",
+      "Instruções_CVM_nº_466"
+    ],
+    "resumo_tecnico": "Dispõe sobre empréstimo de valores mobiliários por câmaras e prestadores de serviço de compensação e liquidação de operações com valores mobiliários e revoga as Instruções CVM nº 441, de 10 de novembro de 2006, e CVM nº 466, de 12 de março de 2008.",
+    "hash_sha256": "25f61fc2361ff15b81b29c0c994b30d11a8398308b047468d36756ea5ab58f4a",
+    "caminho_arquivo": "data_lake/processed/Infraestrutura_do_Mercado/resol034.md",
+    "documento_id": 51,
+    "total_chunks": 45,
+    "chunks_vetorizados": 45
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "35",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Deliberação CVM nº 105",
+      "Instruções CVM nº 51",
+      "CVM nº 333",
+      "CVM nº 505",
+      "Instrução CVM nº 526",
+      "Instrução CVM nº 581",
+      "Instrução CVM nº 612",
+      "Instrução CVM nº 618"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Deliberação CVM nº 105",
+      "Instruções CVM nº 51",
+      "CVM nº 333",
+      "CVM nº 505",
+      "Instrução CVM nº 526",
+      "Instrução CVM nº 581",
+      "Instrução CVM nº 612",
+      "Instrução CVM nº 618"
+    ],
+    "resumo_tecnico": "Esta resolução da CVM define normas e procedimentos que os intermediários devem seguir no processo de intermediar operações de valores mobiliários. A norma também estabelece o prazo de 30 dias para os intermediários se adequarem aos novos requisitos e penaliza as violações.",
+    "hash_sha256": "5f90d170c19c48a52c7dcd28cb0247c5407d0de315d5826a5a55884f751e8cd5",
+    "caminho_arquivo": "data_lake/processed/Intermediários/resol035.md",
+    "documento_id": 52,
+    "total_chunks": 214,
+    "chunks_vetorizados": 214
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "36",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "CVM",
+      "Instrucao_CVM_402"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Instrucao_CVM_402"
+    ],
+    "resumo_tecnico": "Regras para a organizacao e funcionamento das corretoras de mercadorias que negociam ou registram operacoes com valores mobiliarios em bolsa de mercadorias e futuros.",
+    "hash_sha256": "1ffa720836b40dbb9a40612ebc7dbfdf1802c6499ecfd0944955905e5a5eafbd",
+    "caminho_arquivo": "data_lake/processed/Intermediários/resol036.md",
+    "documento_id": 53,
+    "total_chunks": 50,
+    "chunks_vetorizados": 50
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "37",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Instrucao_CVM_n_454",
+      "Lei_n_6385",
+      "Resolucao_CMN_n_3261",
+      "Decreto_10139"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Instrucao_CVM_n_454"
+    ],
+    "resumo_tecnico": "Dispõe sobre a atividade de captação de ordens pulverizadas de venda de ações por entidades não integrantes do sistema de distribuição e revoga a Instrução CVM nº 454",
+    "hash_sha256": "1da2608558d2416a94cb0ee50e06cbf5a2f5b154396ebbf1dd08407cbe22a3ce",
+    "caminho_arquivo": "data_lake/processed/Intermediários/resol037.md",
+    "documento_id": 54,
+    "total_chunks": 37,
+    "chunks_vetorizados": 37
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "13",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Lei nº 6.385, de 7 de dezembro de 1976",
+      "Resolução CMN nº 4.373, de 29 de setembro de 2014"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Resolução CVM Nº 64/22",
+      "Resolução CVM Nº 216/24"
+    ],
+    "resumo_tecnico": "Esta norma dispõe sobre o registro, as operações e a divulgação de informações de investidor não residente no País.",
+    "hash_sha256": "afe8e796b73bbbb09e9c59bd9ec6aacf9b3c7ffa76f299b69f5c201495e7a669",
+    "caminho_arquivo": "data_lake/processed/Investidores_Nao_Residentes/resol013.md",
+    "documento_id": 55,
+    "total_chunks": 60,
+    "chunks_vetorizados": 60
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "38",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "LEI no 6.385"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Portaria CVM/PTE/Nº 190, de 6 de novembro de 2019"
+    ],
+    "resumo_tecnico": "Redefine temporariamente e experimentalmente o prazo e as competências da CVM em relação aos recursos de decisão em relação ao mecanismo de ressarcimento de prejuízos.",
+    "hash_sha256": "bd02e6de5db6982841b1725aea332959c5c6ae6a739a6566117dab9635934142",
+    "caminho_arquivo": "data_lake/processed/Mercados_Organizados/resol038.md",
+    "documento_id": 56,
+    "total_chunks": 5,
+    "chunks_vetorizados": 5
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "62",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Instrucao_CVM_8",
+      "Deliberacao_CVM_14"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Instrucao_CVM_8",
+      "Deliberacao_CVM_14"
+    ],
+    "resumo_tecnico": "Veda as práticas de criação de condições artificiais de demanda, oferta ou preço de valores mobiliários, manipulação de preço, realização de operações fraudulentas e uso de práticas não equitativas, e revoga a Instrução CVM nº 8 e a Deliberação CVM nº 14.",
+    "hash_sha256": "e925a3dc2ad8382c746c438455b3dbcbe2d27f8205e556df20f29d542a959241",
+    "caminho_arquivo": "data_lake/processed/Mercados_Organizados/resol062.md",
+    "documento_id": 57,
+    "total_chunks": 10,
+    "chunks_vetorizados": 10
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "133",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "CVM"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Instrução_CVM_n_384"
+    ],
+    "resumo_tecnico": "Dispõe sobre a atividade de formador de mercado para valores mobiliários em mercado organizado e revoga a Instrução CVM nº 384, de 17 de março de 2003.",
+    "hash_sha256": "a779907fff8703212434c7fb56d0bc6275e9767854f0aa71099b012c5eef6023",
+    "caminho_arquivo": "data_lake/processed/Mercados_Organizados/resol133.md",
+    "documento_id": 58,
+    "total_chunks": 32,
+    "chunks_vetorizados": 32
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "nº 135",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Instruções CVM"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Instruções CVM nº 168",
+      "Instruções CVM nº 283",
+      "Instruções CVM nº 312",
+      "Instruções CVM nº 330",
+      "Instruções CVM nº 461",
+      "Instruções CVM nº 467",
+      "Instruções CVM nº 468",
+      "Instruções CVM nº 499",
+      "Instruções CVM nº 508",
+      "Instruções CVM nº 544",
+      "Nota Explicativa CVM nº 24"
+    ],
+    "resumo_tecnico": "Esta resolução dispõe sobre o funcionamento dos mercados regulamentados de valores mobiliários; a constituição, organização, funcionamento e extinção das entidades administradoras de mercado organizado; a prestação dos serviços referidos no § 4º do art. 2º da Lei nº 6.385, de 7 de dezembro de 1976, e no art. 28 da Lei nº 12.810, de 15 de maio de 2013; e revoga as instruções mencionadas.",
+    "hash_sha256": "ef3b72cbe01f7e703580e66cf3283a6e6e9204fa6473ebf2db42595d6aa79a48",
+    "caminho_arquivo": "data_lake/processed/Mercados_Organizados/resol135.md",
+    "documento_id": 59,
+    "total_chunks": 509,
+    "chunks_vetorizados": 509
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "12",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Lei nº 6.385"
+    ],
+    "normas_revogadas_ou_alteradas": [],
+    "resumo_tecnico": "Esta resolução da CVM tem como objetivo estabelecer as normas contábeis aplicáveis à elaboração e divulgação das demonstrações financeiras dos clubes de investimento. Ela também define os critérios contábeis de reconhecimento, classificação e mensuração dos ativos e passivos, além da maneira como os receitos e despesas devem ser apropriados.",
+    "hash_sha256": "4faba4cfc4651afbf7fa087f4761f2ecd49e5b99d058866a14837a68f4b68f31",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol012.md",
+    "documento_id": 60,
+    "total_chunks": 20,
+    "chunks_vetorizados": 20
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "14",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Lei nº 6.404",
+      "Lei nº 6.385"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "CPC 09 – Relato Integrado (anteriormente emitida pela CVM)"
+    ],
+    "resumo_tecnico": "Aprovou a Orientação Técnica CPC 09 – Relato Integrado.",
+    "hash_sha256": "c1b45b1264101e6ef021b22460cd571b10e82f80556dae7d29685874b346dde2",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol014.md",
+    "documento_id": 61,
+    "total_chunks": 4,
+    "chunks_vetorizados": 4
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "18",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Comitê de Pronunciamentos Contábeis - CPC"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "-"
+    ],
+    "resumo_tecnico": "Aprova o Documento de Revisão de Pronunciamentos Técnicos nº 17 emitido pelo Comitê de Pronunciamentos Contábeis – CPC.",
+    "hash_sha256": "fc0baf4134c04b32698cb036dcd86af0d13fbf14bd9e28cc7e18165b06821c39",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol018.md",
+    "documento_id": 62,
+    "total_chunks": 3,
+    "chunks_vetorizados": 3
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "28",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "CPC",
+      "Comitê de Pronunciamentos Contábeis"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Não informado"
+    ],
+    "resumo_tecnico": "O Presidente da CVM torna público que o Colegiado, em reunião realizada em 14 de abril de 2021, aprovou a Resolução que torna obrigatória para as companhias abertas o Pronunciamento Técnico CPC para Entidades em Liquidação, emitido pelo Comitê de Pronunciamentos Contábeis - CPC, anexo à presente Resolução.",
+    "hash_sha256": "79104ff67e49fa1237be5bdc0aa4b0580d1162d97c79503094c17ae1c14f2da4",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol028.md",
+    "documento_id": 63,
+    "total_chunks": 116,
+    "chunks_vetorizados": 116
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "41",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "CPC",
+      "Lei nº 6.404",
+      "Lei nº 6.385"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Nenhuma"
+    ],
+    "resumo_tecnico": "Aprova a revisão de Pronunciamento Técnico nº 18 do CPC",
+    "hash_sha256": "da0de17533bb79ca50b7c2d2d8479991d44d8ed942c9fca43a6758bd54778509",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol041.md",
+    "documento_id": 64,
+    "total_chunks": 6,
+    "chunks_vetorizados": 6
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "42",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "CPC"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Deliberação CVM nº563"
+    ],
+    "resumo_tecnico": "Aprova o Pronunciamento Técnico CPC 50 – Contratos de Seguros.",
+    "hash_sha256": "168969095c105a14a9039ee986743149392b5aa192ba6575221dd13ecd5c5700",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol042.md",
+    "documento_id": 65,
+    "total_chunks": 4,
+    "chunks_vetorizados": 4
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "nº 58",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "CPC"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Regras de Operação da CVM - ROP nº 213/2018"
+    ],
+    "resumo_tecnico": "Aprova o Documento de Revisão de Pronunciamentos Técnicos nº 19, emitido pelo Comitê de Pronunciamentos Contábeis – CPC",
+    "hash_sha256": "fab13a2d144614bc4a669258d26f8ae8a715a1e6bfd29b6b525beb6ff04d0b2e",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol058.md",
+    "documento_id": 66,
+    "total_chunks": 3,
+    "chunks_vetorizados": 3
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "68",
+    "status_vigencia": "REVOGADA",
+    "entidades_citadas": [
+      "CMC",
+      "Deliberação CVM nº 659"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Deliberação CVM nº 659"
+    ],
+    "resumo_tecnico": "Ratificação da Decisão 31/10 do CMC do MERCOSUL que trata da Regulamentação Mínima do Mercado de Valores Mobiliários sobre a Elaboração e Divulgação das Demonstrações Financeiras, revogando a Deliberação CVM nº 659",
+    "hash_sha256": "0a0cf2cbafb76b4f4e4b0a5cb708f869bd8d0b0d260c8614e7bf07bf94065187",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol068.md",
+    "documento_id": 67,
+    "total_chunks": 5,
+    "chunks_vetorizados": 5
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "nº 71",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "CPC 15(R1)"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "n/a"
+    ],
+    "resumo_tecnico": "Aprova a Consolidação do Pronunciamento Técnico CPC 15(R1) do Comitê de Pronunciamentos Contábeis - CPC, que trata de combinação de negócios.",
+    "hash_sha256": "3b1e92d9649ffbe0faa146a15090de969d57dd054f1878f41a737dcfc12d5f3a",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol071.md",
+    "documento_id": 68,
+    "total_chunks": 4,
+    "chunks_vetorizados": 4
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "72",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "CPC"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "CPC25"
+    ],
+    "resumo_tecnico": "Provisões, passivos contingentes e ativos contingentes",
+    "hash_sha256": "3919444fede6148b6c1e25e4542cbdc100d60f91e68cf994550f7449214b07c0",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol072.md",
+    "documento_id": 69,
+    "total_chunks": 4,
+    "chunks_vetorizados": 4
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "73",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Pronunciamento_Técnico_CPC_27"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "CPC_27"
+    ],
+    "resumo_tecnico": "Esta Resolução aprova a Consolidação do Pronunciamento Técnico CPC 27, do Comitê de Pronunciamentos Contábeis - CPC, que trata de ativo imobilizado.",
+    "hash_sha256": "11cd0e91f12407cd60c65a177e174d63552445e056576b5366fb63fbd5f42d39",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol073.md",
+    "documento_id": 70,
+    "total_chunks": 4,
+    "chunks_vetorizados": 4
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "Resolução CVM nº 74",
+    "status_vigencia": "ALTERADA",
+    "entidades_citadas": [
+      "CPC 29",
+      "Decreto nº 10.139"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Decreto nº 10.139"
+    ],
+    "resumo_tecnico": "O documento estabelece a obrigatoriedade do Pronunciamento Técnico CPC 29, referente a ativos biológicos e produtos agrícolas, para as companhias abertas.",
+    "hash_sha256": "bac1717231be1bd53aa51a86589e3c346ec6d7bfad43f6b49ec4da90633b824e",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol074.md",
+    "documento_id": 71,
+    "total_chunks": 4,
+    "chunks_vetorizados": 4
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "Resolução CVM nº 75",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "CPC 37(R1)"
+    ],
+    "normas_revogadas_ou_alteradas": [],
+    "resumo_tecnico": "Aprova a Consolidação do Pronunciamento Técnico CPC 37(R1), do Comitê de Pronunciamentos Contábeis, que trata da adoção inicial das normas internacionais de contabilidade.",
+    "hash_sha256": "f6983ce57038df28f937df1f116d67ec3854d75fb7eeada47e40db7424c8b779",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol075.md",
+    "documento_id": 72,
+    "total_chunks": 4,
+    "chunks_vetorizados": 4
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "76",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "CPC",
+      "CVM"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Nenhuma Norma Revogada/Alterada nessa Resolução CVM 76"
+    ],
+    "resumo_tecnico": "Aprova a Consolidação do Pronunciamento Técnico CPC 48, do Comitê de Pronunciamentos Contábeis - CPC, que trata de instrumentos financeiros.",
+    "hash_sha256": "07d93295a34c825be5ef4d0bd0db1f77f332204db1d50eafb65c40533ef2588c",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol076.md",
+    "documento_id": 73,
+    "total_chunks": 4,
+    "chunks_vetorizados": 4
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "89",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "CPC"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Nenhuma norma revogada ou alterada"
+    ],
+    "resumo_tecnico": "Aprova o Documento de Revisão de Pronunciamentos Técnicos nº 20, emitido pelo Comitê de Pronunciamentos Contábeis – CPC.",
+    "hash_sha256": "f3a030c59acde58ef8e07587f8bbeeb7af8b5295f53722101f6fbe3733194d7d",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol089.md",
+    "documento_id": 74,
+    "total_chunks": 5,
+    "chunks_vetorizados": 5
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "Resolução CVM nº 90/2022",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [],
+    "normas_revogadas_ou_alteradas": [],
+    "resumo_tecnico": "Aprova a Consolidação do Pronunciamento Técnico CPC 01(R1) do Comitê de Pronunciamentos Contábeis – CPC, que trata de redução ao valor recuperável de ativos.",
+    "hash_sha256": "e7ae5c1c5f7815d171db1cfe1970b3d0e97a1971f9920b46fcb955eac589fb20",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol090.md",
+    "documento_id": 75,
+    "total_chunks": 4,
+    "chunks_vetorizados": 4
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "91",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "CPC 02(R2)"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Nenhuma norma revogada ou alterada foi mencionada na resolução."
+    ],
+    "resumo_tecnico": "Aprovada a Consolidação do Pronunciamento Técnico CPC 02(R2) do Comitê de Pronunciamentos Contábeis - CPC, que trata sobre efeito das mudanças nas taxas de câmbio e conversão de demonstrações contábeis.",
+    "hash_sha256": "0ff44270d787436c2b6d54b84a95d5e6904ac79cb2b245424abc03e11d60efce",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol091.md",
+    "documento_id": 76,
+    "total_chunks": 4,
+    "chunks_vetorizados": 4
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "92",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Lei n° 6.404, de 15 de dezembro de 1976",
+      "Lei n° 6.385, de 7 de dezembro de 197",
+      "Decreto nº 10.139, de 28 de novembro de 2019"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "CPC 03(R1)"
+    ],
+    "resumo_tecnico": "Aprovado o Pronunciamento Técnico CPC 03(R2) do Comitê de Pronunciamentos Contábeis – CPC, que trata sobre demonstração dos fluxos de caixa.",
+    "hash_sha256": "748ee5878cfa8cc0a8a55e49bff38da30f5b817a6a6ae1a2c78017eeec1dafcf",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol092.md",
+    "documento_id": 77,
+    "total_chunks": 4,
+    "chunks_vetorizados": 4
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "93",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "CPC",
+      "CPC 04(R1)"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Delibera"
+    ],
+    "resumo_tecnico": "Aprova a Consolidação do Pronunciamento Técnico CPC 04(R1) do Comitê de Pronunciamentos Contábeis – CPC, que trata de ativo intangível.",
+    "hash_sha256": "cecd48177cd1f25a18332a85d30f224237cbb80e48b11f00d408d4e08e56ef5b",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol093.md",
+    "documento_id": 78,
+    "total_chunks": 4,
+    "chunks_vetorizados": 4
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "94",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "CPC 05(R1)"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Nenhuma norma revogada ou alterada mencionada no texto."
+    ],
+    "resumo_tecnico": "Aprova a Consolidação do Pronunciamento Técnico CPC 05(R1) do Comitê de Pronunciamentos Contábeis – CPC, que trata de divulgação sobre partes relacionadas.",
+    "hash_sha256": "b6406b611afb32222b02604e8a0015d0b55f7a731c75e47c7e745e4f928025a8",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol094.md",
+    "documento_id": 79,
+    "total_chunks": 4,
+    "chunks_vetorizados": 4
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "95",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "CPC"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Deliberação 787"
+    ],
+    "resumo_tecnico": "Aprova a Consolidação do Pronunciamento Técnico CPC 06(R2) do Comitê de Pronunciamentos Contábeis – CPC, que trata de arrendamentos.",
+    "hash_sha256": "7a0ed7d803ef5744fb66ad43d9676ac0feedfb5f3be8db10f95cfe4396129311",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol095.md",
+    "documento_id": 80,
+    "total_chunks": 4,
+    "chunks_vetorizados": 4
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "96",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Lei no 6.404",
+      "Lei no 6.385",
+      "Decreto nº 10.139"
+    ],
+    "normas_revogadas_ou_alteradas": [],
+    "resumo_tecnico": "Aprovado pelo Colegiado da CVM em 14 de abril de 2022, este Pronunciamento Técnico do CPC trata de subvenção e assistência governamentais. É obrigatório para as companhias abertas em conformidade com as leis e decretos mencionados.",
+    "hash_sha256": "92119927268d2bf572eb1da63868465332e9081eafe80e24f103bb7f1258f8cb",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol096.md",
+    "documento_id": 81,
+    "total_chunks": 4,
+    "chunks_vetorizados": 4
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "CVM nº 97",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "CPC 10(R1)",
+      "CPC",
+      "Decreto nº 10.139"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Nenhuma norma específica é mencionada como revogada ou alterada nesta resolução"
+    ],
+    "resumo_tecnico": "Esta resolução da CVM aprova a consolidação do Pronunciamento Técnico CPC 10(R1), que trata de pagamento baseado em ações, emitido pelo Comitê de Pronunciamentos Contábeis - CPC. A aprovação ocorreu em reunião do Colegiado em 14 de abril de 2022, baseada em artigos da Lei nº 6.404, Lei nº 6.385 e Decreto nº 10.139.",
+    "hash_sha256": "e04245b0727a6eece5b36e4bd7e3bdc0d885db336649cf4f8ff51be8924c1538",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol097.md",
+    "documento_id": 82,
+    "total_chunks": 4,
+    "chunks_vetorizados": 4
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "nº 98",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "CPC",
+      "Comitê de Pronunciamentos Contábeis"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "De..."
+    ],
+    "resumo_tecnico": "Aprova a Consolidação do Pronunciamento Técnico CPC 11 do Comitê de Pronunciamentos Contábeis – CPC, que trata sobre contratos de seguro.",
+    "hash_sha256": "3cac5c855440a733052997b6180f0f5219ec6666c4fec66530c7ce3cf76f72a2",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol098.md",
+    "documento_id": 83,
+    "total_chunks": 4,
+    "chunks_vetorizados": 4
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "99",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [],
+    "normas_revogadas_ou_alteradas": [
+      "Deliberação nº 575, de 05 de junho"
+    ],
+    "resumo_tecnico": "Aprova a Consolidação do Pronunciamento Técnico CPC 16(R1) do Comitê de Pronunciamentos Contábeis – CPC, que trata de estoques.",
+    "hash_sha256": "0b7a7037b4e47ca578242b548ea0fb465781aef40dbbcbbaee3b85edc6c32087",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol099.md",
+    "documento_id": 84,
+    "total_chunks": 4,
+    "chunks_vetorizados": 4
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "Resolução CVM nº 100/2022",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [],
+    "normas_revogadas_ou_alteradas": [],
+    "resumo_tecnico": "Aprova a Consolidação do Pronunciamento Técnico CPC 19(R2) do Comitê de Pronunciamentos Contábeis – CPC, que trata de negócios em conjunto. (Publicada no DOU de 23.05.2022) (Retificada no DOU de 25.05.2022)",
+    "hash_sha256": "b40326db56d6e26ceb51bb68aa4ed2759f1c50bcacdf84fec4b6d434f899ae8c",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol100.md",
+    "documento_id": 85,
+    "total_chunks": 4,
+    "chunks_vetorizados": 4
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "Resolução CVM nº 101/2022",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [],
+    "normas_revogadas_ou_alteradas": [],
+    "resumo_tecnico": "Aprova a Consolidação do Pronunciamento Técnico CPC 20(R1) do Comitê de Pronunciamentos Contábeis – CPC, que trata de custos de empréstimos.",
+    "hash_sha256": "a17b8d98eb8c737edbbc852c1e2a465bf675e666a23eff084365a01073fa4451",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol101.md",
+    "documento_id": 86,
+    "total_chunks": 4,
+    "chunks_vetorizados": 4
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "102",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [],
+    "normas_revogadas_ou_alteradas": [],
+    "resumo_tecnico": "Aprovada a Consolidação do Pronunciamento Técnico CPC 21(R1) do Comitê de Pronunciamentos Contábeis – CPC, que trata de demonstração intermediária.",
+    "hash_sha256": "0a8b91cb56fb33234fab5f0729d483a8fcfa6fe154c05581a03fbe970b931e5a",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol102.md",
+    "documento_id": 87,
+    "total_chunks": 4,
+    "chunks_vetorizados": 4
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "Resolução CVM nº 103",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Lei n° 6.404",
+      "Lei n° 6.385",
+      "Decreto nº 10.139"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "(Art. 2º) Fica revoga..."
+    ],
+    "resumo_tecnico": "Aprova a Consolidação do Pronunciamento Técnico CPC 22 do Comitê de Pronunciamentos Contábeis – CPC, que trata de informações por segmento.",
+    "hash_sha256": "a83d9ec9852e59e53d02c3c8468406b26b27a92704d972ff714fefebbdd80b70",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol103.md",
+    "documento_id": 88,
+    "total_chunks": 4,
+    "chunks_vetorizados": 4
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "104",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Comitê de Pronunciamentos Contábeis (CPC)"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Artigos 5º e 14 do Decreto nº 10.139, de 28 de novembro de 2019"
+    ],
+    "resumo_tecnico": "Aprova a Consolidação do Pronunciamento Técnico CPC 23 do CPC, que trata de políticas contábeis, mudança de estimativa e retificação de erro.",
+    "hash_sha256": "ce62da0bc54cb4dee9b2c53f56ad02f15bd98294fc62bdfc84de9a69e26ec255",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol104.md",
+    "documento_id": 89,
+    "total_chunks": 4,
+    "chunks_vetorizados": 4
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "105",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "CPC"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Deliberação 593"
+    ],
+    "resumo_tecnico": "Esta resolução aprova a Consolidação do Pronunciamento Técnico CPC 24 do Comitê de Pronunciamentos Contábeis – CPC, que trata de evento subsequente. Esta aprovação torna obrigatório o uso deste pronunciamento para as companhias abertas.",
+    "hash_sha256": "987676b0384b1b0885715a6200425a0c5b8e282f701406b886790ab2ad048b84",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol105.md",
+    "documento_id": 90,
+    "total_chunks": 4,
+    "chunks_vetorizados": 4
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "106",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "CPC"
+    ],
+    "normas_revogadas_ou_alteradas": [],
+    "resumo_tecnico": "Aprova a Consolidação do Pronunciamento Técnico CPC 26(R1) do Comitê de Pronunciamentos Contábeis – CPC, que trata da Apresentação das Demonstrações Contábeis.",
+    "hash_sha256": "8b3e2a4700fb0bed995e05efbd62d0d44af36c880fbf82326fad3449fac3fa37",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol106.md",
+    "documento_id": 91,
+    "total_chunks": 4,
+    "chunks_vetorizados": 4
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "107",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "CPC"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      ""
+    ],
+    "resumo_tecnico": "Este texto é uma resolução da Comissão de Valores Mobiliários (CVM) aprovando a Consolidação do Pronunciamento Técnico CPC 28, que trata da propriedade para investimento.",
+    "hash_sha256": "b4f214139354346cff92eac4be2aef998bb081be41e55c55a146029fdb4c4f96",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol107.md",
+    "documento_id": 92,
+    "total_chunks": 4,
+    "chunks_vetorizados": 4
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "108",
+    "status_vigencia": "ALTERADA",
+    "entidades_citadas": [
+      "CPC 31"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "CPC 31"
+    ],
+    "resumo_tecnico": "Norma que trata de ativo não-circulante mantido para venda e operação descontinuada.",
+    "hash_sha256": "a292c215ccd5405deabd7ef85f02a80406cd23bac50498915181cb7840cc7f21",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol108.md",
+    "documento_id": 93,
+    "total_chunks": 4,
+    "chunks_vetorizados": 4
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "109",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "CPC 32",
+      "Lei n° 6.404",
+      "Lei n° 6.385",
+      "Decreto nº 10.139"
+    ],
+    "normas_revogadas_ou_alteradas": [],
+    "resumo_tecnico": "Aprova a Consolidação do Pronunciamento Técnico CPC 32 do Comitê de Pronunciamentos Contábeis – CPC, que trata de tributos sobre o lucro.",
+    "hash_sha256": "871a6ef1a35b3c56e1f7a3c2f9cd05a65a3b7432a305e7f7e4154b41f072adca",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol109.md",
+    "documento_id": 94,
+    "total_chunks": 4,
+    "chunks_vetorizados": 4
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "CVM 110",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "CPC 33 (R1)"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Nenhuma norma revogada ou alterada mencionada na resolução."
+    ],
+    "resumo_tecnico": "Aprova a Consolidação do Pronunciamento Técnico CPC 33 (R1) do Comitê de Pronunciamentos Contábeis – CPC, que trata de benefícios a empregados.",
+    "hash_sha256": "fc7312466fb3123e1b46957a21532bc9acf165fd76e0db51c5e1c027aafd0601",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol110.md",
+    "documento_id": 95,
+    "total_chunks": 4,
+    "chunks_vetorizados": 4
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "111",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "CPC",
+      "Lei nº 6.404",
+      "Lei nº 6.385",
+      "Decreto nº 10.139"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Pronunciamento Técnico CPC 35 (R2) anteriormente em vigor"
+    ],
+    "resumo_tecnico": "Aprova a Consolidação do Pronunciamento Técnico CPC 35 (R2) do Comitê de Pronunciamentos Contábeis – CPC, que trata de demonstrações separadas.",
+    "hash_sha256": "7d0ca69c97f2cd07f7079939ef8a97d92ad7008d938fe495ba22d653bc7cbaf1",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol111.md",
+    "documento_id": 96,
+    "total_chunks": 4,
+    "chunks_vetorizados": 4
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "112",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [],
+    "normas_revogadas_ou_alteradas": [],
+    "resumo_tecnico": "Esta resolução da CVM aprova a Consolidação do Pronunciamento Técnico CPC 36 (R3) do Comitê de Pronunciamentos Contábeis – CPC, que trata especificamente de demonstrações consolidadas.",
+    "hash_sha256": "cd05f3fee64984ddf8b6f519b7cf1ffac66877f1ebe540b10ec66114fbea0f73",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol112.md",
+    "documento_id": 97,
+    "total_chunks": 4,
+    "chunks_vetorizados": 4
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "113",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "CPC"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "CPC 41 (Antigo)"
+    ],
+    "resumo_tecnico": "Aprova a Consolidação do Pronunciamento Técnico CPC 41 do Comitê de Pronunciamentos Contábeis – CPC, que trata da determinação e apresentação do resultado por ação.",
+    "hash_sha256": "5f40c3b14390456549f05258c6763b266033cb55c724028cce8a3912eb02b44f",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol113.md",
+    "documento_id": 98,
+    "total_chunks": 4,
+    "chunks_vetorizados": 4
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "CVM nº 114",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "CPC 45",
+      "Comitê de Pronunciamentos Contábeis - CPC"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Nenhuma norma específica revogada ou alterada"
+    ],
+    "resumo_tecnico": "Aprova a Consolidação do Pronunciamento Técnico CPC 45 do Comitê de Pronunciamentos Contábeis – CPC, que trata de divulgação de participações em outras entidades.",
+    "hash_sha256": "242439138944f3b97e70068bc47a290c505a06884435b768828cf038183fc747",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol114.md",
+    "documento_id": 99,
+    "total_chunks": 4,
+    "chunks_vetorizados": 4
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "nº 115",
+    "status_vigencia": "ALTERADA",
+    "entidades_citadas": [
+      "CPC 46",
+      "Lei n° 6.404, de 15 de dezembro de 1976",
+      "Lei n° 6.385, de 7 de dezembro de 1976",
+      "Decreto nº 10.139, de 28 de novembro de 2019"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "CPC 46"
+    ],
+    "resumo_tecnico": "Aprovou a Consolidação do Pronunciamento Técnico CPC 46 do Comitê de Pronunciamentos Contábeis – CPC, que trata de mensuração do valor justo",
+    "hash_sha256": "f489ae6ee912d4a2c2546193b49347a898073fb7148c3d17f22fcafb9f592d08",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol115.md",
+    "documento_id": 100,
+    "total_chunks": 4,
+    "chunks_vetorizados": 4
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "116",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "CPC",
+      "Lei 6.404",
+      "Lei 6.385",
+      "Decreto 10.139"
+    ],
+    "normas_revogadas_ou_alteradas": [],
+    "resumo_tecnico": "Aprovada a Consolidação do Pronunciamento Técnico CPC 47 do Comitê de Pronunciamentos Contábeis – CPC, que trata de receita de contrato com cliente.",
+    "hash_sha256": "de5671426542ad3cd9456cdfa2a69b1e7e36e9894b7eba73983201bcab9ac9c7",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol116.md",
+    "documento_id": 101,
+    "total_chunks": 4,
+    "chunks_vetorizados": 4
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "117",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "CPC"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Nenhuma"
+    ],
+    "resumo_tecnico": "Aprova a consolidação do Pronunciamento Técnico CPC 09 do Comitê de Pronunciamentos Contábeis – CPC, que trata sobre demonstração do valor adicionado",
+    "hash_sha256": "52c4b3d1f366469d83eff0d3bf209cbef2311ba06f701ed38b135a2e09bcecc8",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol117.md",
+    "documento_id": 102,
+    "total_chunks": 4,
+    "chunks_vetorizados": 4
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "118",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "CPC 18(R2)"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "CPC 18"
+    ],
+    "resumo_tecnico": "Aprova a Consolidação do Pronunciamento Técnico CPC 18(R2) do Comitê de Pronunciamentos Contábeis – CPC, que trata de investimento em coligada, em controlada e em empreendimento controlado em conjunto.",
+    "hash_sha256": "22154fe43baaa7623a1ee90785a13328f68eb90ddb66376369a93fc4ec24fe31",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol118.md",
+    "documento_id": 103,
+    "total_chunks": 4,
+    "chunks_vetorizados": 4
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "119",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Pronunciamento_Técnico_CPC_38"
+    ],
+    "normas_revogadas_ou_alteradas": [],
+    "resumo_tecnico": "Aprova a Consolidação do Pronunciamento Técnico CPC 38 do Comitê de Pronunciamentos Contábeis – CPC, que trata de Instrumentos Financeiros: Reconhecimento e Mensuração.",
+    "hash_sha256": "c94e3e1a0c574b4cc7b8a6a9aa5ff252d7e23fc5eae88a5df72069524e332a29",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol119.md",
+    "documento_id": 104,
+    "total_chunks": 4,
+    "chunks_vetorizados": 4
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "Resolução CVM nº 120",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "CPC 39",
+      "Comitê de Pronunciamentos Contábeis – CPC"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Norma(s) Revogada(s)/Alterada(s):"
+    ],
+    "resumo_tecnico": "Aprova a Consolidação do Pronunciamento Técnico CPC 39 do Comitê de Pronunciamentos Contábeis – CPC, que trata de Instrumentos Financeiros: Apresentação.",
+    "hash_sha256": "172750444b8d02061ef06ce0f4788e32120d16f7c3549acd14b06b8f37dad26a",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol120.md",
+    "documento_id": 105,
+    "total_chunks": 4,
+    "chunks_vetorizados": 4
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "121",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "CPC",
+      "CVM"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Pronunciamento_Tecnico_CPC_40"
+    ],
+    "resumo_tecnico": "Aprovado o Pronunciamento Técnico CPC 40 (R1) do Comitê de Pronunciamentos Contábeis (CPC), que trata de Instrumentos Financeiros: Evidenciação.",
+    "hash_sha256": "2101db18a13fcb6d99a776427559a78f8df1a56d483d02ba88fff84b6f51b9b6",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol121.md",
+    "documento_id": 106,
+    "total_chunks": 4,
+    "chunks_vetorizados": 4
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "122",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "CPC"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "INTERPRETAÇÃO TÉCNICA ICPC 01 (R1)"
+    ],
+    "resumo_tecnico": "Aprova a Consolidação e Interpretação Técnica ICPC 01 (R1) do CPC sobre contratos de concessão.",
+    "hash_sha256": "2266ded91d541a8e0179bd2d706f122ce2e4a1bbaa97971c846f1796511ec021",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol122.md",
+    "documento_id": 107,
+    "total_chunks": 4,
+    "chunks_vetorizados": 4
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "123",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [],
+    "normas_revogadas_ou_alteradas": [],
+    "resumo_tecnico": "Aprovada a Consolidação da Interpretação Técnica ICPC 07 do Comitê de Pronunciamentos Contábeis – CPC, que trata de distribuição de lucros in natura.",
+    "hash_sha256": "e94a6b4b4fca31d0efc0d234b2b16572dbc30442bca358e458885544133ec04d",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol123.md",
+    "documento_id": 108,
+    "total_chunks": 4,
+    "chunks_vetorizados": 4
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "124",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "CPC",
+      "ICPC 09"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Nenhuma norma foi revogada ou alterada por esta Resolução CVM."
+    ],
+    "resumo_tecnico": "Aprova a Consolidação da Interpretação Técnica ICPC 09 (R2) do Comitê de Pronunciamentos Contábeis – CPC",
+    "hash_sha256": "9a6fe555885ec0db8907b060e2c8aea6381d80f02afec9106f47ab56facf7090",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol124.md",
+    "documento_id": 109,
+    "total_chunks": 4,
+    "chunks_vetorizados": 4
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "125",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "ICPC 12",
+      "CPC",
+      "Lei n° 6.404",
+      "Lei n° 6.385",
+      "Decreto nº 10.139"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "ICPC 12",
+      "CPC",
+      "Lei n° 6.404",
+      "Lei n° 6.385",
+      "Decreto nº 10.139"
+    ],
+    "resumo_tecnico": "Esta resolução aprova a Consolidação da Interpretação Técnica ICPC 12 do Comitê de Pronunciamentos Contábeis (CPC), que trata de mudanças em passivos por desativação, restauração e outros passivos similares.",
+    "hash_sha256": "dd016593e61ef5a93791ead0ce1e13c80f53945b980a3f6ec5327c5926e1ed85",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol125.md",
+    "documento_id": 110,
+    "total_chunks": 4,
+    "chunks_vetorizados": 4
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "126",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Lei n° 6.404",
+      "Lei n° 6.385",
+      "Decreto nº 10.139"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "ICPC 13"
+    ],
+    "resumo_tecnico": "Aprova a Consolidação da Interpretação Técnica ICPC 13 do Comitê de Pronunciamentos Contábeis – CPC, que trata de direitos a participações decorrentes de fundos de desativação, restauração e reabilitação ambiental.",
+    "hash_sha256": "81ded864699e060cef0c95576edde65004e4e661aac522ce44008a160a82b625",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol126.md",
+    "documento_id": 111,
+    "total_chunks": 4,
+    "chunks_vetorizados": 4
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "127",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Lei n° 6.404, de 15 de dezembro de 1976",
+      "Lei n° 6.385, de 7 de dezembro de 1976",
+      "Decreto nº 10.139, de 28 de novembro de 2019"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "ICPC 16"
+    ],
+    "resumo_tecnico": "Norma que aprova a Consolidação da Interpretação Técnica ICPC 16 do CPC, que trata da extinção de passivos financeiros com instrumentos patrimoniais.",
+    "hash_sha256": "cec4bb34d06df9a00abdf1ecbbe53fb68decd4cc02f047a5b668fdfa7ed87407",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol127.md",
+    "documento_id": 112,
+    "total_chunks": 4,
+    "chunks_vetorizados": 4
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "128",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Decreto nº 10.139",
+      "Decreto nº 6.404",
+      "Decreto nº 6.385"
+    ],
+    "normas_revogadas_ou_alteradas": [],
+    "resumo_tecnico": "Aprovada a Consolidação da Interpretação Técnica ICPC 17 do CPC que trata de contratos de concessão: evidenciação.",
+    "hash_sha256": "469704da91d19c9b282c3fa9592167b005f9581635105b50dc3fe67d86640417",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol128.md",
+    "documento_id": 113,
+    "total_chunks": 4,
+    "chunks_vetorizados": 4
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "129",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "ICPC 18",
+      "CPC"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "ICPC 18 (antes de sua consolidação)"
+    ],
+    "resumo_tecnico": "Norma que trata de custos de remoção de estéril (stripping) de mina de superfície na fase de produção.",
+    "hash_sha256": "c7ee9a3e26585a3eabf10a12c26633a6757e1073c0441a7dc6e007b8c37959cd",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol129.md",
+    "documento_id": 114,
+    "total_chunks": 4,
+    "chunks_vetorizados": 4
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "130",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Lei n° 6.404",
+      "Lei n° 6.385",
+      "Decreto nº 10.139"
+    ],
+    "normas_revogadas_ou_alteradas": [],
+    "resumo_tecnico": "A resolução aprova a Consolidação da Interpretação Técnica ICPC 21, que trata de transação em moeda estrangeira e adiantamento.",
+    "hash_sha256": "801e33ec0b5ac9ca752cd7f1fb2e014bda2eb079fe18a2295f601f282b1fb725",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol130.md",
+    "documento_id": 115,
+    "total_chunks": 4,
+    "chunks_vetorizados": 4
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "131",
+    "status_vigencia": "ALTERADA",
+    "entidades_citadas": [
+      "Decreto 10.139/2019",
+      "Lei 6.404/1976",
+      "Lei 6.385/1976"
+    ],
+    "normas_revogadas_ou_alteradas": [],
+    "resumo_tecnico": "Aprova a Consolidação da Orientação Técnica OCPC 01 (R1) do Comitê de Pronunciamentos Contábeis, que trata sobre entidades de incorporação imobiliária.",
+    "hash_sha256": "f40a1e4f0b8fbc43f943e952571355dd9afd25727740a489aa55640250ff5f4b",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol131.md",
+    "documento_id": 116,
+    "total_chunks": 4,
+    "chunks_vetorizados": 4
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "132",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "CPC"
+    ],
+    "normas_revogadas_ou_alteradas": [],
+    "resumo_tecnico": "Aprova a Consolidação da Orientação Técnica OCPC 05 do Comitê de Pronunciamentos Contábeis, que trata sobre contratos de concessão.",
+    "hash_sha256": "568dfd286c9add5247adc02c4f620b762b81dd12787781a531313ce4440051dd",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol132.md",
+    "documento_id": 117,
+    "total_chunks": 4,
+    "chunks_vetorizados": 4
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "136",
+    "status_vigencia": "REVOGADA",
+    "entidades_citadas": [
+      "CPC",
+      "CVM"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "CPC 00(R2)"
+    ],
+    "resumo_tecnico": "Ratificação do Pronunciamento Técnico CPC 00(R2) do CPC",
+    "hash_sha256": "cf49f88124b1ca26c298eed07d36054fd3b1324a67679c9eec570f9783a74a93",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol136.md",
+    "documento_id": 118,
+    "total_chunks": 4,
+    "chunks_vetorizados": 4
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "137",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [],
+    "normas_revogadas_ou_alteradas": [
+      "CPC 08(R1)"
+    ],
+    "resumo_tecnico": "A resolução tem como principal objetivo ratificar o Pronunciamento Técnico CPC 08(R1) do Comitê de Pronunciamentos Contábeis (CPC), que trata sobre custos de transação e prêmios na emissão de títulos e valores mobiliários.",
+    "hash_sha256": "eff93c83552fff7824fbb11295062b53e2e031da98332a6fee11853a96b9798f",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol137.md",
+    "documento_id": 119,
+    "total_chunks": 4,
+    "chunks_vetorizados": 4
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "138",
+    "status_vigencia": "REVOGADA",
+    "entidades_citadas": [
+      "Lei nº 6.404",
+      "Lei nº 6.385",
+      "Decreto nº 10.139"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Pronunciamento Técnico CPC 12"
+    ],
+    "resumo_tecnico": "Ratifica o Pronunciamento Técnico CPC 12 do Comitê de Pronunciamentos Contábeis – CPC, que trata de ajuste a valor presente.",
+    "hash_sha256": "c0569b01e580745b41f9b3b5291dab730c40c8524c074b585daa553e16f5b3df",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol138.md",
+    "documento_id": 120,
+    "total_chunks": 4,
+    "chunks_vetorizados": 4
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "139",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "CPC",
+      "Comitê de Pronunciamentos Contábeis"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Pronunciamento Técnico CPC 42"
+    ],
+    "resumo_tecnico": "A Resolução CVM nº 139 ratifica o Pronunciamento Técnico CPC 42, que trata de contabilidade em economia hiperinflacionária.",
+    "hash_sha256": "3885454f6440c710ae297c631b5b73df76c9adf97c9a201a3afec3658f9af82d",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol139.md",
+    "documento_id": 121,
+    "total_chunks": 4,
+    "chunks_vetorizados": 4
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "140",
+    "status_vigencia": "REVOGADA",
+    "entidades_citadas": [
+      "CPC"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Pronunciamento Técnico CPC 43(R1)"
+    ],
+    "resumo_tecnico": "A resolução CVM nº 140 tem como objetivo ratificar o Pronunciamento Técnico CPC 43(R1) do Comitê de Pronunciamentos Contábeis (CPC), que trata da adoção inicial dos Pronunciamentos Técnicos CPC 15 a 41. Esta resolução foi aprovada em 04 de maio de 2022 e tornada pública em 15 de junho de 2022. O Art. 1º da resolução estabelece a ratificação da obrigatoriedade para as companhias abertas a adoção dos Pronunciamentos Técnicos CPC 15 a 41 conforme o Pronunciamento Técnico CPC 43(R1).",
+    "hash_sha256": "eec4ab10d787f40d793d616a1cfc30fbb3ecc8c385de6035e74e93a1c50155ab",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol140.md",
+    "documento_id": 122,
+    "total_chunks": 4,
+    "chunks_vetorizados": 4
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "141",
+    "status_vigencia": "REVOGADA",
+    "entidades_citadas": [
+      "CPC"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "CPC 44"
+    ],
+    "resumo_tecnico": "Ratifica o Pronunciamento Técnico CPC 44 do Comitê de Pronunciamentos Contábeis – CPC, que trata de demonstrações combinadas.",
+    "hash_sha256": "da9aca352425b07698ae77b7cc710edae10dd0be93ef562f89edb83173c692cc",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol141.md",
+    "documento_id": 123,
+    "total_chunks": 5,
+    "chunks_vetorizados": 5
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "142",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "ICPC 06",
+      "CPC"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "(nenhuma)"
+    ],
+    "resumo_tecnico": "Interpretação Técnica ICPC 06 sobre hedge de investimento líquido em operação no exterior",
+    "hash_sha256": "47469cedee64dec1f29983d926ed5ba4ff5e7dbd8c3bd6b39565e40d93113c21",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol142.md",
+    "documento_id": 124,
+    "total_chunks": 4,
+    "chunks_vetorizados": 4
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "143",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "ICPC 08 (R1)",
+      "Comitê de Pronunciamentos Contábeis - CPC"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Interpretação Técnica ICPC 08 (R1)"
+    ],
+    "resumo_tecnico": "Ratifica a Interpretação Técnica ICPC 08 (R1) do Comitê de Pronunciamentos Contábeis - CPC, que trata da contabilização da proposta de pagamento de dividendos.",
+    "hash_sha256": "29589223e4f31cf277c124860b9e933c511f3be0ebadc825547271066b7c20b6",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol143.md",
+    "documento_id": 125,
+    "total_chunks": 5,
+    "chunks_vetorizados": 5
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "144",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "CPC"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "ICPC 10"
+    ],
+    "resumo_tecnico": "Ratifica a Interpretação Técnica ICPC 10 do Comitê de Pronunciamentos Contábeis – CPC, que trata da aplicação inicial ao ativo imobilizado e à propriedade para investimento dos Pronunciamentos Técnicos CPCs 27, 28, 37 e 43.",
+    "hash_sha256": "1c75f2ced961a9bd1895fadbf62e1cbdda9e3f6d7848bf28c5599f82fe0458a5",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol144.md",
+    "documento_id": 126,
+    "total_chunks": 5,
+    "chunks_vetorizados": 5
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "145",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Interpretação Técnica ICPC 15",
+      "Comitê de Pronunciamentos Contábeis – CPC"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Interpretação Técnica ICPC 15"
+    ],
+    "resumo_tecnico": "Ratifica a Interpretação Técnica ICPC 15 do CPC sobre passivo decorrente de participação em mercado específico – resíduos de equipamentos eletroeletrônicos.",
+    "hash_sha256": "c0648772e66e06767d5211e85e633a4762824a41b3b3d1ca5226313cd4b95d2d",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol145.md",
+    "documento_id": 127,
+    "total_chunks": 4,
+    "chunks_vetorizados": 4
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "Resolução CVM nº 146",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "CPC",
+      "ICPC"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Deliberação CVM nº (Não especificada no texto)"
+    ],
+    "resumo_tecnico": "Ratifica a Interpretação Técnica ICPC 19 do Comitê de Pronunciamentos Contábeis – CPC, que trata de tributos.",
+    "hash_sha256": "682e8c6c3513a1f41cbd1ca8b512081595e683e351cbb9db4a2f2ddf17cc22b7",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol146.md",
+    "documento_id": 128,
+    "total_chunks": 4,
+    "chunks_vetorizados": 4
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "147",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "ICPC 20",
+      "CPC"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Interpretação Técnica ICPC 20"
+    ],
+    "resumo_tecnico": "Ratifica a Interpretação Técnica ICPC 20 do Comitê de Pronunciamentos Contábeis – CPC, que trata de limite de ativo de benefício definido, requisitos de custeio (funding) mínimo e sua interação.",
+    "hash_sha256": "19782ce44ec06a5fa79bbe4e2bae5dd4d306c040e406ab09812ac4660ed3dc69",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol147.md",
+    "documento_id": 129,
+    "total_chunks": 4,
+    "chunks_vetorizados": 4
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "148",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "ICPC 22",
+      "CPC",
+      "Lei n° 6.404",
+      "Lei n° 6.385",
+      "Decreto nº 10.139"
+    ],
+    "normas_revogadas_ou_alteradas": [],
+    "resumo_tecnico": "A ratificação da Interpretação Técnica ICPC 22 do CPC é uma decisão tomada pela CVM, que visa tratar incerteza sobre o tratamento de tributos sobre o lucro nas companhias abertas.",
+    "hash_sha256": "6716a159e3d9f076ae5cdc6f8aa5ad21e40e618b0c78f21d4942cd18047a27ca",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol148.md",
+    "documento_id": 130,
+    "total_chunks": 4,
+    "chunks_vetorizados": 4
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "149",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Comitê de Pronunciamentos Contábeis – CPC"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Interpretação Técnica ICPC 23"
+    ],
+    "resumo_tecnico": "Ratifica a Interpretação Técnica ICPC 23 do CPC, que trata da aplicação da abordagem de atualização monetária prevista no Pronunciamento Técnico CPC 42.",
+    "hash_sha256": "6b3cbd135b65cd67624d1562685ef8da7c8d712be52af79e2155a09c584fdf0b",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol149.md",
+    "documento_id": 131,
+    "total_chunks": 4,
+    "chunks_vetorizados": 4
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "150",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "OCPC 04",
+      "ICPC 02"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "OCPC 04",
+      "ICPC 02"
+    ],
+    "resumo_tecnico": "Ratificação da Orientação Técnica OCPC 04 para entidades de incorporação imobiliária brasileiras",
+    "hash_sha256": "0195de33be82572a831009e75a3becf5c262c71fc5c2a1a4983824dd077f6794",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol150.md",
+    "documento_id": 132,
+    "total_chunks": 4,
+    "chunks_vetorizados": 4
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "151",
+    "status_vigencia": "REVOGADA",
+    "entidades_citadas": [
+      "CPC_06"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "RESOLUÇÃO CVM Nº 195/23"
+    ],
+    "resumo_tecnico": "O Presidete da Comissão de Valores Mobiliários (CVM) torna público que o Colegiado aprovou a Ratificação da Orientação Técnica OCPC 06 do Comitê de Pronunciamentos Contábeis, que trata sobre a apresentação de informações financeiras pro forma.",
+    "hash_sha256": "6f1e123fd48403b9fa58014646a275ac74d0e5fe24dc50794fbaff38c6f740b4",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol151.md",
+    "documento_id": 133,
+    "total_chunks": 5,
+    "chunks_vetorizados": 5
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "152",
+    "status_vigencia": "REVOGADA",
+    "entidades_citadas": [
+      "Lei 6.404/1976",
+      "Lei 6.385/1976",
+      "Decreto 10.139/2019"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "OCPC 07"
+    ],
+    "resumo_tecnico": "Ratifica a Orientação Técnica OCPC 07 do Comitê de Pronunciamentos Contábeis, que trata sobre a evidenciação na divulgação dos relatórios contábil-financeiros de propósito geral.",
+    "hash_sha256": "3c041ea4aa7e7fb85dde9da5844a23a8a6652ad88aa1b56c07a9241c420ae5dd",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol152.md",
+    "documento_id": 134,
+    "total_chunks": 4,
+    "chunks_vetorizados": 4
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "Resolução CVM nº 153/2022",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [],
+    "normas_revogadas_ou_alteradas": [],
+    "resumo_tecnico": "Ratifica a Orientação Técnica OCPC 08 do Comitê de Pronunciamentos Contábeis, que trata do reconhecimento de determinados ativos e passivos nos relatórios contábil-financeiros de propósito geral das distribuidoras de energia elétrica emitidos de acordo com as normas brasileiras e internacionais de c",
+    "hash_sha256": "4b7fd2e01d90def67eaeabf703723614e372dbdb0d334dd0ad76cf420a3cf15a",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol153.md",
+    "documento_id": 135,
+    "total_chunks": 4,
+    "chunks_vetorizados": 4
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "Resolução CVM nº 155",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "International Accounting Standards Board - IASB"
+    ],
+    "normas_revogadas_ou_alteradas": [],
+    "resumo_tecnico": "Norma que dispõe sobre a elaboração e divulgação das demonstrações financeiras consolidadas, baseadas no padrão contábil internacional emitido pelo IASB.",
+    "hash_sha256": "1202b030f1798b5278e45e7517406561c4b7353732c95ad08b8c95795cfc9079",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol155.md",
+    "documento_id": 136,
+    "total_chunks": 9,
+    "chunks_vetorizados": 9
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "156",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Lei_6.385",
+      "Decreto_10.139"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Resolução CVM nº 122",
+      "Decreto 5.245",
+      "Resolução CVM nº 122"
+    ],
+    "resumo_tecnico": "Art. 1º - Esta Resolução rege a divulgação voluntária pelas companhias abertas de informações denominadas LAJIDA ( EBITDA) – Lucro Antes dos Juros, Impostos sobre Renda incluindo Contribuição Social sobre o Lucro Líquido, Depreciação e Amortização e LAJIR (EBIT) – Lucro Antes dos Juros e Impostos sobre a Renda incluindo Contribuição Social sobre o Lucro Líquido",
+    "hash_sha256": "7b6a173bf1bc525c1bafe25db4f74fada48a7d001fc1e8079e22f08baaebaa04",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol156.md",
+    "documento_id": 137,
+    "total_chunks": 17,
+    "chunks_vetorizados": 17
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "157",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [],
+    "normas_revogadas_ou_alteradas": [],
+    "resumo_tecnico": "",
+    "hash_sha256": "bc737b03401ce446e708e8993a27318e6faa0d429025dd0ef2a66747940282d4",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol157.md",
+    "documento_id": 138,
+    "total_chunks": 29,
+    "chunks_vetorizados": 29
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "176",
+    "status_vigencia": "ALTERADA",
+    "entidades_citadas": [
+      "CPC"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Nenhuma norma foi revogada ou alterada nesta resolução."
+    ],
+    "resumo_tecnico": "Esta norma visa tornar obrigatório o Documento de Revisão de Pronunciamentos Técnicos nº 21, emitido pelo Comitê de Pronunciamentos Contábeis – CPC, para as companhias abertas. Esta revisão entrou em vigor em 1º de janeiro de 2023, aplicando-se aos exercícios iniciados em, ou após, essa data.",
+    "hash_sha256": "e370656e4afa354f4a8a1abe62140c2b619fc2d9e1edccc3a97c72bd3df7fe11",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol176.md",
+    "documento_id": 139,
+    "total_chunks": 3,
+    "chunks_vetorizados": 3
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "188",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Comitê de Pronunciamentos Contábeis",
+      "Resolução CVM nº 137"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Resolução CVM nº 137 de 15 de junho de 2022"
+    ],
+    "resumo_tecnico": "Aprovada a revisão do Pronunciamento Técnico nº 22 pelo Comitê de Pronunciamentos Contábeis",
+    "hash_sha256": "8be4791b843ff2da0051a56a59644b689c850708f37d3bb57638b6321897d80e",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol188.md",
+    "documento_id": 140,
+    "total_chunks": 4,
+    "chunks_vetorizados": 4
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "CVM nº 189",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "CPC"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "CVM nº 152, de 15 de junho de 2022",
+      "OCPC 07(R1), de 15 de junho de 2022"
+    ],
+    "resumo_tecnico": "Obrigatórios para as companhias abertas a evidênciação na divulgação de relatórios financeiros para fins gerais, conforme a orientação técnica OCPC 07(R1).",
+    "hash_sha256": "95ee6518ec0e378fcd3db9f7751716a373785e6f683345023aa6bf2d81982ee9",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol189.md",
+    "documento_id": 141,
+    "total_chunks": 4,
+    "chunks_vetorizados": 4
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "190",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Lei no 6.404, de 15 de dezembro de 1976",
+      "Lei no 6.385, de 7 de dezembro de 1976"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Resolução CVM nº 138",
+      "de 15 de junho de 2022",
+      "na data em que esta Resolução entrar em vigor"
+    ],
+    "resumo_tecnico": "Aprova o Pronunciamento Técnico CPC 12 (R1) – Ajuste a Valor Presente",
+    "hash_sha256": "aff7a14b9058f663d6f0238f58e18d0b0ab3f39961ddf9fa5b126a577ca83229",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol190.md",
+    "documento_id": 142,
+    "total_chunks": 4,
+    "chunks_vetorizados": 4
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "191",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "CPC"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "CPC nº 23"
+    ],
+    "resumo_tecnico": "Aprova o Documento de Revisão de Pronunciamentos Técnicos CPC nº 23, tornando-o obrigatório para as companhias abertas",
+    "hash_sha256": "0436cc58229d0ec38bb766378c066e483c2741a7a8bec35302d2750a88856b5c",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol191.md",
+    "documento_id": 143,
+    "total_chunks": 3,
+    "chunks_vetorizados": 3
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "193",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "IOSCO"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "219/24",
+      "227/25",
+      "244/26"
+    ],
+    "resumo_tecnico": "Esta resolução da CVM estabelece as normas para a elaboração e divulgação do relatório de informações financeiras relacionadas à sustentabilidade, com base no padrão internacional ISSB.",
+    "hash_sha256": "d7112100f1226a432e00bbc39b0f2154f012fc749ba2f6272c52e9075678bc4e",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol193.md",
+    "documento_id": 144,
+    "total_chunks": 28,
+    "chunks_vetorizados": 28
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "197",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Comitê de Pronunciamentos Contábeis"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Aqui deveriam ser listados os documentos revogados ou alterados pela presente norma"
+    ],
+    "resumo_tecnico": "Aprova o Documento de Revisão de Pronunciamentos Técnicos nº 24, emitido pelo Comitê de Pronunciamentos Contábeis, tornando-o obrigatório para as companhias abertas a partir de 29 de dezembro de 2023.",
+    "hash_sha256": "df8665b952263e39b2b085a49ec49b4c9aff05818cb649d6e83a387719683290",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol197.md",
+    "documento_id": 145,
+    "total_chunks": 3,
+    "chunks_vetorizados": 3
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "Resolução CVM nº 199",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "CPC",
+      "Comitê de Pronunciamentos Contábeis"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Resolução CVM 117, de 03 de junho de 2022"
+    ],
+    "resumo_tecnico": "Aprova o Pronunciamento Técnico CPC 09 (R1) – Demonstração do Valor Adicionado",
+    "hash_sha256": "1146c41620ffdc716847bf22f2f619dc9b893878c1215171cd6a6ef7b45f1d2d",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol199.md",
+    "documento_id": 146,
+    "total_chunks": 5,
+    "chunks_vetorizados": 5
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "Resolução CVM nº 205",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Lei nº 6.404, de 15 de dezembro de 1976",
+      "Lei nº 6.385, de 7 de dezembro de 1976",
+      "Comitê de Pronunciamentos Contábeis – CPC"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Art. 1º",
+      "Art. 2º"
+    ],
+    "resumo_tecnico": "Aprova o Documento de Revisão de Pronunciamentos Técnicos nº 26, emitido pelo Comitê de Pronunciamentos Contábeis – CPC.",
+    "hash_sha256": "c502213222253c7c2906aaead15e94d43ece1fe37933b4e61e1912864314d1eb",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol205.md",
+    "documento_id": 147,
+    "total_chunks": 3,
+    "chunks_vetorizados": 3
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "211",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "CPC"
+    ],
+    "normas_revogadas_ou_alteradas": [],
+    "resumo_tecnico": "Aprova o Pronunciamento Técnico CPC 18 (R3) – Investimento em Coligada e em Empreendimento Controlado em Conjunto.",
+    "hash_sha256": "cc2a5eeba996fd8b70bfb328d22977633d17aa11b740a994548b284d0e965baa",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol211.md",
+    "documento_id": 148,
+    "total_chunks": 4,
+    "chunks_vetorizados": 4
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "212",
+    "status_vigencia": "ALTERADA",
+    "entidades_citadas": [
+      "ICPC"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "ICPC 09 (R3)"
+    ],
+    "resumo_tecnico": "Aprova a Interpretação Técnica ICPC 09 (R3) – Demonstrações Contábeis Individuais, Demonstrações Separadas, Demonstrações Consolidadas e Aplicação do Método da Equivalência Patrimonial, emitida pelo Comitê de Pronunciamentos Contábeis.",
+    "hash_sha256": "e0a800ddd544c5bfd2a6df2193ec442ef00a2c809d5b92c6ca247b4524086dbb",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol212.md",
+    "documento_id": 149,
+    "total_chunks": 4,
+    "chunks_vetorizados": 4
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "Resolução CVM nº 213/2024",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [],
+    "normas_revogadas_ou_alteradas": [],
+    "resumo_tecnico": "Aprova o Documento de Revisão de Pronunciamentos Técnicos nº 27, emitido pelo Comitê de Pronunciamentos Contábeis – CPC.",
+    "hash_sha256": "1a1d6b14c179d156a7b2794911b1a54641530cb4d9db16e7b781350208e0f44e",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol213.md",
+    "documento_id": 150,
+    "total_chunks": 3,
+    "chunks_vetorizados": 3
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "217",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "CBPS"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Não se aplicável"
+    ],
+    "resumo_tecnico": "Aprova o Pronunciamento Técnico CBPS nº 01",
+    "hash_sha256": "74911a5d98c39437b4e6cf2d24d00af46267d9906b23da15a0384cbd7a1fc990",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol217.md",
+    "documento_id": 151,
+    "total_chunks": 5,
+    "chunks_vetorizados": 5
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "218",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Lei_6404_1976",
+      "Lei_6385_1976"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Nenhuma norma foi revogada ou alterada"
+    ],
+    "resumo_tecnico": "Aprovado Pronunciamento Técnico CBPS nº 02 - Divulgações Relacionadas ao Clima, emitido pelo Comitê Brasileiro de Pronunciamentos de Sustentabilidade - CBPS.",
+    "hash_sha256": "91190484d3f76006f8f3383709b1b6a1c7f4180eb3a1558935a66413ad3d34d5",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol218.md",
+    "documento_id": 152,
+    "total_chunks": 5,
+    "chunks_vetorizados": 5
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "223",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "OCPC",
+      "CPC"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "-"
+    ],
+    "resumo_tecnico": "Aprova a Orientação Técnica OCPC 10 - Créditos de Carbono, Permissões de Emissões (allowances) e Créditos de Descarbonização (CBIO).",
+    "hash_sha256": "7c286774f90bde690796abe4c5b0e32bc096089541300f7b2cf47ab9c26ecd7f",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol223.md",
+    "documento_id": 153,
+    "total_chunks": 3,
+    "chunks_vetorizados": 3
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "237",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "CPC"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Resolução CVM Nº 106"
+    ],
+    "resumo_tecnico": "Aprova o Pronunciamentos Técnico CPC 51 – Apresentação e Divulgação nas Demonstrações Contábeis",
+    "hash_sha256": "de3d4b6e9595cd22853c451977f8869aaa902b1852749cb45803db154fd9e8ef",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol237.md",
+    "documento_id": 154,
+    "total_chunks": 4,
+    "chunks_vetorizados": 4
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "238",
+    "status_vigencia": "ALTERADA",
+    "entidades_citadas": [
+      "CPC_51"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "CPC_51"
+    ],
+    "resumo_tecnico": "Aprovado o Documento de Revisão de Pronunciamentos Técnicos nº 28 - Alterações decorrentes do Pronunciamento Técnico CPC 51",
+    "hash_sha256": "09a0dabae7a35e4e69233a03def95a24b14f3c57c0c441ced8332b211772ef47",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol238.md",
+    "documento_id": 155,
+    "total_chunks": 3,
+    "chunks_vetorizados": 3
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "242",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Lei nº 6.404",
+      "Lei nº 6.385"
+    ],
+    "normas_revogadas_ou_alteradas": [],
+    "resumo_tecnico": "Aprovação do Documento de Revisão de Pronunciamentos Técnicos nº 29, obrigando as companhias abertas a adotá-lo a partir do primeiro mês de 2026",
+    "hash_sha256": "f60729ee3ed14a8d2422a9b85b293b95226f6a85d2a9c91562b9b902dfe8d3e1",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol242.md",
+    "documento_id": 156,
+    "total_chunks": 3,
+    "chunks_vetorizados": 3
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "244",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Resolução CVM nº 193"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Art. 2º e o inciso III do Art. 5º da Resolução CVM nº 193"
+    ],
+    "resumo_tecnico": "Altera a Resolução CVM nº 193",
+    "hash_sha256": "fde1b0cb5df255aafa0f04f72794fb30500de1dfed1f422acc3c53453efb0fbc",
+    "caminho_arquivo": "data_lake/processed/Normas_Contabeis/resol244.md",
+    "documento_id": 157,
+    "total_chunks": 8,
+    "chunks_vetorizados": 8
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "4",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Lei_6385",
+      "Portaria_CVM_PTE_N_190"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Resolução_CVM_nº_4"
+    ],
+    "resumo_tecnico": "Promove alterações temporárias, em caráter experimental, em requisitos regulatórios estabelecidos pela Instrução CVM nº 588, de 13 de julho de 2017.",
+    "hash_sha256": "4ea018c8ba3d09e7b89baaa84ffc5f6d807e5b0601ca62dc8636f424396a10d8",
+    "caminho_arquivo": "data_lake/processed/Ofertas_Publicas/resol004.md",
+    "documento_id": 158,
+    "total_chunks": 7,
+    "chunks_vetorizados": 7
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "6",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Instrucao_CVM_541",
+      "Instrucao_CVM_260",
+      "Instrucao_CVM_433"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Instrucao_CVM_260",
+      "Instrucao_CVM_433",
+      "Instrucao_CVM_541"
+    ],
+    "resumo_tecnico": "Esta resolução da CVM estabelece regras para a emissão e distribuição de Certificados de Investimento relacionados à produção, distribuição, exibição e infraestrutura técnica de obras audiovisuais cinematográficas brasileiras.",
+    "hash_sha256": "8c0d79621a528f2b2afb77de1c9107c0cc5c4aa55baae55b128c8c81e4a2af2f",
+    "caminho_arquivo": "data_lake/processed/Ofertas_Publicas/resol006.md",
+    "documento_id": 159,
+    "total_chunks": 61,
+    "chunks_vetorizados": 61
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "8",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Instrucao_CVM_400",
+      "Instrucao_CVM_476",
+      "Instrucao_CVM_480",
+      "Instrucao_CVM_541",
+      "Instrucao_CVM_569"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Instrucao_CVM_569",
+      "Instrucao_CVM_400",
+      "Instrucao_CVM_476",
+      "Instrucao_CVM_480",
+      "Instrucao_CVM_541"
+    ],
+    "resumo_tecnico": "Dispõe sobre as ofertas públicas de distribuição de Certificado de Operações Estruturadas – COE e dos títulos de crédito Letra Financeira – LF e Letra Imobiliária Garantida – LIG realizadas com dispensa de registro, altera dispositivos das instruções mencionadas e revoga a Instrução CVM nº 569, de 14 de outubro de 2015.",
+    "hash_sha256": "ab917f1b27c727cb553841999640cc91fe6189b71662f2a09b2d29e7bdc58c8b",
+    "caminho_arquivo": "data_lake/processed/Ofertas_Publicas/resol008.md",
+    "documento_id": 160,
+    "total_chunks": 64,
+    "chunks_vetorizados": 64
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "27",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Lei_6385"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Deliberação_CVM_nº_860"
+    ],
+    "resumo_tecnico": "Dispensa a apresentação do boletim de subscrição em ofertas públicas de distribuição de valores mobiliários liquidadas por meio de sistema administrado por entidade administradora de mercados organizados de valores mobiliários, dispõe sobre a apresentação de documento de aceitação no âmbito de ofertas públicas e revoga a Deliberação CVM nº 860, de 22 de julho de 2020.",
+    "hash_sha256": "81bcf8f0b92288e900621c719c4ee11d7264f66ee974aca401d31cc7b814ba98",
+    "caminho_arquivo": "data_lake/processed/Ofertas_Publicas/resol027.md",
+    "documento_id": 161,
+    "total_chunks": 10,
+    "chunks_vetorizados": 10
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "84",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [],
+    "normas_revogadas_ou_alteradas": [
+      "401",
+      "550"
+    ],
+    "resumo_tecnico": "Esta resolução da CVM estabelece os registros de negociação e distribuição pública de Certificados de Potencial Adicional de Construção (CEPAC) e revoga as Instruções CVM nº 401 e nº 550",
+    "hash_sha256": "be19de05ffd05fe76d3d66baab92a71ea9eea764325c9ba5b9baae177c2997a6",
+    "caminho_arquivo": "data_lake/processed/Ofertas_Publicas/resol084.md",
+    "documento_id": 162,
+    "total_chunks": 62,
+    "chunks_vetorizados": 62
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "nº 85",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Instruções CVM nº 361",
+      "Instruções CVM nº 436",
+      "Instruções CVM nº 487",
+      "Instruções CVM nº 492",
+      "Instruções CVM nº 616"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Instruções CVM nº 361",
+      "Instruções CVM nº 436",
+      "Instruções CVM nº 487",
+      "Instruções CVM nº 492",
+      "Instruções CVM nº 616"
+    ],
+    "resumo_tecnico": "Norma regulatória da CVM que dispõe sobre as ofertas públicas de aquisição de ações de companhia aberta e revoga outras instruções anteriores",
+    "hash_sha256": "0a57f3278ddd76ee18b7fb17a263b68f6b236353adc6fba4cd57ad78573618ee",
+    "caminho_arquivo": "data_lake/processed/Ofertas_Publicas/resol085.md",
+    "documento_id": 163,
+    "total_chunks": 251,
+    "chunks_vetorizados": 251
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "86",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Resolucao_CVM_221_24",
+      "Instrucao_CVM_602_2018"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Instrucao_CVM_602_2018"
+    ],
+    "resumo_tecnico": "Esta resolução da CVM determina as regras para a oferta pública de distribuição de contratos de investimento coletivo hoteleiro e revoga uma instrução anterior.",
+    "hash_sha256": "2792f059bdeb7ce7ac2bfef692beb7c08f377bf0b54d0186fe8d09bc9a105cdb",
+    "caminho_arquivo": "data_lake/processed/Ofertas_Publicas/resol086.md",
+    "documento_id": 164,
+    "total_chunks": 121,
+    "chunks_vetorizados": 121
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "88",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Instrucao_CVM_588"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Instrucao_CVM_588"
+    ],
+    "resumo_tecnico": "Resolução do órgão regulador (CVM) que estabelece as regras para a oferta pública de valores mobiliários de sociedades empresárias de pequeno porte, mediante dispensa de registro por meio de plataforma eletrônica de investimento participativo.",
+    "hash_sha256": "b1cd2b2e88260eecd3f3f0d42c8bfaca4f2b8dcbd06bf5a4a9746202dc8148da",
+    "caminho_arquivo": "data_lake/processed/Ofertas_Publicas/resol088.md",
+    "documento_id": 165,
+    "total_chunks": 450,
+    "chunks_vetorizados": 450
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "160",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "CVM",
+      "Instruções CVM nº 400",
+      "Instruções CVM nº 471",
+      "Instruções CVM nº 476",
+      "Instruções CVM nº 530",
+      "Deliberações CVM nº 476",
+      "Deliberações CVM nº 533",
+      "Deliberações CVM nº 809",
+      "Deliberações CVM nº 818",
+      "Deliberações CVM nº 850"
+    ],
+    "normas_revogadas_ou_alteradas": [],
+    "resumo_tecnico": "Dispõe sobre as ofertas públicas de distribuição primária ou secundária de valores mobiliários e a negociação dos valores mobiliários ofertados nos mercados regulamentados, e revoga as instruções e deliberações mencionadas acima.",
+    "hash_sha256": "c0656efa7a2fd8e0d046250f3e4962405462ba222295ca19bdea728e1e9ccf62",
+    "caminho_arquivo": "data_lake/processed/Ofertas_Publicas/resol160.md",
+    "documento_id": 166,
+    "total_chunks": 436,
+    "chunks_vetorizados": 436
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "nº 161",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Lei nº 6.385, de 7 de dezembro de 1976"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Resolução CVM nº 173/22",
+      "Resolução CVM nº 207/24",
+      "Resolução CVM nº 222/24"
+    ],
+    "resumo_tecnico": "Aprovada em 7 de julho de 2022, a Resolução nº 161 da CVM estabelece as normas para o registro de coordenadores de ofertas públicas de distribuição de valores mobiliários e as regras, procedimentos e controles internos a serem observados na intermediação de tais ofertas. A resolução entra em vigor na data de publicação no Diário Oficial da União (DOU).",
+    "hash_sha256": "a337127292a248f76e869f457fd22ae8117c6dd759981c99020200ff02dc25b9",
+    "caminho_arquivo": "data_lake/processed/Ofertas_Publicas/resol161.md",
+    "documento_id": 167,
+    "total_chunks": 78,
+    "chunks_vetorizados": 78
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "163",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Lei nº 6.385",
+      "Decreto nº 2.044",
+      "Decreto nº 57.663"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Instrução CVM nº 566, de 31 de julho de 2015"
+    ],
+    "resumo_tecnico": "Esta resolução dispõe sobre a oferta pública de distribuição de nota promissória e revoga a Instrução CVM nº 566, de 31 de julho de 2015.",
+    "hash_sha256": "61ed3a5716fffa6ee7fa0b8ff17ce2dead33006166e435e82d539dd02cc17b51",
+    "caminho_arquivo": "data_lake/processed/Ofertas_Publicas/resol163.md",
+    "documento_id": 168,
+    "total_chunks": 30,
+    "chunks_vetorizados": 30
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "215",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Resolucao_CVM_85",
+      "Deliberacao_CVM_751",
+      "Deliberacao_CVM_756"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Resolucao_CVM_85",
+      "Deliberacao_CVM_751",
+      "Deliberacao_CVM_756"
+    ],
+    "resumo_tecnico": "Esta resolução visa estabelecer regras relacionadas às ofertas públicas de aquisição de ações de companhia aberta, revogando outras normas anteriores.",
+    "hash_sha256": "fa8a340e77947f66dcd715e80297a3d354da7fb0fbe72c164cf9404465b1e120",
+    "caminho_arquivo": "data_lake/processed/Ofertas_Publicas/resol215.md",
+    "documento_id": 169,
+    "total_chunks": 323,
+    "chunks_vetorizados": 323
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "43",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Lei_6385"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Instrucao_CVM_529_2012"
+    ],
+    "resumo_tecnico": "Institui a Ouvidoria no mercado de valores mobiliários e revoga a Instrução CVM nº 529",
+    "hash_sha256": "8ac971ec60dc0615f712fe8d4be5090a05c9748ab1446963586fa0c96e8ce134",
+    "caminho_arquivo": "data_lake/processed/Ouvidoria/resol043.md",
+    "documento_id": 170,
+    "total_chunks": 54,
+    "chunks_vetorizados": 54
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "50",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Instrucao_CVM_617",
+      "Nota_Explicativa_Instrucao_CVM_617"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Instrucao_CVM_617",
+      "Nota_Explicativa_Instrucao_CVM_617"
+    ],
+    "resumo_tecnico": "Esta norma estabelece as regulamentações para a prevenção à lavagem de dinheiro, ao financiamento do terrorismo e ao financiamento da proliferação de armas de destruição em massa no contexto do mercado de valores mobiliários. Ela também revoga duas normas anteriores: a Instrução CVM nº 617 e a Nota Explicativa à Instrução CVM nº 617.",
+    "hash_sha256": "69b84e5b17113706e28b831e6f26dfd18024254e0407d5185015d76e63478f20",
+    "caminho_arquivo": "data_lake/processed/PLD-FTP/resol050.md",
+    "documento_id": 171,
+    "total_chunks": 132,
+    "chunks_vetorizados": 132
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "210",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Lei nº 6.385, de 7 de dezembro de 1976"
+    ],
+    "normas_revogadas_ou_alteradas": [],
+    "resumo_tecnico": "A presente Resolução dispõe sobre procedimentos, prazos, regras de conduta e regras de transparência aplicáveis a custodiantes, intermediários, depositários centrais, entidades registradora s e administradores de carteiras de valores mobiliários, na recepção e processamento de solicitações de portabilidade de valores mobiliários, bem como de eventuais direitos e ônus a eles atribuídos. A Resolução não se aplica a solicitações de portabilidade envolvendo contratos derivativos.",
+    "hash_sha256": "98322e9b9fe5d1c79d98b0f3c68b2fb51d656e81aa9b5a52b27e74dc61e7f627",
+    "caminho_arquivo": "data_lake/processed/Portabilidade/resol210.md",
+    "documento_id": 172,
+    "total_chunks": 67,
+    "chunks_vetorizados": 67
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "CVM nº 24",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Decretos",
+      "Leis",
+      "Portarias"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "RESOLUÇÕES CVM Nº 40/21, 66/22, 159/22, 177/23, 179/23, 186/23, 201/24, 203/24, 220/24, 228/25, 233/25, 239/26, 241/26, 243/26 E 246/26."
+    ],
+    "resumo_tecnico": "Aprova o Regimento Interno da Comissão de Valores Mobiliários.",
+    "hash_sha256": "e06d3e2dfe78a956de73c185aba3245026eaaf539579f356613282e5492ec3ed",
+    "caminho_arquivo": "data_lake/processed/Regimento_Interno/resol024.md",
+    "documento_id": 173,
+    "total_chunks": 3,
+    "chunks_vetorizados": 3
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "45",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Instruções_CVM_607",
+      "Instruções_CVM_613",
+      "Instruções_CVM_624",
+      "Deliberações_CVM_501",
+      "Deliberações_CVM_855",
+      "Deliberações_CVM_861"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Instruções_CVM_607",
+      "Instruções_CVM_613",
+      "Instruções_CVM_624",
+      "Deliberações_CVM_501",
+      "Deliberações_CVM_855",
+      "Deliberações_CVM_861"
+    ],
+    "resumo_tecnico": "Dispõe sobre o rito dos procedimentos relativos à atuação sancionadora no âmbito da Comissão de Valores Mobiliários, e revoga as Instruções CVM nº 607, de 17 de junho de 2019, nº 613, de 30 de agosto de 2019, nº 624, de 13 de maio de 2020, e as Deliberações CVM nº 501, de 3 de março de 2006, nº 855, de 30 de abril de 2020, e nº 861, de 23 de julho de 2020. (Publicada no DOU de 02.09.2021) (Retificada no DOU de 10.09.2021)",
+    "hash_sha256": "a3435615f91b612723379cc9f0abb133275cb47297a9247a51d064d8509a17e7",
+    "caminho_arquivo": "data_lake/processed/Ritos_Processuais/resol045.md",
+    "documento_id": 174,
+    "total_chunks": 352,
+    "chunks_vetorizados": 352
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "46",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Deliberações CVM"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Deliberações CVM nº 463",
+      "Deliberações CVM nº 468",
+      "Deliberações CVM nº 510",
+      "Deliberações CVM nº 558",
+      "Deliberações CVM nº 771",
+      "Deliberações CVM nº 780",
+      "Deliberações CVM nº 814",
+      "Deliberações CVM nº 819"
+    ],
+    "resumo_tecnico": "Esta resolução estabelece procedimentos para a tramitação de processos administrativos não sancionadores no âmbito do Colegiado da Comissão de Valores Mobiliários e anula um conjunto de deliberações CVM antigas.",
+    "hash_sha256": "bf72eeabc2bb7031bd204e5f95a5470cd667e2aac47c16c84df7ddcaeda0b2b0",
+    "caminho_arquivo": "data_lake/processed/Ritos_Processuais/resol046.md",
+    "documento_id": 175,
+    "total_chunks": 33,
+    "chunks_vetorizados": 33
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "Resolução CVM nº 47",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Lei nº 6.385, de 7 de dezembro de 1976",
+      "Decreto nº 10.139, de 28 de novembro de 2019"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Instrução CVM nº 608, de 25 de junho de 2019"
+    ],
+    "resumo_tecnico": "Dispõe sobre multas cominatórias aplicadas pela CVM, e revoga a Instrução CVM nº 608, de 25 de junho de 2019.",
+    "hash_sha256": "c3342c47320f45d07f6d970e94c756c085f90dead77089c52d71fcd08fc2ad6f",
+    "caminho_arquivo": "data_lake/processed/Ritos_Processuais/resol047.md",
+    "documento_id": 176,
+    "total_chunks": 77,
+    "chunks_vetorizados": 77
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "48",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Deliberação_CVM_481",
+      "Deliberação_CVM_710"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Deliberação_CVM_481",
+      "Deliberação_CVM_710"
+    ],
+    "resumo_tecnico": "Esta resolução dispõe sobre a concessão de vista de processos administrativos e sobre os procedimentos de acesso à informação previstos na Lei nº 12.527, de 18 de novembro de 2011, no âmbito da CVM, e revoga as Deliberações CVM nº 481, de 29 de abril de 2005, e nº 710, de 28 de maio de 2013.",
+    "hash_sha256": "6eeda7ca19d029f5729b4cc49d348b9bce7890d87aed5e2458a647c652f8373c",
+    "caminho_arquivo": "data_lake/processed/Ritos_Processuais/resol048.md",
+    "documento_id": 177,
+    "total_chunks": 29,
+    "chunks_vetorizados": 29
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "Resolução CVM nº 67",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Lei nº 6.385",
+      "Lei nº 13.874",
+      "Decreto nº 10.411"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Resolução CVM Nº 248/26"
+    ],
+    "resumo_tecnico": "Esta resolução dispõe sobre o processo de normatização da Comissão de Valores Mobiliários – CVM",
+    "hash_sha256": "b1ae15351a953216d1e907e60a77e99ffda78a85c697f97feb43bd65c3377af0",
+    "caminho_arquivo": "data_lake/processed/Ritos_Processuais/resol067.md",
+    "documento_id": 178,
+    "total_chunks": 127,
+    "chunks_vetorizados": 127
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "29",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Instrução CVM nº 626"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Instrução CVM nº 626, de 15 de maio de 2020"
+    ],
+    "resumo_tecnico": "Esta resolução define as regras para a criação e operação de ambientes regulatórios experimentais (sandbox regulatórios) e revoga a Instrução CVM nº 626.",
+    "hash_sha256": "cde17518d0f164ad69daf3dcbaeedd36d0bb2940da693d2f44da174b43ce745b",
+    "caminho_arquivo": "data_lake/processed/Sandbox_Regulatório/resol029.md",
+    "documento_id": 179,
+    "total_chunks": 68,
+    "chunks_vetorizados": 68
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "2",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Decreto CVM nº 10.139",
+      "Instrucao_CVM_nº 607"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Instrucao CVM nº 48",
+      "Outros atos sem caráter normativo"
+    ],
+    "resumo_tecnico": "Revoga as Instruções CVM nº 48 e outras que sejam consideradas de caráter normativo e outros atos sem caráter normativo, como parte do processo de revisão e a consolidação dos atos normativos",
+    "hash_sha256": "b374e0cfd8e617fadb7f0a0f3e63384f940be9bb885771108e721f39d3627e4c",
+    "caminho_arquivo": "data_lake/processed/Sem_Tag/resol002.md",
+    "documento_id": 180,
+    "total_chunks": 14,
+    "chunks_vetorizados": 14
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "nº 3",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Instrução_CVM_nº_332",
+      "Instrução_CVM_nº_359",
+      "Instrução_CVM_nº_471",
+      "Instrução_CVM_nº_476",
+      "Instrução_CVM_nº_480",
+      "Instrução_CVM_nº_555"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Instrução_CVM_nº_332",
+      "Instrução_CVM_nº_359",
+      "Instrução_CVM_nº_471",
+      "Instrução_CVM_nº_476",
+      "Instrução_CVM_nº_480",
+      "Instrução_CVM_nº_555"
+    ],
+    "resumo_tecnico": "A Resolução CVM nº 3, de 11 de agosto de 2020, visa alterar e adicionar dispositivos à Instrução CVM nº 332, 359, 471, 476, 480 e 555. A alteração e a adição dos dispositivos são fundamentadas na Lei nº 6.385, de 7 de dezembro de 1976, Artigos 8º, I, 19 e 21.",
+    "hash_sha256": "9a31f855a1f44da852e49a18088cf5391efc8a8fa91e81835f043fc018e9a081",
+    "caminho_arquivo": "data_lake/processed/Sem_Tag/resol003.md",
+    "documento_id": 181,
+    "total_chunks": 87,
+    "chunks_vetorizados": 87
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "Resolução CVM nº 5",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Instrução_CVM_nº 481"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Instrução_CVM_nº 481"
+    ],
+    "resumo_tecnico": "Altera a Instrução CVM nº 481, de 17 de dezembro de 2009.",
+    "hash_sha256": "61b27cab9bc47dcf574d73bab5625b7373a91fbf3d4565e97e0b849447668b0a",
+    "caminho_arquivo": "data_lake/processed/Sem_Tag/resol005.md",
+    "documento_id": 182,
+    "total_chunks": 4,
+    "chunks_vetorizados": 4
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "Resolução CVM nº 7",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Decreto nº 10.139",
+      "Lei nº 6.385"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Instrução CVM nº 218, de 12 de agosto de 1994",
+      "Deliberação CVM nº 31, de 18 de março de 1986"
+    ],
+    "resumo_tecnico": "A resolução tem como objetivo a revogação de atos normativos e outros documentos que não têm caráter normativo, como parte do processo de revisão e consolidação dos atos normativos conforme o Decreto nº 10.139.",
+    "hash_sha256": "ebe574bce2072857405824e33384dafcd1c602a2159b5ffd23d51eabbf62241d",
+    "caminho_arquivo": "data_lake/processed/Sem_Tag/resol007.md",
+    "documento_id": 183,
+    "total_chunks": 5,
+    "chunks_vetorizados": 5
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "15",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "LEI_6385",
+      "LEI_12249",
+      "LEI_13097",
+      "RESOLUCAO_CONSELHO_MONETARIO_NACIONAL_4263"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "RESOLUCAO_CVM_8_14_10_2020"
+    ],
+    "resumo_tecnico": "Esta resolução altera a Resolução CVM nº 8, de 14 de outubro de 2020, com as seguintes modificações: o Art. 24 da Resolução CVM nº 8 passa a vigorar em 1º de fevereiro de 2021, exceto quanto ao disposto no art. 14 e nos incisos XXII, XXIII, XXIV e XXV do Anexo “A”, que entram em vigor no dia 1º de junho de 2021.",
+    "hash_sha256": "84f9174cba8060112e549aa9896b78d361c13c6297f93badefbc46fc63c42bc5",
+    "caminho_arquivo": "data_lake/processed/Sem_Tag/resol015.md",
+    "documento_id": 184,
+    "total_chunks": 4,
+    "chunks_vetorizados": 4
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "40",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Decreto nº 8.965",
+      "Lei nº 6.385",
+      "Resolução CVM nº 24"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Resolução CVM nº 24"
+    ],
+    "resumo_tecnico": "Esta resolução altera a Resolução CVM nº 24, de 5 de março de 2021, introduzindo novas disposições relacionadas à Superintendência de Relações com o Mercado e Intermediários (SMI).",
+    "hash_sha256": "52b9af25450cfa96fc07b9c8a3a9f19f8cae5b3ef1503e25fd9f29743250fa75",
+    "caminho_arquivo": "data_lake/processed/Sem_Tag/resol040.md",
+    "documento_id": 185,
+    "total_chunks": 26,
+    "chunks_vetorizados": 26
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "59",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Resolução CVM nº 80",
+      "Resolução CVM nº 81",
+      "Resolução CVM nº 87",
+      "Resolução CVM nº 168"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Resolução CVM nº 480",
+      "Resolução CVM nº 481"
+    ],
+    "resumo_tecnico": "Esta resolução altera a Instrução CVM nº 480 e a Instrução CVM nº 481, publicadas em 2009. Foi republicada em 2022 com alterações, conforme determinado pela Resolução 87/22. A resolução original foi aprovada em 24 de novembro de 2021, com base nos artigos 8º, I, 21 e 22 da Lei nº 6.385 de 1976.",
+    "hash_sha256": "c036fdafd19e30a2c18e0b5f24d57c858187864c9f043d5581bdc56ea31bb321",
+    "caminho_arquivo": "data_lake/processed/Sem_Tag/resol059.md",
+    "documento_id": 186,
+    "total_chunks": 30,
+    "chunks_vetorizados": 30
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "61",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "INSTRUCAO_CVM_400",
+      "INSTRUCAO_CVM_476",
+      "INSTRUCAO_CVM_480",
+      "INSTRUCAO_CVM_588",
+      "RESOLUCAO_CVM_6",
+      "RESOLUCAO_CVM_8",
+      "RESOLUCAO_CVM_54"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "INSTRUCAO_CVM_400",
+      "INSTRUCAO_CVM_476",
+      "INSTRUCAO_CVM_480",
+      "INSTRUCAO_CVM_588",
+      "RESOLUCAO_CVM_6",
+      "RESOLUCAO_CVM_8",
+      "RESOLUCAO_CVM_54"
+    ],
+    "resumo_tecnico": "Esta Resolução altera as Instruções CVM e Resoluções CVM mencionadas anteriormente, alterando a Instrução CVM nº 400 e adicionando novas disposições no sentido do artigo 8º, I, da Lei nº 6.385, de 7 de dezembro de 1976.",
+    "hash_sha256": "cf13d3679aebbdd58c1bf2a13769f1d53dfe7e509c34f22a2fd94bd1793208a1",
+    "caminho_arquivo": "data_lake/processed/Sem_Tag/resol061.md",
+    "documento_id": 187,
+    "total_chunks": 26,
+    "chunks_vetorizados": 26
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "nº 63",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Instrução_CVM_nº 7",
+      "Instrução_CVM_nº 14",
+      "Deliberação_CVM_nº 9",
+      "Deliberação_CVM_nº 443",
+      "Nota Explicativa_CVM_nº 14",
+      "Nota Explicativa_CVM_nº 20"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Instrução_CVM_nº 7",
+      "Instrução_CVM_nº 14",
+      "Deliberação_CVM_nº 9",
+      "Deliberação_CVM_nº 443",
+      "Nota Explicativa_CVM_nº 14",
+      "Nota Explicativa_CVM_nº 20"
+    ],
+    "resumo_tecnico": "Revoga várias normas da CVM em função do processo de revisão e consolidação de normas determinado pelo Decreto nº 10.139, de 28 de novembro de 2019.",
+    "hash_sha256": "6f806609148863edced4f31b11f6c65801da8e287a255281ffc938f753382657",
+    "caminho_arquivo": "data_lake/processed/Sem_Tag/resol063.md",
+    "documento_id": 188,
+    "total_chunks": 3,
+    "chunks_vetorizados": 3
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "Resolução CVM nº 64",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Resolução CVM nº 13",
+      "Lei nº 6.385, de 7 de dezembro de 1976",
+      "Regulamento Anexo I da Resolução CMN nº 4.373, de 29 de setembro de 2014"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Resolução CVM nº 13"
+    ],
+    "resumo_tecnico": "Alteração na Resolução CVM nº 13, estendendo o benefício de registro dispensado aos investidores pessoa natural não residentes, exigindo apenas que seus representantes enviem as informações solicitadas em um sistema eletrônico disponibilizado pela CVM ou pela entidade administradora de mercado organizado.",
+    "hash_sha256": "22e832b144c73fdc6b6bf6b8540efffa86488c7417a30ce20737a05dcdfb3644",
+    "caminho_arquivo": "data_lake/processed/Sem_Tag/resol064.md",
+    "documento_id": 189,
+    "total_chunks": 9,
+    "chunks_vetorizados": 9
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "65",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Resolucao_CVM_45",
+      "Resolucao_CVM_46"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Resolucao_CVM_45",
+      "Resolucao_CVM_46"
+    ],
+    "resumo_tecnico": "Esta resolução altera as Resoluções CVM nº 45 e CVM nº 46, regulamentando o processo de sorteio em reuniões ordinárias do Colegiado, garantindo a distribuição uniforme de processos entre os Diretores do Colegiado.",
+    "hash_sha256": "d5fe8f929cd4ac9c39f3bb67923ce4cec758b4ef7ca61dad6d61584e9a549ef2",
+    "caminho_arquivo": "data_lake/processed/Sem_Tag/resol065.md",
+    "documento_id": 190,
+    "total_chunks": 11,
+    "chunks_vetorizados": 11
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "66",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Decreto nº 8.965",
+      "Lei nº 6.385",
+      "Resolução CVM nº 24"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Resolução CVM nº 24, de 5 de março de 2021"
+    ],
+    "resumo_tecnico": "ALTERA A RESOLUÇÃO CVM NÚMERO 24, DE 5 DE MARÇO DE 2021",
+    "hash_sha256": "440fd50f929fdcd3d3381b11f967faf230b04a31b46facae95b3a5c5c1b9a557",
+    "caminho_arquivo": "data_lake/processed/Sem_Tag/resol066.md",
+    "documento_id": 191,
+    "total_chunks": 5,
+    "chunks_vetorizados": 5
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "69",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Resolução CVM nº 4",
+      "Deliberação CVM nº 5",
+      "Deliberação CVM nº 841",
+      "Deliberação CVM nº 843",
+      "Deliberação CVM nº 848",
+      "Deliberação CVM nº 849",
+      "Deliberação CVM nº 852",
+      "Deliberação CVM nº 853",
+      "Deliberação CVM nº 862",
+      "Deliberação CVM nº 864"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Resolução CVM nº 4",
+      "Deliberação CVM nº 5",
+      "Deliberação CVM nº 841",
+      "Deliberação CVM nº 843",
+      "Deliberação CVM nº 848",
+      "Deliberação CVM nº 849",
+      "Deliberação CVM nº 852",
+      "Deliberação CVM nº 853",
+      "Deliberação CVM nº 862",
+      "Deliberação CVM nº 864"
+    ],
+    "resumo_tecnico": "Esta resolução revoga várias normas da CVM, incluindo a Resolução CVM nº 4 e várias deliberações.",
+    "hash_sha256": "ef5aa5acc29798bc75bda70b41fafa8a60142039df2c46ea9115777a3ec0a67e",
+    "caminho_arquivo": "data_lake/processed/Sem_Tag/resol069.md",
+    "documento_id": 192,
+    "total_chunks": 3,
+    "chunks_vetorizados": 3
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "Resolução CVM nº 79",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Instrução_CVM_nº_200",
+      "Instrução_CVM_nº_280",
+      "Instrução_CVM_nº_424",
+      "Resolução_CVM_nº_51",
+      "Deliberação_CVM_nº_475",
+      "Nota_Explicativa_a_Instrução_CVM_nº_87"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Instrução_CVM_nº_200",
+      "Instrução_CVM_nº_280",
+      "Instrução_CVM_nº_424",
+      "Itens_IX_e_XII_do_Anexo_A",
+      "Itens_9_e_12_do_Anexo_B_da_Resolução_CVM_nº_51",
+      "Deliberação_CVM_nº_475",
+      "Nota_Explicativa_a_Instrução_CVM_nº_87"
+    ],
+    "resumo_tecnico": "Esta resolução da CVM tem como objetivo revogar várias normas regulatórias do setor financeiro brasileiro, incluindo instruções e deliberações da própria CVM, bem como uma nota explicativa de instrução.",
+    "hash_sha256": "48da38345daba31bf632bdeed1502fd736157d5ea1337002329314b694c9d7d1",
+    "caminho_arquivo": "data_lake/processed/Sem_Tag/resol079.md",
+    "documento_id": 193,
+    "total_chunks": 5,
+    "chunks_vetorizados": 5
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "nº 83",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Instruções CVM"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Instrução CVM nº 119, de 31 de maio de 1990",
+      "Instrução CVM nº 125, de 4 de julho de 1990",
+      "Instrução CVM nº 126, de 4 de julho de 1990",
+      "Instrução CVM nº 173, de 29 de janeiro de 1992",
+      "Instrução CVM nº 307, de 7 de maio de 1999",
+      "Instrução CVM nº 313, de 10 de setembro de 1999",
+      "Instrução CVM nº 350, de 3 de abril de 2001",
+      "Instrução CVM nº 421, de 26 de julho de 2005",
+      "Instrução CVM nº 425, de 31 de outubro de 2005",
+      "Instrução CVM nº 450, de 30 de março de 2007",
+      "Instrução CVM nº 473, de 4 de novembro de 2008",
+      "Instrução CVM nº 474, de 18 de novembro de 2008",
+      "Instrução CVM nº 503, de 20 de setembro de 2011",
+      "Instrução CVM nº 562, de 15 de abril de 2015",
+      "Instrução CVM nº 593, de 17 de novembro de 2017",
+      "Instrução CVM nº 599, de 27 de julho de 2018",
+      "Deliberação CVM nº 519, de 17 de abril de 2007"
+    ],
+    "resumo_tecnico": "Esta norma é uma resolução da CVM que tem como objetivo principal revogar várias instruções do órgão, essas instruções estão numeradas de 119 a 599 e uma deliberação específica.",
+    "hash_sha256": "fbb237db67f8fa993b49a972ebc12b0a97c3dd57722e7507aa3abe413f73793a",
+    "caminho_arquivo": "data_lake/processed/Sem_Tag/resol083.md",
+    "documento_id": 194,
+    "total_chunks": 5,
+    "chunks_vetorizados": 5
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "87",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "6.385"
+    ],
+    "normas_revogadas_ou_alteradas": [],
+    "resumo_tecnico": "A ementa da Resolução CVM nº 59, de 22 de dezembro de 2021, passa a ser: 'Altera as Resoluções CVM nº 80 e nº 81, ambas de 29 de março de 2022'. A Resolução CVM nº 59, de 22 de dezembro de 2021, será republicada com o teor fornecido.",
+    "hash_sha256": "c3f997df239a654fb26697b72292aecbc5e0ae158265a62e4ba0a89ffd0f01f9",
+    "caminho_arquivo": "data_lake/processed/Sem_Tag/resol087.md",
+    "documento_id": 195,
+    "total_chunks": 25,
+    "chunks_vetorizados": 25
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "Resolução CVM nº 134/2022",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [],
+    "normas_revogadas_ou_alteradas": [],
+    "resumo_tecnico": "Altera a Resolução CVM Nº 35 , de 26 de maio de 2021.",
+    "hash_sha256": "e1ef6718e806db60f0b49705e91371437659c21a027e95597c1e305e4e4ec20d",
+    "caminho_arquivo": "data_lake/processed/Sem_Tag/resol134.md",
+    "documento_id": 196,
+    "total_chunks": 13,
+    "chunks_vetorizados": 13
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "154",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Decreto_10139"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Revisões de Pronunciamentos Técnicos, Interpretações e Orientações do CPC"
+    ],
+    "resumo_tecnico": "Esta resolução tem por objeto a revogação dos atos normativos que aprovaram as Revisões de Pronunciamentos Técnicos, Interpretações e Orientações do Comitê de Pronunciamentos Contábeis - CPC, como parte do processo de revisão e consolidação dos atos normativos, conforme disposto no Decreto nº 10.139, de 28 de novembro de 2019.",
+    "hash_sha256": "ff69a570c225cbe87ee4ed6c79ec3605ede8fcbd54a73974b5c3fc30dc1042ea",
+    "caminho_arquivo": "data_lake/processed/Sem_Tag/resol154.md",
+    "documento_id": 197,
+    "total_chunks": 4,
+    "chunks_vetorizados": 4
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "158",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Resolução CVM nº 88"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Resolução CVM nº 88"
+    ],
+    "resumo_tecnico": "Esta norma altera a Resolução CVM nº 88, de 27 de abril de 2022, introduzindo novos requisitos para os potenciais compradores e alterando a condição de disponibilização dos produtos financeiros em casos autorizados.",
+    "hash_sha256": "274ef201c13babd2bcd351ce68af2828d61aa549579678e483d3b60eabe60679",
+    "caminho_arquivo": "data_lake/processed/Sem_Tag/resol158.md",
+    "documento_id": 198,
+    "total_chunks": 5,
+    "chunks_vetorizados": 5
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "159",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "RESOLUÇÃO CVM nº 24, de 5 de março de 2021",
+      "RESOLUÇÃO CVM nº 47, de 31 de agosto de 2021"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "RESOLUÇÃO CVM nº 24, de 5 de março de 2021",
+      "RESOLUÇÃO CVM nº 47, de 31 de agosto de 2021"
+    ],
+    "resumo_tecnico": "Altera a Resolução CVM nº 24 e a Resolução CVM nº 47",
+    "hash_sha256": "ce53fb949b9cb3829d9bf51c71f06b55909ddbb4205604a148512387a9749324",
+    "caminho_arquivo": "data_lake/processed/Sem_Tag/resol159.md",
+    "documento_id": 199,
+    "total_chunks": 14,
+    "chunks_vetorizados": 14
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "162",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Instrucao_CVM_153",
+      "Instrucao_CVM_332",
+      "Instrucao_CVM_359",
+      "Instrucao_CVM_381",
+      "Instrucao_CVM_398",
+      "Instrucao_CVM_399",
+      "Instrucao_CVM_472",
+      "Instrucao_CVM_555",
+      "Resolucao_CVM_8",
+      "Resolucao_CVM_17",
+      "Resolucao_CVM_21",
+      "Resolucao_CVM_30",
+      "Resolucao_CVM_45",
+      "Resolucao_CVM_51",
+      "Resolucao_CVM_60",
+      "Resolucao_CVM_80"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Instrucao_CVM_153",
+      "Instrucao_CVM_332",
+      "Instrucao_CVM_359",
+      "Instrucao_CVM_381",
+      "Instrucao_CVM_398",
+      "Instrucao_CVM_399",
+      "Instrucao_CVM_472",
+      "Instrucao_CVM_555",
+      "Resolucao_CVM_8",
+      "Resolucao_CVM_17",
+      "Resolucao_CVM_21",
+      "Resolucao_CVM_30",
+      "Resolucao_CVM_45",
+      "Resolucao_CVM_51",
+      "Resolucao_CVM_60",
+      "Resolucao_CVM_80"
+    ],
+    "resumo_tecnico": "Alteracao das instrucoes CVM",
+    "hash_sha256": "14c1f16e6ce39d68f6b461eec01a239deeb0769508f9efcf802a5ead0c27b5aa",
+    "caminho_arquivo": "data_lake/processed/Sem_Tag/resol162.md",
+    "documento_id": 200,
+    "total_chunks": 54,
+    "chunks_vetorizados": 54
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "164",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Instrucao_CVM_465",
+      "Instrucao_CVM_512",
+      "Instrucao_CVM_514"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Instrucao_CVM_465",
+      "Instrucao_CVM_512",
+      "Instrucao_CVM_514"
+    ],
+    "resumo_tecnico": "A resolução CVM nº 164, de 9 de agosto de 2022, revoga três instruções CVM, que são a Instrucao_CVM_465, a Instrucao_CVM_512 e a Instrucao_CVM_514, como parte do processo de revisão e consolidação dos atos normativos, conforme o Decreto nº 10.139, de 28 de novembro de 2019.",
+    "hash_sha256": "60bd0d606039e909d2e93cd4fc5f979f98413ac613579c949a695fb7643e871b",
+    "caminho_arquivo": "data_lake/processed/Sem_Tag/resol164.md",
+    "documento_id": 201,
+    "total_chunks": 3,
+    "chunks_vetorizados": 3
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "167",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "21"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "21"
+    ],
+    "resumo_tecnico": "Esta resolução visa alterar a Resolução CVM nº 21, de 25 de fevereiro de 2021.",
+    "hash_sha256": "4d70d0b6d4003ac59651a910ac9207f66e1469d65d2f2fe87bf577170efeac40",
+    "caminho_arquivo": "data_lake/processed/Sem_Tag/resol167.md",
+    "documento_id": 202,
+    "total_chunks": 5,
+    "chunks_vetorizados": 5
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "168",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "CVM",
+      "Lei nº 6.385",
+      "Lei nº 6.404",
+      "Lei nº 14.195"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "59",
+      "80"
+    ],
+    "resumo_tecnico": "Altera as Resoluções CVMº 59, de 22 de dezembro de 2021, e 80, de 29 de março de 2022.",
+    "hash_sha256": "c4e0b8e9850c56944fa61ea1964543158dbff19fa0905c1d6f7d94c480b9bda7",
+    "caminho_arquivo": "data_lake/processed/Sem_Tag/resol168.md",
+    "documento_id": 203,
+    "total_chunks": 17,
+    "chunks_vetorizados": 17
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "169",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Resolução_CVM_51"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Resolução_CVM_51"
+    ],
+    "resumo_tecnico": "Esta resolução altera a Resolução CVM nº 51, de 31 de agosto de 2021, ajustando a redação do Art. 6º, introduzindo uma nova cláusula que prevê a redução da multa cominatória em metade quando ocorre atraso no cumprimento do disposto no Art. 2º, II, por parte de auditor independente que não possua clientes no âmbito do mercado de valores mobiliários.",
+    "hash_sha256": "cf3e9f017e801d364acf667c44743f85eaab862e7e38ea31234a9bb781ee313b",
+    "caminho_arquivo": "data_lake/processed/Sem_Tag/resol169.md",
+    "documento_id": 204,
+    "total_chunks": 4,
+    "chunks_vetorizados": 4
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "170",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "38",
+      "135"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "38",
+      "135"
+    ],
+    "resumo_tecnico": "Revoga a Resolução CVM nº 38, de 29 de junho de 2021, e altera a redação da Resolução CVM nº 135, de 10 de junho de 2022.",
+    "hash_sha256": "71e7226267933a84dc7d3a96466103f17785a28532c554c0b21c8f09b4080400",
+    "caminho_arquivo": "data_lake/processed/Sem_Tag/resol170.md",
+    "documento_id": 205,
+    "total_chunks": 7,
+    "chunks_vetorizados": 7
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "171",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "CVM",
+      "Lei_7.940",
+      "Decreto_70.235"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "54_2021"
+    ],
+    "resumo_tecnico": "Esta resolução altera a Resolução CVM nº 54, de 20 de outubro de 2021, adicionando um novo artigo que estabelece que a taxa de fiscalização deve ser recolhida em até 30 dias após a inclusão no cadastro de participantes do mercado de valores mobiliários na CVM, quando o registro inicial ocorrer após a validação de informações encaminhadas por outras entidades públicas.",
+    "hash_sha256": "c71de053c7fa13d9742f72ce0b0a287d5f4ed879e71add6cd613c8278af2a1c8",
+    "caminho_arquivo": "data_lake/processed/Sem_Tag/resol171.md",
+    "documento_id": 206,
+    "total_chunks": 5,
+    "chunks_vetorizados": 5
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "CVM 173",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "CVM 80",
+      "CVM 160",
+      "CVM 161"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "CVM 80",
+      "CVM 160",
+      "CVM 161"
+    ],
+    "resumo_tecnico": "A resolução altera a Resolução CVM nº 80, que trata sobre a data do pedido de registro de distribuição pública de valores mobiliários.",
+    "hash_sha256": "b58dfab9f12e7fea183d5d68dba0a5b74a969cc8496982c8ff9014fe3cd7f186",
+    "caminho_arquivo": "data_lake/processed/Sem_Tag/resol173.md",
+    "documento_id": 207,
+    "total_chunks": 10,
+    "chunks_vetorizados": 10
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "174",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "CVM"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "31"
+    ],
+    "resumo_tecnico": "Alteração na Resolução CVM nº 31, de 19 de maio de 2021",
+    "hash_sha256": "877de0b6681d854e08e420be63cbfa46c0577805cd6255d22df36f5672fe7e9f",
+    "caminho_arquivo": "data_lake/processed/Sem_Tag/resol174.md",
+    "documento_id": 208,
+    "total_chunks": 4,
+    "chunks_vetorizados": 4
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "Resolução CVM nº 177/2023",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [],
+    "normas_revogadas_ou_alteradas": [],
+    "resumo_tecnico": "Altera a Resolução CVM nº 24 , de 5 de março de 2021. (Publicada no DOU de 24.01.2023)",
+    "hash_sha256": "079a548de825cf7f67e1133ff5bf5e475055634ec1d2033c36fda5038c7fab35",
+    "caminho_arquivo": "data_lake/processed/Sem_Tag/resol177.md",
+    "documento_id": 209,
+    "total_chunks": 4,
+    "chunks_vetorizados": 4
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "Resolução CVM nº 179",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Resolução CVM nº 35"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Resolução CVM nº 35"
+    ],
+    "resumo_tecnico": "Altera a Resolução CVM nº 35, de 26 de maio de 2021 e atualiza a denominação dos assessores de investimento em diversas resoluções.",
+    "hash_sha256": "99d4790ecd12514ad7a15b4b72efde8618e10e70fdd5d112676a1133ab34b6a7",
+    "caminho_arquivo": "data_lake/processed/Sem_Tag/resol179.md",
+    "documento_id": 210,
+    "total_chunks": 58,
+    "chunks_vetorizados": 58
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "180",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "CVM 80",
+      "CVM 160"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Resolução CVM nº 80",
+      "Resolução CVM nº 160"
+    ],
+    "resumo_tecnico": "Esta resolução altera as Resoluções CVM nº 80 e CVM nº 160, adicionando um novo parágrafo e modificando uma cláusula específica.",
+    "hash_sha256": "0ea6567e449cbd94f478ecf3ca181bc74df4996383a2e1f4ea448ce78bea2e88",
+    "caminho_arquivo": "data_lake/processed/Sem_Tag/resol180.md",
+    "documento_id": 211,
+    "total_chunks": 14,
+    "chunks_vetorizados": 14
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "181",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Lei nº 6.385",
+      "Lei nº 8.167",
+      "Lei nº 8.313",
+      "Lei nº 8.668",
+      "Lei nº 9.491",
+      "Lei nº 9.635",
+      "Medida Provisória no 2.228-1",
+      "Lei nº 10.406",
+      "Lei nº 10.735",
+      "Lei nº 10.973",
+      "Lei nº 11.196",
+      "Lei nº 11.478"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Resolução CVM nº 175",
+      "Lei nº 6.385",
+      "Lei nº 8.167",
+      "Lei nº 8.313",
+      "Lei nº 8.668",
+      "Lei nº 9.491",
+      "Lei nº 9.635",
+      "Medida Provisória no 2.228-1",
+      "Lei nº 10.406",
+      "Lei nº 10.735",
+      "Lei nº 10.973",
+      "Lei nº 11.196",
+      "Lei nº 11.478"
+    ],
+    "resumo_tecnico": "Altera a Resolução CVM nº 175, de 23 de dezembro de 2022.",
+    "hash_sha256": "d7a44b309e780078d768d5c42fe28cc35b72d56283b907b779dda03e973af356",
+    "caminho_arquivo": "data_lake/processed/Sem_Tag/resol181.md",
+    "documento_id": 212,
+    "total_chunks": 36,
+    "chunks_vetorizados": 36
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "183",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Resolução CVM nº 80",
+      "Resolução CVM nº 160"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Resolução CVM nº 80",
+      "Resolução CVM nº 160"
+    ],
+    "resumo_tecnico": "Altera as mencionadas resoluções.",
+    "hash_sha256": "1d70ca2b2a71269318f1bfd0fd0027c7bfc9a4e47379b2be4e30b53b15e46b7c",
+    "caminho_arquivo": "data_lake/processed/Sem_Tag/resol183.md",
+    "documento_id": 213,
+    "total_chunks": 16,
+    "chunks_vetorizados": 16
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "184",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Lei_6.385_1976",
+      "Lei_8.167_1991",
+      "Lei_8.313_1991",
+      "Lei_8.668_1993",
+      "Lei_9.491_1997",
+      "Lei_9.635_1998",
+      "Medida_Provisoria_2.228-1_2001",
+      "Lei_10.406_2002",
+      "Lei_10.735_2003",
+      "Lei_10.973_2004",
+      "Lei_11.196_2005",
+      "Lei_11.478_2007",
+      "Lei_12.431_2011"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Resolução_CVM_175"
+    ],
+    "resumo_tecnico": "Esta resolução visa alterar a Resolução CVM nº 175, de 23 de dezembro de 2022, com base em diversos instrumentos legislativos e regulatórios, visando regular a atuação dos órgãos e entidades relacionadas à gestão de valores mobiliários.",
+    "hash_sha256": "1d8999074e2508f8534c9520755e7a91e1fcb279888cf8426fb3559ddd74c625",
+    "caminho_arquivo": "data_lake/processed/Sem_Tag/resol184.md",
+    "documento_id": 214,
+    "total_chunks": 11,
+    "chunks_vetorizados": 11
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "185",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Resolução CVM nº 9"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Resolução CVM nº 9"
+    ],
+    "resumo_tecnico": "Esta resolução altera a Resolução CVM nº 9, de 27 de outubro de 2020, com alterações no pedido de registro, incluindo prazos para a Superintendência de Supervisão de Securitização (SSE).",
+    "hash_sha256": "2057a90de410b4e3f9fde9ddefd9c3deb1ec3a4f0f488be19ee12a1348bfef61",
+    "caminho_arquivo": "data_lake/processed/Sem_Tag/resol185.md",
+    "documento_id": 215,
+    "total_chunks": 20,
+    "chunks_vetorizados": 20
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "nº 186",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Decreto nº 11.234, de 10 de outubro de 2022",
+      "Lei nº 6.385, de 7 de dezembro de 1976",
+      "Resolução CVM nº 24, de 5 de março de 2021"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Resolução CVM nº 24, de 5 de março de 2021"
+    ],
+    "resumo_tecnico": "A altera a Resolução CVM nº 24, de 5 de março de 2021.",
+    "hash_sha256": "b9702dd570b49c69084e2dad98c99de01bc59714fe05256d30584bf4e4909b80",
+    "caminho_arquivo": "data_lake/processed/Sem_Tag/resol186.md",
+    "documento_id": 216,
+    "total_chunks": 40,
+    "chunks_vetorizados": 40
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "187",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Lei nº 6.385, de 7 de dezembro de 1976",
+      "Lei nº 8.167, de 16 de janeiro de 1991",
+      "Lei nº 8.313, de 23 de dezembro de 1991",
+      "Lei nº 8.668, de 25 de junho de 1993",
+      "Lei nº 9.491, de 9 de setembro de 1997",
+      "Lei nº 9.635, de 15 de maio de 1998",
+      "Medida Provisória no 2.228-1, de 6 de setembro de 2001",
+      "Lei nº 10.406, de 10 de janeiro de 2002",
+      "Lei nº 10.735, de 11 de setembro de 2003",
+      "Lei nº 10.973, de 2 de dezembro de 2004",
+      "Lei nº 11.196, de 21 de novembro de 2005",
+      "Lei nº 11.478, de 29 de maio de 2007",
+      "Lei nº 12.431, de 24 de junho de 2011",
+      "Resolução CMN nº 1.787, de 1º"
+    ],
+    "normas_revogadas_ou_alteradas": [],
+    "resumo_tecnico": "Esta resolução altera a Resolução CVM nº 175, de 23 de dezembro de 2022, com base em diversas leis e regulamentos brasileiros.",
+    "hash_sha256": "59b4385a5cbc58b0aefbe91dd2a4a15a6534228a9fe52b1a1d99e822c4cbc948",
+    "caminho_arquivo": "data_lake/processed/Sem_Tag/resol187.md",
+    "documento_id": 217,
+    "total_chunks": 23,
+    "chunks_vetorizados": 23
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "192",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Decreto nº 10.139"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Instrução CVM nº 158",
+      "Instrução CVM nº 295",
+      "Instrução CVM nº 337",
+      "Instrução CVM nº 339",
+      "Instrução CVM nº 347"
+    ],
+    "resumo_tecnico": "Revoga atos normativos como parte do processo de revisão e consolidação dos atos normativos",
+    "hash_sha256": "a2ce2d6fc7373301853210d6ddf7b9acee0327f647e306a60a7b86ba34ac7733",
+    "caminho_arquivo": "data_lake/processed/Sem_Tag/resol192.md",
+    "documento_id": 218,
+    "total_chunks": 4,
+    "chunks_vetorizados": 4
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "194",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Lei nº 6.385",
+      "Lei nº 9.514",
+      "Lei nº 11.076",
+      "Lei nº 14.430"
+    ],
+    "normas_revogadas_ou_alteradas": [],
+    "resumo_tecnico": "Esta resolução altera a Resolução CVM nº 60, de 23 de dezembro de 2021, com as principais mudanças referentes às leis mencionadas.",
+    "hash_sha256": "3d9f28929eea61cdddf842f0b4ecae99f8936064208fe04be8f0c1e15d78819f",
+    "caminho_arquivo": "data_lake/processed/Sem_Tag/resol194.md",
+    "documento_id": 219,
+    "total_chunks": 41,
+    "chunks_vetorizados": 41
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "195",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Resolucao_CVM_141",
+      "Resolucao_CVM_151"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Resolucao_CVM_141",
+      "Resolucao_CVM_151"
+    ],
+    "resumo_tecnico": "Altera as Resoluções CVM nº 141 e 151",
+    "hash_sha256": "b79d751259f2ceeb775da81e57ef98e17234b1471bd57ff8dbf8f144734437ab",
+    "caminho_arquivo": "data_lake/processed/Sem_Tag/resol195.md",
+    "documento_id": 220,
+    "total_chunks": 6,
+    "chunks_vetorizados": 6
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "196",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Resolução CVM nº 179",
+      "Resolução CVM nº 35"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Resolução CVM nº 35"
+    ],
+    "resumo_tecnico": "A resolução prorroga a data de entrada em vigor das seções III e IV do Capítulo VII-A da Resolução CVM nº 35, de 26 de maio de 2021, para 1º de novembro de 2024. A Resolução CVM nº 179, de 14 de fevereiro de 2023, entra em vigor em 1º de junho de 2023, exceto pelas seções III e IV do Capítulo VII-A da Resolução CVM nº 35, de 2021, com a redação dada pelo art. 7º.",
+    "hash_sha256": "99ecd1aa8e8b137acdceb5b0dac16eb426b7b76128cdf4e03c36c1b83cbb8f05",
+    "caminho_arquivo": "data_lake/processed/Sem_Tag/resol196.md",
+    "documento_id": 221,
+    "total_chunks": 4,
+    "chunks_vetorizados": 4
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "198",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Resolução CVM nº 80"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Resolução CVM nº 80",
+      "Resolução CVM nº 80, de 29 de março de 2022"
+    ],
+    "resumo_tecnico": "Altera a Resolução CVM nº 80, de 29 de março de 2022",
+    "hash_sha256": "a167606d746b765d558c74e00c963c798b05dd46ee25d15baf2cb9afcd0e3c7d",
+    "caminho_arquivo": "data_lake/processed/Sem_Tag/resol198.md",
+    "documento_id": 222,
+    "total_chunks": 7,
+    "chunks_vetorizados": 7
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "Resolução CVM nº 200",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Lei nº 6.385, de 7 de dezembro de 1976",
+      "Lei nº 8.167, de 16 de janeiro de 1991",
+      "Lei nº 8.313, de 23 de dezembro de 1991",
+      "Lei nº 8.668, de 25 de junho de 1993",
+      "Lei nº 9.491, de 9 de setembro de 1997",
+      "Lei nº 9.635, de 15 de maio de 1998",
+      "Medida Provisória no 2.228 -1, de 6 de setembro de 2001",
+      "Lei nº 10.406, de 10 de janeiro de 2002",
+      "Lei nº 10.735, de 11 de setembro de 2003",
+      "Lei nº 10.973, de 2 de dezembro de 2004",
+      "Lei nº 11.196, de 21 de novembro de 2005",
+      "Lei nº 11.478, de 29 de maio de 2007",
+      "Lei nº 12.431, de 24 de junho de 2011",
+      "Lei nº 14.754, de 12 de março de 2018"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Resolução CVM nº 175, de 23 de dezembro de 2022"
+    ],
+    "resumo_tecnico": "Alteração da Resolução CVM nº 175, de 23 de dezembro de 2022.",
+    "hash_sha256": "de2d1794213394f4ec48ba2301a94dea83945b4382f6363c3ffe70b7bcbc7ef0",
+    "caminho_arquivo": "data_lake/processed/Sem_Tag/resol200.md",
+    "documento_id": 223,
+    "total_chunks": 12,
+    "chunks_vetorizados": 12
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "201",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Decretos_CVM_11234_10_out_2022",
+      "Leis_CVM_6385_7_dec_1976",
+      "Resolucoes_CVM_24_5_mar_2021"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Resolucao_CVM_24_5_mar_2021"
+    ],
+    "resumo_tecnico": "Altera a Resolução CVM nº 24, de 5 de março de 2021, adicionando três novos órgãos no Anexo I: Gerência de Remuneração e Aposentadoria (GERAP), Gerência de Atendimento e Bem-Estar (DOBEM) e Divisão de Registro e Acompanhamento Funcional (DIRAF).",
+    "hash_sha256": "7a689fd598e34ddf2c6b5726bd2e76a6f1b4e35c54e2df158c96789e9a10041b",
+    "caminho_arquivo": "data_lake/processed/Sem_Tag/resol201.md",
+    "documento_id": 224,
+    "total_chunks": 7,
+    "chunks_vetorizados": 7
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "203",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Decretos: 11.234",
+      "Leis: 6.385",
+      "Resoluções: 24"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Resolução CVM nº 24, de 5 de março de 2021"
+    ],
+    "resumo_tecnico": "Esta resolução altera a Resolução CVM nº 24, de 5 de março de 2021.",
+    "hash_sha256": "ba641edaa69197e3ce507f4dc5eba4a2e0d7d5dca8f37b9a9a3dfc4c52d5494c",
+    "caminho_arquivo": "data_lake/processed/Sem_Tag/resol203.md",
+    "documento_id": 225,
+    "total_chunks": 18,
+    "chunks_vetorizados": 18
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "204",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "80",
+      "81"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "80",
+      "81"
+    ],
+    "resumo_tecnico": "A resolução altera as resoluções 80 e 81 da CVM.",
+    "hash_sha256": "95f163723bbda49b37e54da65b5679f8eab881603ffe681bdc06990630f70328",
+    "caminho_arquivo": "data_lake/processed/Sem_Tag/resol204.md",
+    "documento_id": 226,
+    "total_chunks": 66,
+    "chunks_vetorizados": 66
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "206",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "CVM"
+    ],
+    "normas_revogadas_ou_alteradas": [],
+    "resumo_tecnico": "Esta resolução altera a Resolução CVM nº 175 de 2022, introduzindo novas disposições relacionadas à criação de uma classe de cotas específicas para investimentos em projetos de reciclagem.",
+    "hash_sha256": "c3eb515f7b9de426b9884ac86bd1a1ed004d3cdd8f59ede87ff8d61ae67c4f2b",
+    "caminho_arquivo": "data_lake/processed/Sem_Tag/resol206.md",
+    "documento_id": 227,
+    "total_chunks": 7,
+    "chunks_vetorizados": 7
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "207",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "CVM"
+    ],
+    "normas_revogadas_ou_alteradas": [],
+    "resumo_tecnico": "Esta Resolução visa alterar as Resoluções CVM nº 47, de 31 de agosto de 2021, nº 80, de 29 de março de 2022, e nº 161, de 13 de julho de 2022.",
+    "hash_sha256": "f76a86399ef2a78e7b1b95ab4c97df6bca718deb142d27ee0da7c29c312fec44",
+    "caminho_arquivo": "data_lake/processed/Sem_Tag/resol207.md",
+    "documento_id": 228,
+    "total_chunks": 6,
+    "chunks_vetorizados": 6
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "208",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Resolucao_CVM_160"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Resolucao_CVM_160"
+    ],
+    "resumo_tecnico": "Esta Resolução CVM altera a Resolução CVM nº 160, de 13 de julho de 2022, com o objetivo de uniformizar as restrições aplicáveis à revenda de debêntures emitidas por emissor frequente de dívida (EFRF) com as restrições aplicáveis à revenda de títulos de securitização cujo lastro tenha um único devedor que se enquadre como EFRF ou como emissor de ações com grande exposição ao mercado (EGEM). Além disso, a proposta busca implementar dois outros ajustes formais de menor relevância, de caráter formal.",
+    "hash_sha256": "be2aeeb76b0708ebb29e174450aa1662af2e35a4c3006cf342930ccec6e7a675",
+    "caminho_arquivo": "data_lake/processed/Sem_Tag/resol208.md",
+    "documento_id": 229,
+    "total_chunks": 7,
+    "chunks_vetorizados": 7
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "209",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Resolução CVM nº 21",
+      "Resolução CVM nº 31",
+      "Resolução CVM nº 32",
+      "Resolução CVM nº 35",
+      "Resolução CVM nº 45",
+      "Resolução CVM nº 175"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Resolução CVM nº 21",
+      "Resolução CVM nº 31",
+      "Resolução CVM nº 32",
+      "Resolução CVM nº 35",
+      "Resolução CVM nº 45",
+      "Resolução CVM nº 175"
+    ],
+    "resumo_tecnico": "Esta resolução altera outras seis resoluções da CVM",
+    "hash_sha256": "5ef3cac07d07edaf7022d709d39e425cec3a6c918dae9c079a392ad18288ba98",
+    "caminho_arquivo": "data_lake/processed/Sem_Tag/resol209.md",
+    "documento_id": 230,
+    "total_chunks": 16,
+    "chunks_vetorizados": 16
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "214",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Resolução CVM nº 175"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Resolução CVM nº 175 (Altera)"
+    ],
+    "resumo_tecnico": "Aumenta a Resolução CVM nº 175 com Anexo Normativo VI e Suplementos O, P e Q",
+    "hash_sha256": "7e8e26d75e672c431883e0413208ba1b9abc44beab375ea1b0fc5b91e8b41378",
+    "caminho_arquivo": "data_lake/processed/Sem_Tag/resol214.md",
+    "documento_id": 231,
+    "total_chunks": 16,
+    "chunks_vetorizados": 16
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "nº 216",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "CVM",
+      "Resolução_CVM_nº_13",
+      "Resolução_CVM_nº_20",
+      "Resolução_CVM_nº_44",
+      "Resolução_CVM_nº_77"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Resolução CVM nº 13",
+      "Resolução CVM nº 20",
+      "Resolução CVM nº 44",
+      "Resolução CVM nº 77"
+    ],
+    "resumo_tecnico": "Altera as Resoluções CVM nº 13, de 18 de novembro de 2020, nº 20, de 25 de fevereiro de 2021, Resolução CVM nº 44, de 23 de agosto de 2021, e nº 77, de 29 de março de 2022.",
+    "hash_sha256": "8ad69eb52fa97cdeccc4e07c152c5bb3fc235949bb23d57b09ef6d3168810bc2",
+    "caminho_arquivo": "data_lake/processed/Sem_Tag/resol216.md",
+    "documento_id": 232,
+    "total_chunks": 8,
+    "chunks_vetorizados": 8
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "219",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Resolução CVM nº 193",
+      "Lei nº 6.404, de 15 de dezembro de 1976",
+      "Lei nº 6.385, de 7 de dezembro de 1976"
+    ],
+    "normas_revogadas_ou_alteradas": [],
+    "resumo_tecnico": "Altera a Resolução CVM nº 193, de 20 de outubro de 2023, incluindo alterações nos prazos de adoção voluntária e obrigatória.",
+    "hash_sha256": "9f7de03e73570bb891bb637ec4888182054948f4791d0c2d77c5e06c59f6181d",
+    "caminho_arquivo": "data_lake/processed/Sem_Tag/resol219.md",
+    "documento_id": 233,
+    "total_chunks": 3,
+    "chunks_vetorizados": 3
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "220",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "CVM",
+      "Resolucao_CVM_24",
+      "Resolucao_CVM_31",
+      "Resolucao_CVM_135"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Resolucao_CVM_24",
+      "Resolucao_CVM_31",
+      "Resolucao_CVM_135"
+    ],
+    "resumo_tecnico": "Esta resolução altera a Resolução CVM nº 24, de 5 de março de 2021, CVM nº 31, de 19 de maio de 2021 e CVM nº 135, de 10 de junho de 2022.",
+    "hash_sha256": "53fd167bad4a4a0573f7df5c058dda3af70841b2a47717ff947a6eb8774c9332",
+    "caminho_arquivo": "data_lake/processed/Sem_Tag/resol220.md",
+    "documento_id": 234,
+    "total_chunks": 57,
+    "chunks_vetorizados": 57
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "nº 221",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Resolução CVM nº 86"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Resolução CVM nº 86"
+    ],
+    "resumo_tecnico": "Alterações na Resolução CVM nº 86",
+    "hash_sha256": "dbc8a4dc8b6748e733af9ac11e719784112a2cc4bc3bec2451991c981f2306df",
+    "caminho_arquivo": "data_lake/processed/Sem_Tag/resol221.md",
+    "documento_id": 235,
+    "total_chunks": 6,
+    "chunks_vetorizados": 6
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "222",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "CVM",
+      "Resolução_CVM_161"
+    ],
+    "normas_revogadas_ou_alteradas": [],
+    "resumo_tecnico": "A Resolução CVM 222 altera a Resolução CVM 161, de 13 de julho de 2022. Especificamente, a proposta de alteração normativa visa a alteração pontual do artigo 18 da Resolução CVM 161, que estabelece a obrigatoriedade de encaminhamento aos órgãos de administração do coordenador, pelo diretor responsável pelo cumprimento de regras, políticas, procedimentos e controles internos previstos na Resolução CVM 161. O § 1º da proposta prevê que o relatório deve ser submetido aos órgãos de administração do coordenador e encaminhado...",
+    "hash_sha256": "43d5f8c83ce12a6f817cde23d41cda3a6e1b5271163c06f98cba71d6af128c5a",
+    "caminho_arquivo": "data_lake/processed/Sem_Tag/resol222.md",
+    "documento_id": 236,
+    "total_chunks": 5,
+    "chunks_vetorizados": 5
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "224",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "RESOLUÇÃO CVM nº 203"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "RESOLUÇÃO CVM nº 203, de 23 de maio de 2024"
+    ],
+    "resumo_tecnico": "Esta resolução altera a Resolução CVM nº 203, de 23 de maio de 2024, passando a vigorar com as novas redações dos artigos 43 e 73 do Anexo I da Resolução CVM nº 24/2021, aplicáveis aos processos em trâmite na SSE.",
+    "hash_sha256": "442ed4da08a3e1311e0e9974c6dd33b936ab40b8a07234295c2ff84bf31504f8",
+    "caminho_arquivo": "data_lake/processed/Sem_Tag/resol224.md",
+    "documento_id": 237,
+    "total_chunks": 4,
+    "chunks_vetorizados": 4
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "226",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "17",
+      "60",
+      "80",
+      "88",
+      "160"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "17",
+      "60",
+      "80",
+      "88",
+      "160"
+    ],
+    "resumo_tecnico": "Altera as Resoluções CVM nº 17, de 9 de fevereiro de 2021, CVM nº 60, de 23 de dezembro de 2021, CVM nº 80, de 29 de março de 2022, CVM nº 88, de 27 de abril de 2022, e CVM nº 160, de 13 de julho de 2022.",
+    "hash_sha256": "33021c89591d94de549908a1e903927fb86ee25e69225b53bacee894b48e5883",
+    "caminho_arquivo": "data_lake/processed/Sem_Tag/resol226.md",
+    "documento_id": 238,
+    "total_chunks": 19,
+    "chunks_vetorizados": 19
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "227",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "CVM"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "CVM_193_2023"
+    ],
+    "resumo_tecnico": "Altera a Resolução CVM nº 193, de 20 de outubro de 2023.",
+    "hash_sha256": "b85306d0bae26b41a1c52dbd06a8814b41d2e87825ef372f14ab5e740db7698c",
+    "caminho_arquivo": "data_lake/processed/Sem_Tag/resol227.md",
+    "documento_id": 239,
+    "total_chunks": 6,
+    "chunks_vetorizados": 6
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "228",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Decreto nº 11.234, de 10 de outubro de 2022",
+      "Lei nº 6.385, de 7 de dezembro de 1976",
+      "Resolução CVM nº 24, de 5 de março de 2021"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Resolução CVM nº 24, de 5 de março de 2021"
+    ],
+    "resumo_tecnico": "Altera a Resolução CVM nº 24, de 5 de março de 2021.",
+    "hash_sha256": "5274b7e6f2668d506f4bb18af5fa43686236a3a256e1cea905d1f678994cb62a",
+    "caminho_arquivo": "data_lake/processed/Sem_Tag/resol228.md",
+    "documento_id": 240,
+    "total_chunks": 16,
+    "chunks_vetorizados": 16
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "229",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "CVM"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "209",
+      "210"
+    ],
+    "resumo_tecnico": "Altera a Resolução CVM nº 209, de 26 de agosto de 2024, e a Resolução CVM nº 210, de 26 de agosto de 2024.",
+    "hash_sha256": "a0bc1a31a00b701b7ca49433522f4e26bbef15ccc03af87a751b5fa81983598f",
+    "caminho_arquivo": "data_lake/processed/Sem_Tag/resol229.md",
+    "documento_id": 241,
+    "total_chunks": 20,
+    "chunks_vetorizados": 20
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "230",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Resolução CVM nº 215",
+      "Resolução CVM nº 216"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Resolução CVM nº 85"
+    ],
+    "resumo_tecnico": "A norma altera as Resoluções CVM nº 215 e 216, ambas de 29 de outubro de 2024. A entrada em vigor da norma está prevista para o dia 1º de julho de 2025.",
+    "hash_sha256": "46070ef2e3a802ba749cfb9934c0731774a911e0c2721c9300032065e1290115",
+    "caminho_arquivo": "data_lake/processed/Sem_Tag/resol230.md",
+    "documento_id": 242,
+    "total_chunks": 5,
+    "chunks_vetorizados": 5
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "231",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "CVM"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Resolução CVM nº 80",
+      "Resolução CVM nº 166"
+    ],
+    "resumo_tecnico": "Esta resolução altera as Resoluções CVM nº 80 de 29 de março de 2022 e CVM nº 166 de 1º de setembro de 2022.",
+    "hash_sha256": "6cd6fcc5a65dc72018e4630ed970595f491851364c44ba199de56029607d4049",
+    "caminho_arquivo": "data_lake/processed/Sem_Tag/resol231.md",
+    "documento_id": 243,
+    "total_chunks": 10,
+    "chunks_vetorizados": 10
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "233",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Decreto nº 11.234, de 10 de outubro de 2022",
+      "Lei nº 6.385, de 7 de dezembro de 1976",
+      "Resolução CVM nº 24, de 5 de março de 2021"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Resolução CVM nº 24, de 5 de março de 2021"
+    ],
+    "resumo_tecnico": "Alteração na Resolução CVM nº 24, de 5 de março de 2021",
+    "hash_sha256": "c9afe3446e80b80c5de895c01a520b9bf7efe8fb36034ee254b43cc44dac4037",
+    "caminho_arquivo": "data_lake/processed/Sem_Tag/resol233.md",
+    "documento_id": 244,
+    "total_chunks": 6,
+    "chunks_vetorizados": 6
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "235",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "45",
+      "209"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "45",
+      "209"
+    ],
+    "resumo_tecnico": "Esta resolução altera as resoluções CVM nº 45, de 31 de agosto de 2021, e CVM nº 209, de 26 de agosto de 2024.",
+    "hash_sha256": "8a65946749f77188765b64292f3aa5745f018608b1f7ce6ba99987e71e63e8f6",
+    "caminho_arquivo": "data_lake/processed/Sem_Tag/resol235.md",
+    "documento_id": 245,
+    "total_chunks": 42,
+    "chunks_vetorizados": 42
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "236",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Resolução CVM nº 47",
+      "Resolução CVM nº 232"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Resolução CVM nº 47",
+      "Resolução CVM nº 232"
+    ],
+    "resumo_tecnico": "Esta Nota Técnica propõe a edição de uma nova Resolução CVM com ajustes normativos relacionados ao regime de Facilitação do Acesso a Capital e de Incentivos a Listagens (Fácil) no mercado de capitais. Os ajustes incluem alterações pontuais em duas Resoluções já existentes e a postergação do início da vigência do Fácil para 16 de março de 2026.",
+    "hash_sha256": "579546fe02ccfacc8790e89ff98ddc9a8b9eaef69bd0a8326a92d9af24bdf8c3",
+    "caminho_arquivo": "data_lake/processed/Sem_Tag/resol236.md",
+    "documento_id": 246,
+    "total_chunks": 3,
+    "chunks_vetorizados": 3
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "239",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Resolucao_CVM_24",
+      "Resolucao_CVM_53"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Resolucao_CVM_24",
+      "Resolucao_CVM_53"
+    ],
+    "resumo_tecnico": "Alteração de duas resoluções da CVM",
+    "hash_sha256": "6d7ee701bf6013fc467dbb0fb3b2f1404467dcd85bb3960a1f8e18bbf03154fd",
+    "caminho_arquivo": "data_lake/processed/Sem_Tag/resol239.md",
+    "documento_id": 247,
+    "total_chunks": 19,
+    "chunks_vetorizados": 19
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "nº 240",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Resolução CVM nº 175"
+    ],
+    "normas_revogadas_ou_alteradas": [],
+    "resumo_tecnico": "A Resolução CVM nº 240 altera o Anexo Normativo II da Resolução CVM nº 175, de 23 de dezembro de 2022, alterando a classificação de direitos creditórios não-padronizados, especificamente na relação com direitos creditórios cedidos por sociedades em recuperação judicial ou extrajudicial que ainda não possuam plano de recuperação homologado.",
+    "hash_sha256": "d80bfa6ce1e6f8b1f8b84ba609308e74602a806736f8f8d3abc1b4913c1989e8",
+    "caminho_arquivo": "data_lake/processed/Sem_Tag/resol240.md",
+    "documento_id": 248,
+    "total_chunks": 14,
+    "chunks_vetorizados": 14
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "241",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Decreto nº 11.234",
+      "Lei nº 6.385",
+      "Resolução CVM nº 24"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Resolução CVM nº 24"
+    ],
+    "resumo_tecnico": "Alterando a Resolução CVM nº 24 de 2021, esta resolução estabelece que os substitutos participarão do sorteio para designação de relatoria de processos administrativos quando houver três ou mais vacâncias no Colegiado superiores a trinta dias, de modo que o sorteio se dê.",
+    "hash_sha256": "a28640994396e20328b57a118854caa3aeaf20f83885a1843421738dde9717c7",
+    "caminho_arquivo": "data_lake/processed/Sem_Tag/resol241.md",
+    "documento_id": 249,
+    "total_chunks": 7,
+    "chunks_vetorizados": 7
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "243",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Decreto nº 8.965",
+      "Lei nº 6.385",
+      "Portaria nº 327"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Resolução CVM nº 24, de 5 de março de 2021"
+    ],
+    "resumo_tecnico": "A presente resolução altera a Resolução CVM nº 24, de 5 de março de 2021, aprovada por meio de decreto, em relação à estrutura de departamentos da CVM.",
+    "hash_sha256": "a45e58679fdcc82118652bdeb11b93771c6bcff0f92fe1a2e0bfc2990538676c",
+    "caminho_arquivo": "data_lake/processed/Sem_Tag/resol243.md",
+    "documento_id": 250,
+    "total_chunks": 13,
+    "chunks_vetorizados": 13
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "245",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Lei nº 6.385, de 7 de dezembro de 1976",
+      "Lei nº 9.613, de 3 de março de 1998"
+    ],
+    "normas_revogadas_ou_alteradas": [],
+    "resumo_tecnico": "Altera a Resolução CVM nº 50, de 31 de agosto de 2021, adicionando novas disposições no artigo 16, § 1º, I, relativos ao monitoramento contínuo e reforçado de investidores, incluindo a adoção de procedimentos mais rigorosos para a seleção de operações ou situações atípicas, independentemente da classificação de risco desse investidor.",
+    "hash_sha256": "4edfb65207341153341fa6a8376d16635b0b5f38e5a72ef1b04ffd1cba7bc459",
+    "caminho_arquivo": "data_lake/processed/Sem_Tag/resol245.md",
+    "documento_id": 251,
+    "total_chunks": 6,
+    "chunks_vetorizados": 6
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "246",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Decreto_8965",
+      "Lei_6385",
+      "Portaria_327"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Resolução CVM nº 24, de 5 de março de 2021"
+    ],
+    "resumo_tecnico": "Esta resolução altera a Resolução CVM nº 24, de 5 de março de 2021.",
+    "hash_sha256": "d2f87f5aded40aec24240a9857a05eef8df777a7f72f3a0718a32abff26e1475",
+    "caminho_arquivo": "data_lake/processed/Sem_Tag/resol246.md",
+    "documento_id": 252,
+    "total_chunks": 6,
+    "chunks_vetorizados": 6
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "247",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Resolucao_CVM_60",
+      "Resolucao_175"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Resolucao_CVM_60",
+      "Resolucao_175"
+    ],
+    "resumo_tecnico": "A resolução altera as normativas mencionadas para inclusão de regras específicas sobre o envio de informações de operações de crédito ao Sistema de Informações de Crédito (SCR).",
+    "hash_sha256": "690cdf6c1e70d84f672d35ef85d66e56f40612a8974268988e2f3b577f0fd11d",
+    "caminho_arquivo": "data_lake/processed/Sem_Tag/resol247.md",
+    "documento_id": 253,
+    "total_chunks": 22,
+    "chunks_vetorizados": 22
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "248",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Resolução_CVM_67"
+    ],
+    "normas_revogadas_ou_alteradas": [],
+    "resumo_tecnico": "Esta norma altera a Resolução CVM nº 67, de 10 de março de 2022, introduzindo novos itens na redação do Art. 2º e alterando a cláusula do Art. 3º.",
+    "hash_sha256": "9d55c5bfde3a6203260819fcade6dc7ba46eed95d1ff99b19ccdb62e0877b051",
+    "caminho_arquivo": "data_lake/processed/Sem_Tag/resol248.md",
+    "documento_id": 254,
+    "total_chunks": 4,
+    "chunks_vetorizados": 4
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "249",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "CVM",
+      "Lei nº 6.385"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Nenhuma alteração ou revogação indicada"
+    ],
+    "resumo_tecnico": "Institui, em caráter experimental, o Programa Piloto DLT CVM destinado à realização de testes no mercado de valores mobiliários por meio de redes de tecnologia de registro distribuído, compreendendo operações experimentais de emissão, oferta, negociação, liquidação e pós-negociação de valores mobiliários em redes admitidas para participação no Programa.",
+    "hash_sha256": "6a41e7d3a537006ac5f00e0a76acb4d59738aa073d4ff1389a5ac01525cd2889",
+    "caminho_arquivo": "data_lake/processed/Sem_Tag/resol249.md",
+    "documento_id": 255,
+    "total_chunks": 64,
+    "chunks_vetorizados": 64
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "250",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "ACIIA - Association of Certified International Investment Analysts"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Resolução CVM nº 19, de 25 de fevereiro de 2021"
+    ],
+    "resumo_tecnico": "A resolução altera a Resolução CVM nº 19, de 25 de fevereiro de 2021, adicionando dois novos requisitos de certificação no Anexo A, referentes à exam 1 e exam 2 do final level do programa de certificação internacional para profissionais de investimentos organizado por quaisquer dos membros da ACIIA - Association of Certified International Investment Analysts e à certified financial planner – CFP organizado pela Plan.",
+    "hash_sha256": "49baa693ba72973c533e96dd5f9e2cadcd4e6f1f9e24a3d4307cd48fec8ce60b",
+    "caminho_arquivo": "data_lake/processed/Sem_Tag/resol250.md",
+    "documento_id": 256,
+    "total_chunks": 10,
+    "chunks_vetorizados": 10
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "251",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Decreto nº 12.002",
+      "Lei nº 6.385"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Resolução CVM nº 9 de 27 de outubro de 2020"
+    ],
+    "resumo_tecnico": "Esta resolução altera a Resolução CVM nº 9 de 2020, estabelecendo regras para a classificação de risco de crédito no mercado de valores mobiliários brasileiro, com foco em publicações, divulgações ou distribuições a terceiros.",
+    "hash_sha256": "30bef74971b9f5152f4fb99132cd9634efc433c58597e06da8952d5e60e9ed3d",
+    "caminho_arquivo": "data_lake/processed/Sem_Tag/resol251.md",
+    "documento_id": 257,
+    "total_chunks": 34,
+    "chunks_vetorizados": 34
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "53",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Lei_6.385",
+      "Decreto_9.203",
+      "Resolucao_CMN_3.427",
+      "Resolucao_CVM_24",
+      "Resolucao_CVM_52"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Deliberação_CVM_757"
+    ],
+    "resumo_tecnico": "Estabelece o Sistema Integrado de Gestão de Riscos da CVM e revoga a Deliberação CVM nº 757 de 2016. Baseado em normas regulatórias nacionais e internacionais, o sistema visa promover a gestão de riscos na Comissão de Valores Mobiliários.",
+    "hash_sha256": "4f92a965e516c57512d271d7805b9a9115711825e0cfc0744644ec5d2a2534da",
+    "caminho_arquivo": "data_lake/processed/Sistema_Integrado_de_Gestão_de_Riscos_da_CVM/resol053.md",
+    "documento_id": 258,
+    "total_chunks": 78,
+    "chunks_vetorizados": 78
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "52",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Decreto_N_9.203_2017",
+      "Decreto_N_10.139_2019",
+      "Resolução_CVM_N_24_2021"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Decreto N 9.203, de 22 de novembro de 2017",
+      "Decreto N 10.139, de 29 de dezembro de 2019",
+      "Resolução CVM N 24, de 23 de fevereiro de 2021"
+    ],
+    "resumo_tecnico": "Institui o Sistema de Governança e Gestão da Comissão de Valores Mobiliários - CVM.",
+    "hash_sha256": "51521d1f061ac822a8d587c38194bfee71d2bc50e506dc1d4a878fa56e4427b2",
+    "caminho_arquivo": "data_lake/processed/Sistemas_de_Gestão_Institucional_da_CVM/resol052.md",
+    "documento_id": 259,
+    "total_chunks": 110,
+    "chunks_vetorizados": 110
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "30",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "INSTRUCAO_CVM_539"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "INSTRUCAO_CVM_539"
+    ],
+    "resumo_tecnico": "Esta Resolução estabelece o dever de verificação da adequação dos produtos, serviços e operações ao perfil do cliente, substituindo a Instrução CVM nº 539, de 13 de novembro de 2013. Ela foi aprovada em reunião do Colegiado da CVM em 11 de maio de 2021.",
+    "hash_sha256": "65ab8305d4aa17c88ed88643b85ac1997ee021501d66b5dd03ff9588a63c0f68",
+    "caminho_arquivo": "data_lake/processed/Suitability/resol030.md",
+    "documento_id": 260,
+    "total_chunks": 46,
+    "chunks_vetorizados": 46
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "Resolução CVM nº 54",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Instruções CVM nº 110",
+      "Instruções CVM nº 420",
+      "Deliberação CVM nº 507"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "Instruções CVM nº 110",
+      "Instruções CVM nº 420",
+      "Deliberação CVM nº 507"
+    ],
+    "resumo_tecnico": "Dispõe sobre a Taxa de Fiscalização dos Mercados de Títulos e Valores Mobiliários",
+    "hash_sha256": "3d373c7ce2c34594d8c25171aa8a25354035d2f19e177927184d3f86bbf005a1",
+    "caminho_arquivo": "data_lake/processed/Taxas-Débitos-Restituições/resol054.md",
+    "documento_id": 261,
+    "total_chunks": 99,
+    "chunks_vetorizados": 99
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "55",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "CVM",
+      "CVM_323",
+      "CVM_447",
+      "CVM_458",
+      "CVM_467",
+      "CVM_483",
+      "CVM_536",
+      "CVM_543",
+      "CVM_548",
+      "CVM_776"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "CVM_323",
+      "CVM_447",
+      "CVM_458",
+      "CVM_467",
+      "CVM_483",
+      "CVM_536",
+      "CVM_543",
+      "CVM_548",
+      "CVM_776"
+    ],
+    "resumo_tecnico": "Estabelece regras para parcelamento de débitos e dispensa de exigência de créditos tributários, sob certas condições. Revoga outras normas anteriores.",
+    "hash_sha256": "ebb6be611793a0c8f04ad807ba0409a61c288cb429e9ee50f624b5372ed15622",
+    "caminho_arquivo": "data_lake/processed/Taxas-Débitos-Restituições/resol055.md",
+    "documento_id": 262,
+    "total_chunks": 146,
+    "chunks_vetorizados": 146
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "56",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Lei n.º 5.172",
+      "Lei 7.940",
+      "Lei n.º 8.383",
+      "Lei n.º 9.250",
+      "Lei n.º 9.784",
+      "Decreto nº 70.235"
+    ],
+    "normas_revogadas_ou_alteradas": [],
+    "resumo_tecnico": "Aprovada pela CVM em 19 de outubro de 2021, esta resolução estabelece normas sobre restituição e compensação no âmbito da Comissão de Valores Mobiliários. Ela visa regular a restituição e compensação de quantias recolhidas a título da Taxa de Fiscalização do Mercado de Valores Mobiliários, instituída pela Lei n.º 7.940, de 20 de dezembro de 1989.",
+    "hash_sha256": "13d626099d69c18716cae42667e208ca9152292513fcb23178b3e93c7b3764dc",
+    "caminho_arquivo": "data_lake/processed/Taxas-Débitos-Restituições/resol056.md",
+    "documento_id": 263,
+    "total_chunks": 122,
+    "chunks_vetorizados": 122
+  },
+  {
+    "orgao": "CVM",
+    "tipo_norma": "Resolucao_CVM",
+    "tipo_e_numero": "CVM nº 57",
+    "status_vigencia": "VIGENTE",
+    "entidades_citadas": [
+      "Lei nº 5.172 de 25 de outubro de 1966",
+      "Lei 7.940 de 20 de dezembro de 1989",
+      "Lei nº 9.784 de 29 de janeiro de 1999"
+    ],
+    "normas_revogadas_ou_alteradas": [
+      "(nenhuma)"
+    ],
+    "resumo_tecnico": "Dispõe sobre a prova de quitação de débitos perante a Comissão de Valores Mobiliários.",
+    "hash_sha256": "58dad1a6e44ea53cd8d01aef7b825ff554cc1f411a58847b0b544be3c17b7e51",
+    "caminho_arquivo": "data_lake/processed/Taxas-Débitos-Restituições/resol057.md",
+    "documento_id": 264,
+    "total_chunks": 38,
+    "chunks_vetorizados": 38
+  }
+]

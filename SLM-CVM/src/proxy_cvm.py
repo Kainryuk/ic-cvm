@@ -20,6 +20,7 @@ import argparse
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 import json
 import os
+import re
 import sys
 import time
 import urllib.error
@@ -28,11 +29,30 @@ import urllib.request
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import consultar_cvm  # noqa: E402
 
+try:
+    import psycopg2
+
+    _RAG_ERRORS: tuple[type[BaseException], ...] = (
+        OSError,
+        ConnectionError,
+        ValueError,
+        RuntimeError,
+        psycopg2.Error,
+    )
+except ImportError:
+    _RAG_ERRORS = (OSError, ConnectionError, ValueError, RuntimeError)
+
 OLLAMA_REAL_HOST = os.environ.get("OLLAMA_REAL_HOST", "http://127.0.0.1:11434").rstrip("/")
 consultar_cvm.HOST = OLLAMA_REAL_HOST
 
 NUM_GPU_PADRAO = 16
-BLOQUEIO_MSG = "Não consta na base de conhecimento da CVM."
+NUM_THREAD_PADRAO = 4
+MODOS_VALIDOS = {
+    "super": "SUPER orquestrador (Fusão Índice + RAG pgvector + Acervo local)",
+    "hibrido": "HÍBRIDO automático (Índice + RAG pgvector/lexical + Fallback)",
+    "antes": "pré-filtro Python (ANTES)",
+    "depois": "RAG pgvector + bge-m3 (DEPOIS)",
+}
 
 
 def _responder_json(handler: BaseHTTPRequestHandler, status: int, payload: dict) -> None:
@@ -80,21 +100,63 @@ def _proxy_post_passthrough(handler: BaseHTTPRequestHandler, path: str, raw_body
     handler.wfile.write(raw)
 
 
-def _preparar_payload_ollama(pergunta: str, modelo: str, num_gpu: int, stream: bool) -> tuple[bool, bytes]:
-    """Retorna (encontrou_norma, payload_bytes)."""
-    consultar_cvm.garantir_ollama()
-    indice = consultar_cvm._carregar_indice()
-    itens = consultar_cvm.buscar_normas(pergunta, indice, top_k=5)
-    if not itens:
-        return False, b""
+def _tratar_comando_chat(pergunta: str) -> str | None:
+    """Processa comandos de controle via !comando (ideal para `ollama run`) ou /comando."""
+    cmd = pergunta.strip().lower()
+    if not cmd.startswith(("!", "/")):
+        return None
+    corpo = cmd[1:].strip()
 
-    contexto = consultar_cvm.montar_contexto(itens)
-    prompt_usuario = (
-        f"CONTEXTO OFICIAL (CVM):\n{contexto}\n\n"
-        f"PERGUNTA: {pergunta}\n\n"
-        "Responda de forma direta e fiel apenas ao CONTEXTO OFICIAL acima."
-    )
-    payload = json.dumps({
+    if corpo in {"ajuda", "help", "comandos"}:
+        return (
+            f"Modo atual: {MODOS_VALIDOS[CVMProxyHandler.modo]} | "
+            f"num_gpu={CVMProxyHandler.num_gpu} | num_thread={CVMProxyHandler.num_thread}\n"
+            "Comandos disponíveis (use ! no `ollama run` para não conflitar com o CLI):\n"
+            "- !super      : ativa o modo SUPER (fusão Índice + RAG + Acervo local)\n"
+            "- !hibrido    : ativa o roteamento híbrido automático\n"
+            "- !antes      : força o pré-filtro Python\n"
+            "- !depois     : força o RAG pgvector + bge-m3 (ou !rag para alternar)\n"
+            "- !gpu <N>    : altera camadas na GPU (ex.: !gpu 16)\n"
+            "- !thread <N> : altera threads de CPU (ex.: !thread 4)\n"
+            "- !modo       : mostra o modo, num_gpu e num_thread atuais"
+        )
+    if corpo == "modo":
+        return (
+            f"[config] Modo atual: {MODOS_VALIDOS[CVMProxyHandler.modo]} | "
+            f"num_gpu={CVMProxyHandler.num_gpu} | num_thread={CVMProxyHandler.num_thread}"
+        )
+    if corpo in {"super", "hibrido", "antes", "depois"}:
+        CVMProxyHandler.modo = corpo
+        return f"[config] Modo alterado para: {MODOS_VALIDOS[corpo]}"
+    if corpo == "rag":
+        novo = "antes" if CVMProxyHandler.modo == "depois" else "depois"
+        CVMProxyHandler.modo = novo
+        return f"[config] Modo alterado para: {MODOS_VALIDOS[novo]}"
+    if corpo.startswith("gpu "):
+        try:
+            n = int(corpo.split()[1])
+            CVMProxyHandler.num_gpu = n
+            return f"[config] num_gpu atualizado para {n}"
+        except (IndexError, ValueError):
+            return "[uso] !gpu <numero>, ex.: !gpu 16"
+    if corpo.startswith(("thread ", "threads ")):
+        try:
+            n = int(corpo.split()[1])
+            CVMProxyHandler.num_thread = n
+            return f"[config] num_thread atualizado para {n}"
+        except (IndexError, ValueError):
+            return "[uso] !thread <numero>, ex.: !thread 4"
+    return None
+
+
+def _montar_payload_prompt(
+    prompt_usuario: str,
+    modelo: str,
+    num_gpu: int,
+    stream: bool,
+    num_thread: int = NUM_THREAD_PADRAO,
+) -> bytes:
+    return json.dumps({
         "model": modelo,
         "system": consultar_cvm.SISTEMA_ESTRITO,
         "prompt": prompt_usuario,
@@ -106,9 +168,116 @@ def _preparar_payload_ollama(pergunta: str, modelo: str, num_gpu: int, stream: b
             "repeat_penalty": 1.1,
             "num_ctx": 4096,
             "num_gpu": num_gpu,
+            "num_thread": num_thread,
         },
     }).encode("utf-8")
-    return True, payload
+
+
+def _preparar_payload_ollama(
+    pergunta: str,
+    modelo: str,
+    num_gpu: int,
+    stream: bool,
+    modo: str | None = None,
+    num_thread: int | None = None,
+) -> tuple[bool, bytes, str]:
+    """Retorna (enviar_ao_ollama, payload_bytes, mensagem_direta)."""
+    resp_cmd = _tratar_comando_chat(pergunta)
+    if resp_cmd is not None:
+        return False, b"", resp_cmd
+
+    modo_ativo = modo or CVMProxyHandler.modo
+    threads_ativo = num_thread if num_thread is not None else CVMProxyHandler.num_thread
+    consultar_cvm.garantir_ollama()
+
+    if modo_ativo == "super":
+        contexto, fontes, estrategia = consultar_cvm._montar_contexto_super(pergunta, top_k=5)
+        if estrategia == "Filtro de escopo":
+            return False, b"", consultar_cvm.RESPOSTA_SEM_CONHECIMENTO
+        if estrategia == "Clarificação":
+            return False, b"", consultar_cvm.RESPOSTA_NAO_ENTENDI
+        if not fontes:
+            return False, b"", consultar_cvm._mensagem_sem_resultado(pergunta)
+        prompt_usuario = (
+            f"CONTEXTO OFICIAL (CVM - {estrategia}):\n{contexto}\n\n"
+            f"PERGUNTA: {pergunta}\n\n"
+            "Responda de forma direta e fiel apenas ao CONTEXTO OFICIAL acima."
+        )
+        return True, _montar_payload_prompt(prompt_usuario, modelo, num_gpu, stream, threads_ativo), ""
+
+    if modo_ativo == "hibrido":
+        tokens_brutos = set(re.findall(r"[a-z0-9]+", consultar_cvm._norm(pergunta)))
+        tokens_uteis = [
+            t for t in re.findall(r"[a-z0-9]+", consultar_cvm._norm(pergunta))
+            if len(t) >= 3 and t not in consultar_cvm._STOPWORDS and not t.isdigit()
+        ]
+        if (tokens_brutos & consultar_cvm._TERMOS_FORA_ESCOPO) and not consultar_cvm._extrair_numeros_citados(pergunta):
+            return False, b"", consultar_cvm.RESPOSTA_SEM_CONHECIMENTO
+        if not tokens_uteis and not consultar_cvm._extrair_numeros_citados(pergunta):
+            return False, b"", consultar_cvm.RESPOSTA_NAO_ENTENDI
+
+        if not consultar_cvm._eh_pergunta_panoramica(pergunta):
+            try:
+                contexto_rag, fontes_rag = consultar_cvm._buscar_contexto_rag(pergunta, top_k=5)
+            except _RAG_ERRORS:
+                contexto_rag, fontes_rag = "", []
+
+            melhor_score = 0.0
+            for f in fontes_rag:
+                m = re.search(r"score=([0-9.]+)", f)
+                if m:
+                    melhor_score = max(melhor_score, float(m.group(1)))
+
+            limiar_rag = 0.40 if consultar_cvm._extrair_numeros_citados(pergunta) else 0.50
+            if fontes_rag and melhor_score >= limiar_rag:
+                prompt_usuario = (
+                    f"CONTEXTO OFICIAL (CVM - RAG híbrido):\n{contexto_rag}\n\n"
+                    f"PERGUNTA: {pergunta}\n\n"
+                    "Responda de forma direta e fiel apenas ao CONTEXTO OFICIAL acima."
+                )
+                return True, _montar_payload_prompt(prompt_usuario, modelo, num_gpu, stream, threads_ativo), ""
+
+    if modo_ativo == "depois":
+        tokens_brutos = set(re.findall(r"[a-z0-9]+", consultar_cvm._norm(pergunta)))
+        tokens_uteis = [
+            t for t in re.findall(r"[a-z0-9]+", consultar_cvm._norm(pergunta))
+            if len(t) >= 3 and t not in consultar_cvm._STOPWORDS and not t.isdigit()
+        ]
+        if (tokens_brutos & consultar_cvm._TERMOS_FORA_ESCOPO) and not consultar_cvm._extrair_numeros_citados(pergunta):
+            return False, b"", consultar_cvm.RESPOSTA_SEM_CONHECIMENTO
+        if not tokens_uteis and not consultar_cvm._extrair_numeros_citados(pergunta):
+            return False, b"", consultar_cvm.RESPOSTA_NAO_ENTENDI
+        try:
+            contexto_rag, fontes_rag = consultar_cvm._buscar_contexto_rag(pergunta, top_k=5)
+        except _RAG_ERRORS:
+            return (
+                False,
+                b"",
+                "O banco vetorial (PostgreSQL/pgvector) está offline na porta 5432. "
+                "Suba o Docker (`docker compose up -d`) ou alterne com !hibrido / !antes.",
+            )
+        if not fontes_rag:
+            return False, b"", consultar_cvm._mensagem_sem_resultado(pergunta)
+        prompt_usuario = (
+            f"CONTEXTO OFICIAL (CVM - RAG pgvector):\n{contexto_rag}\n\n"
+            f"PERGUNTA: {pergunta}\n\n"
+            "Responda de forma direta e fiel apenas ao CONTEXTO OFICIAL acima."
+        )
+        return True, _montar_payload_prompt(prompt_usuario, modelo, num_gpu, stream, threads_ativo), ""
+
+    # Fallback (hibrido) ou modo "antes"
+    indice = consultar_cvm._carregar_indice()
+    itens = consultar_cvm.buscar_normas(pergunta, indice, top_k=5)
+    if not itens:
+        return False, b"", consultar_cvm._mensagem_sem_resultado(pergunta)
+
+    contexto = consultar_cvm.montar_contexto(itens, pergunta=pergunta)
+    prompt_usuario = (
+        f"CONTEXTO OFICIAL (CVM):\n{contexto}\n\n"
+        f"PERGUNTA: {pergunta}\n\n"
+        "Responda de forma direta e fiel apenas ao CONTEXTO OFICIAL acima."
+    )
+    return True, _montar_payload_prompt(prompt_usuario, modelo, num_gpu, stream, threads_ativo), ""
 
 
 def _stream_ndjson_ollama(handler: BaseHTTPRequestHandler, payload: bytes, modelo_saida: str, modo_chat: bool) -> None:
@@ -145,17 +314,22 @@ def _stream_ndjson_ollama(handler: BaseHTTPRequestHandler, payload: bytes, model
             handler.wfile.flush()
 
 
-def _stream_ndjson_bloqueio(handler: BaseHTTPRequestHandler, modelo_saida: str, modo_chat: bool) -> None:
+def _stream_ndjson_bloqueio(
+    handler: BaseHTTPRequestHandler,
+    modelo_saida: str,
+    modo_chat: bool,
+    mensagem: str,
+) -> None:
     handler.send_response(200)
     handler.send_header("Content-Type", "application/x-ndjson")
     handler.send_header("Connection", "close")
     handler.end_headers()
     agora = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
     if modo_chat:
-        c1 = {"model": modelo_saida, "created_at": agora, "message": {"role": "assistant", "content": BLOQUEIO_MSG}, "done": False}
+        c1 = {"model": modelo_saida, "created_at": agora, "message": {"role": "assistant", "content": mensagem}, "done": False}
         c2 = {"model": modelo_saida, "created_at": agora, "message": {"role": "assistant", "content": ""}, "done": True, "done_reason": "stop"}
     else:
-        c1 = {"model": modelo_saida, "created_at": agora, "response": BLOQUEIO_MSG, "done": False}
+        c1 = {"model": modelo_saida, "created_at": agora, "response": mensagem, "done": False}
         c2 = {"model": modelo_saida, "created_at": agora, "response": "", "done": True, "done_reason": "stop"}
     for c in (c1, c2):
         handler.wfile.write((json.dumps(c, ensure_ascii=False) + "\n").encode("utf-8"))
@@ -166,6 +340,8 @@ class CVMProxyHandler(BaseHTTPRequestHandler):
     protocol_version = "HTTP/1.1"
     modelo = consultar_cvm.MODELO_PADRAO
     num_gpu = NUM_GPU_PADRAO
+    num_thread = NUM_THREAD_PADRAO
+    modo = "super"
 
     def log_message(self, format: str, *args) -> None:  # noqa: A002
         return
@@ -194,24 +370,35 @@ class CVMProxyHandler(BaseHTTPRequestHandler):
         raw_body = self.rfile.read(length)
         body = json.loads(raw_body.decode("utf-8") or "{}")
         num_gpu = int((body.get("options") or {}).get("num_gpu", self.num_gpu))
+        num_thread = int((body.get("options") or {}).get("num_thread", self.num_thread))
         modelo_req = str(body.get("model", "cvm-resolucoes"))
 
         if self.path.startswith("/api/show"):
             _proxy_post_passthrough(self, "/api/show", raw_body)
             return
 
+        if self.path.startswith("/api/embeddings") or self.path.startswith("/api/embed"):
+            _proxy_post_passthrough(self, self.path, raw_body)
+            return
+
+        if body.get("format") is not None and (
+            self.path.startswith("/api/chat") or self.path.startswith("/api/generate")
+        ):
+            _proxy_post_passthrough(self, self.path, raw_body)
+            return
+
         if self.path.startswith("/api/generate"):
             stream = bool(body.get("stream", True))
             pergunta = str(body.get("prompt", "")).strip()
-            ok, payload = _preparar_payload_ollama(pergunta, self.modelo, num_gpu, stream)
+            ok, payload, msg_direta = _preparar_payload_ollama(pergunta, self.modelo, num_gpu, stream, num_thread=num_thread)
             if not ok:
                 if stream:
-                    _stream_ndjson_bloqueio(self, modelo_req, modo_chat=False)
+                    _stream_ndjson_bloqueio(self, modelo_req, modo_chat=False, mensagem=msg_direta)
                 else:
                     _responder_json(self, 200, {
                         "model": modelo_req,
                         "created_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
-                        "response": BLOQUEIO_MSG,
+                        "response": msg_direta,
                         "done": True,
                     })
                 return
@@ -233,15 +420,15 @@ class CVMProxyHandler(BaseHTTPRequestHandler):
             stream = bool(body.get("stream", True))
             msgs = body.get("messages", [])
             pergunta = next((str(m.get("content", "")).strip() for m in reversed(msgs) if m.get("role") == "user"), "")
-            ok, payload = _preparar_payload_ollama(pergunta, self.modelo, num_gpu, stream)
+            ok, payload, msg_direta = _preparar_payload_ollama(pergunta, self.modelo, num_gpu, stream, num_thread=num_thread)
             if not ok:
                 if stream:
-                    _stream_ndjson_bloqueio(self, modelo_req, modo_chat=True)
+                    _stream_ndjson_bloqueio(self, modelo_req, modo_chat=True, mensagem=msg_direta)
                 else:
                     _responder_json(self, 200, {
                         "model": modelo_req,
                         "created_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
-                        "message": {"role": "assistant", "content": BLOQUEIO_MSG},
+                        "message": {"role": "assistant", "content": msg_direta},
                         "done": True,
                     })
                 return
@@ -263,9 +450,9 @@ class CVMProxyHandler(BaseHTTPRequestHandler):
             stream = bool(body.get("stream", False))
             msgs = body.get("messages", [])
             pergunta = next((str(m.get("content", "")).strip() for m in reversed(msgs) if m.get("role") == "user"), "")
-            ok, payload = _preparar_payload_ollama(pergunta, self.modelo, num_gpu, stream=False)
+            ok, payload, msg_direta = _preparar_payload_ollama(pergunta, self.modelo, num_gpu, stream=False, num_thread=num_thread)
             if not ok:
-                resp = BLOQUEIO_MSG
+                resp = msg_direta
             else:
                 req = urllib.request.Request(f"{OLLAMA_REAL_HOST}/api/generate", data=payload, headers={"Content-Type": "application/json"})
                 with urllib.request.urlopen(req, timeout=180) as r:
@@ -300,12 +487,14 @@ def main() -> int:
     ap.add_argument("--port", type=int, default=11435)
     ap.add_argument("--modelo", default=consultar_cvm.MODELO_PADRAO)
     ap.add_argument("--num-gpu", type=int, default=NUM_GPU_PADRAO)
+    ap.add_argument("--num-thread", type=int, default=NUM_THREAD_PADRAO)
     args = ap.parse_args()
 
     CVMProxyHandler.modelo = args.modelo
     CVMProxyHandler.num_gpu = args.num_gpu
+    CVMProxyHandler.num_thread = args.num_thread
     server = ThreadingHTTPServer((args.host, args.port), CVMProxyHandler)
-    print(f"[proxy-cvm] ativo em http://{args.host}:{args.port} -> Ollama real {OLLAMA_REAL_HOST} (modelo={args.modelo}, num_gpu={args.num_gpu})")
+    print(f"[proxy-cvm] ativo em http://{args.host}:{args.port} -> Ollama real {OLLAMA_REAL_HOST} (modelo={args.modelo}, num_gpu={args.num_gpu}, num_thread={args.num_thread})")
     try:
         server.serve_forever()
     except KeyboardInterrupt:

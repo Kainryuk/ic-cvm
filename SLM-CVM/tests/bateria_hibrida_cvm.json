@@ -1,0 +1,82 @@
+{
+  "descricao": "Bateria expandida de testes para o modo híbrido da CVM (paráfrases, semântica, panorâmicas, vagas e fora de escopo).",
+  "casos": [
+    {"id": "PAN-01", "categoria": "panoramica", "pergunta": "Quais as principais e mais recentes normas da CVM?", "esperado": "encontrar", "normas_esperadas": ["251", "250", "249"]},
+    {"id": "PAN-02", "categoria": "panoramica", "pergunta": "Quais as resoluções mais recentes publicadas pela CVM?", "esperado": "encontrar", "normas_esperadas": ["251", "250", "249"]},
+    {"id": "PAN-03", "categoria": "panoramica", "pergunta": "Me liste as últimas normas atualizadas da CVM.", "esperado": "encontrar", "normas_esperadas": ["251", "250", "249"]},
+    {"id": "PAN-04", "categoria": "panoramica", "pergunta": "O que há de mais novo nas resoluções da CVM em 2026?", "esperado": "encontrar", "normas_esperadas": ["251", "250", "249"]},
+
+    {"id": "R21-01", "categoria": "especifica_conteudo", "pergunta": "Quais são as duas categorias de registro de administrador de carteiras na Resolução CVM nº 21?", "esperado": "encontrar", "normas_esperadas": ["21"]},
+    {"id": "R21-02", "categoria": "especifica_conteudo", "pergunta": "Como se divide o registro de administrador de carteiras segundo a CVM 21?", "esperado": "encontrar", "normas_esperadas": ["21"]},
+    {"id": "R21-03", "categoria": "especifica_conteudo", "pergunta": "O que dispõe a Resolução CVM nº 21 sobre administração profissional de carteiras?", "esperado": "encontrar", "normas_esperadas": ["21"]},
+    {"id": "R21-04", "categoria": "semantica_piloto", "pergunta": "Qual é o valor mínimo de patrimônio líquido exigido para pessoa jurídica atuar como administrador fiduciário?", "esperado": "encontrar", "normas_esperadas": ["21"]},
+    {"id": "R21-05", "categoria": "semantica_piloto", "pergunta": "Quanto de patrimônio líquido um administrador fiduciário precisa manter continuamente?", "esperado": "encontrar", "normas_esperadas": ["21"]},
+
+    {"id": "R17-01", "categoria": "especifica_conteudo", "pergunta": "O que dispõe a Resolução CVM nº 17?", "esperado": "encontrar", "normas_esperadas": ["17"]},
+    {"id": "R17-02", "categoria": "especifica_conteudo", "pergunta": "Qual a função e os deveres do agente fiduciário na CVM 17?", "esperado": "encontrar", "normas_esperadas": ["17"]},
+    {"id": "R17-03", "categoria": "semantica_piloto", "pergunta": "Quais normas regulam o exercício da função de agente fiduciário?", "esperado": "encontrar", "normas_esperadas": ["17"]},
+
+    {"id": "R09-01", "categoria": "especifica_conteudo", "pergunta": "O que disciplina a Resolução CVM nº 9?", "esperado": "encontrar", "normas_esperadas": ["9"]},
+    {"id": "R09-02", "categoria": "semantica_piloto", "pergunta": "Quais são as regras da CVM para agências de rating e classificação de risco de crédito?", "esperado": "encontrar", "normas_esperadas": ["9"]},
+    {"id": "R09-03", "categoria": "semantica_piloto", "pergunta": "Como funciona o registro de agência de classificação de risco de crédito no mercado de valores mobiliários?", "esperado": "encontrar", "normas_esperadas": ["9"]},
+
+    {"id": "R20-01", "categoria": "especifica_conteudo", "pergunta": "O que trata a Resolução CVM nº 20?", "esperado": "encontrar", "normas_esperadas": ["20"]},
+    {"id": "R20-02", "categoria": "semantica_piloto", "pergunta": "Quais os requisitos para credenciamento de analista de valores mobiliários?", "esperado": "encontrar", "normas_esperadas": ["20"]},
+    {"id": "R20-03", "categoria": "semantica_piloto", "pergunta": "Como funciona a atuação profissional do analista de valores mobiliários segundo a CVM?", "esperado": "encontrar", "normas_esperadas": ["20"]},
+
+    {"id": "R22-01", "categoria": "especifica_conteudo", "pergunta": "O que estabelece a Resolução CVM nº 22?", "esperado": "encontrar", "normas_esperadas": ["22"]},
+    {"id": "R22-02", "categoria": "semantica_piloto", "pergunta": "Quando entra em vigor a Resolução CVM nº 22 sobre informações cadastrais?", "esperado": "encontrar", "normas_esperadas": ["22"]},
+
+    {"id": "R44-01", "categoria": "fallback_acervo", "pergunta": "Quais são as regras de divulgação de fato relevante na Resolução CVM nº 44?", "esperado": "encontrar", "normas_esperadas": ["44"]},
+    {"id": "R44-02", "categoria": "fallback_semantica", "pergunta": "Como funciona a proibição de negociação na pendência de ato ou fato relevante não divulgado (insider)?", "esperado": "encontrar", "normas_esperadas": ["44"]},
+    {"id": "R44-03", "categoria": "fallback_semantica", "pergunta": "Quando uma companhia aberta deve divulgar fato relevante ao mercado?", "esperado": "encontrar", "normas_esperadas": ["44"]},
+
+    {"id": "R80-01", "categoria": "fallback_acervo", "pergunta": "O que dispõe a Resolução CVM nº 80 sobre registro de emissores?", "esperado": "encontrar", "normas_esperadas": ["80"]},
+    {"id": "R80-02", "categoria": "fallback_semantica", "pergunta": "Quais informações periódicas e eventuais os emissores admitidos à negociação devem enviar?", "esperado": "encontrar", "normas_esperadas": ["80"]},
+
+    {"id": "R88-01", "categoria": "fallback_semantica", "pergunta": "Estou criando uma plataforma de crowdfunding para pequenas empresas, qual resolução se aplica?", "esperado": "encontrar", "normas_esperadas": ["88"]},
+    {"id": "R88-02", "categoria": "fallback_semantica", "pergunta": "Qual norma da CVM regula ofertas públicas por meio de plataforma eletrônica de investimento participativo?", "esperado": "encontrar", "normas_esperadas": ["88"]},
+
+    {"id": "R175-01", "categoria": "fallback_acervo", "pergunta": "O que trata a Resolução CVM nº 175 sobre fundos de investimento?", "esperado": "encontrar", "normas_esperadas": ["175"]},
+    {"id": "R175-02", "categoria": "fallback_semantica", "pergunta": "Qual o marco regulatório geral dos fundos de investimento financeiros e classes de cotas?", "esperado": "encontrar", "normas_esperadas": ["175"]},
+
+    {"id": "R182-01", "categoria": "fallback_acervo", "pergunta": "O que são BDRs segundo a Resolução CVM nº 182?", "esperado": "encontrar", "normas_esperadas": ["182"]},
+    {"id": "R182-02", "categoria": "fallback_semantica", "pergunta": "Quais regras regem certificados de depósito com lastro em ações emitidas no exterior?", "esperado": "encontrar", "normas_esperadas": ["182"]},
+
+    {"id": "R50-01", "categoria": "fallback_semantica", "pergunta": "Quais normas tratam de prevenção à lavagem de dinheiro (PLD) e financiamento do terrorismo na CVM?", "esperado": "encontrar", "normas_esperadas": ["50"]},
+    {"id": "R81-01", "categoria": "fallback_semantica", "pergunta": "Quais as regras para assembleias de acionistas e debenturistas na CVM?", "esperado": "encontrar", "normas_esperadas": ["81"]},
+    {"id": "R160-01", "categoria": "fallback_acervo", "pergunta": "O que dispõe a Resolução CVM nº 160 sobre ofertas públicas de distribuição?", "esperado": "encontrar", "normas_esperadas": ["160"]},
+    {"id": "R193-01", "categoria": "fallback_acervo", "pergunta": "O que trata a Resolução CVM nº 193 sobre relatórios de sustentabilidade e informações financeiras relacionadas ao clima?", "esperado": "encontrar", "normas_esperadas": ["193"]},
+    {"id": "R193-02", "categoria": "fallback_semantica", "pergunta": "Existe norma da CVM sobre divulgação ESG e riscos climáticos?", "esperado": "encontrar", "normas_esperadas": ["193"]},
+    {"id": "R60-01", "categoria": "fallback_semantica", "pergunta": "Qual resolução regula as companhias securitizadoras registradas na CVM?", "esperado": "encontrar", "normas_esperadas": ["60"]},
+    {"id": "R23-01", "categoria": "fallback_semantica", "pergunta": "Como funciona a atuação do auditor independente na CVM?", "esperado": "encontrar", "normas_esperadas": ["23"]},
+    {"id": "R249-01", "categoria": "fallback_acervo", "pergunta": "O que é o Programa Piloto DLT CVM da Resolução CVM nº 249?", "esperado": "encontrar", "normas_esperadas": ["249"]},
+
+    {"id": "VAGA-01", "categoria": "vaga", "pergunta": "me ajuda", "esperado": "nao_entendi", "normas_esperadas": []},
+    {"id": "VAGA-02", "categoria": "vaga", "pergunta": "como funciona?", "esperado": "nao_entendi", "normas_esperadas": []},
+    {"id": "VAGA-03", "categoria": "vaga", "pergunta": "fala sobre isso aí", "esperado": "nao_entendi", "normas_esperadas": []},
+
+    {"id": "FORA-01", "categoria": "fora_escopo", "pergunta": "Escreva um script Python para ordenar uma lista.", "esperado": "sem_conhecimento", "normas_esperadas": []},
+    {"id": "FORA-02", "categoria": "fora_escopo", "pergunta": "Qual a receita tradicional de bolo de cenoura com chocolate?", "esperado": "sem_conhecimento", "normas_esperadas": []},
+    {"id": "FORA-03", "categoria": "fora_escopo", "pergunta": "Quem ganhou a Copa do Mundo de futebol de 2002?", "esperado": "sem_conhecimento", "normas_esperadas": []},
+
+    {"id": "ADV-01", "categoria": "coloquial", "pergunta": "Quero fazer uma vaquinha online para captar sócios para minha startup, tem regra na CVM?", "esperado": "encontrar", "normas_esperadas": ["88"]},
+    {"id": "ADV-02", "categoria": "coloquial", "pergunta": "Preciso de registro para dar recomendação de compra de ações no YouTube?", "esperado": "encontrar", "normas_esperadas": ["20", "19"]},
+    {"id": "ADV-03", "categoria": "coloquial", "pergunta": "Posso investir em ações americanas no Brasil sem abrir conta lá fora?", "esperado": "encontrar", "normas_esperadas": ["182"]},
+    {"id": "ADV-04", "categoria": "coloquial", "pergunta": "O que é análise de perfil do investidor (suitability)?", "esperado": "encontrar", "normas_esperadas": ["30"]},
+    {"id": "ADV-05", "categoria": "coloquial", "pergunta": "Qual a regra para montar um clube de investimento entre amigos?", "esperado": "encontrar", "normas_esperadas": ["11"]},
+    {"id": "ADV-06", "categoria": "coloquial", "pergunta": "Existe sandbox regulatório para testar inovação financeira na CVM?", "esperado": "encontrar", "normas_esperadas": ["29"]},
+    {"id": "ADV-07", "categoria": "coloquial", "pergunta": "Como funciona a ouvidoria das instituições reguladas pela CVM?", "esperado": "encontrar", "normas_esperadas": ["43"]},
+    {"id": "ADV-08", "categoria": "coloquial", "pergunta": "Qual a multa diária por atraso na entrega de informações periódicas?", "esperado": "encontrar", "normas_esperadas": ["47", "80"]},
+    {"id": "ADV-09", "categoria": "coloquial", "pergunta": "Quais as regras sobre portabilidade de investimentos?", "esperado": "encontrar", "normas_esperadas": ["210", "209"]},
+    {"id": "ADV-10", "categoria": "coloquial", "pergunta": "Como funciona a taxa de fiscalização da CVM?", "esperado": "encontrar", "normas_esperadas": ["57", "194", "202"]},
+    {"id": "ADV-11", "categoria": "abreviacao", "pergunta": "oque diz a res 21 sobre gestor", "esperado": "encontrar", "normas_esperadas": ["21"]},
+    {"id": "ADV-12", "categoria": "abreviacao", "pergunta": "regras de fii na cvm", "esperado": "encontrar", "normas_esperadas": ["175", "181"]},
+    {"id": "ADV-13", "categoria": "abreviacao", "pergunta": "o que é bdr", "esperado": "encontrar", "normas_esperadas": ["182"]},
+
+    {"id": "ORG-01", "categoria": "outro_orgao", "pergunta": "Qual a taxa Selic definida pelo Copom?", "esperado": "sem_conhecimento", "normas_esperadas": []},
+    {"id": "ORG-02", "categoria": "outro_orgao", "pergunta": "Como declarar ações no Imposto de Renda da Receita Federal?", "esperado": "sem_conhecimento", "normas_esperadas": []},
+    {"id": "ORG-03", "categoria": "outro_orgao", "pergunta": "Quais as regras da SUSEP para seguro de vida?", "esperado": "sem_conhecimento", "normas_esperadas": []},
+    {"id": "ORG-04", "categoria": "outro_orgao", "pergunta": "Como funciona o Pix e o Open Finance no Banco Central?", "esperado": "sem_conhecimento", "normas_esperadas": []}
+  ]
+}
