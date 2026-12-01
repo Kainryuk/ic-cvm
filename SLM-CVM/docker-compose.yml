@@ -12,6 +12,11 @@ services:
     volumes:
       - pgdata:/var/lib/postgresql/data
       - ./db/init.sql:/docker-entrypoint-initdb.d/init.sql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U rag_admin -d regulatory_db"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
 
   # Padrão (CPU / genérico — sobe com: docker compose up -d)
   ollama:
@@ -22,6 +27,61 @@ services:
       - "11434:11434"
     volumes:
       - ollama_data:/root/.ollama
+    healthcheck:
+      test: ["CMD", "ollama", "list"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 20s
+
+  consultar_cvm:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: consultar_cvm
+    restart: unless-stopped
+    depends_on:
+      postgres_vector:
+        condition: service_healthy
+      ollama:
+        condition: service_healthy
+    environment:
+      OLLAMA_REAL_HOST: http://ollama:11434
+      PGHOST: postgres_vector
+      PGPORT: "5432"
+      PGDATABASE: regulatory_db
+      PGUSER: rag_admin
+      PGPASSWORD: rag_password
+    command:
+      [
+        "python",
+        "-m",
+        "src.proxy_cvm",
+        "--host",
+        "0.0.0.0",
+        "--port",
+        "11435",
+        "--modelo",
+        "${CVM_MODEL:-qwen2.5:3b}",
+        "--num-gpu",
+        "${CVM_NUM_GPU:-0}",
+        "--num-thread",
+        "${CVM_NUM_THREAD:-4}",
+      ]
+    ports:
+      - "127.0.0.1:${CVM_PROXY_PORT:-11435}:11435"
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request; urllib.request.urlopen('http://127.0.0.1:11435/health', timeout=2)",
+        ]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
 
   # Intel Arc / XPU via IPEX-LLM (Linux nativo com /dev/dri — no Windows/WSL2 use Ollama nativo com OLLAMA_VULKAN=1)
   ollama-intel:

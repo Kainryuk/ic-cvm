@@ -265,6 +265,33 @@ O modelo `qwen2.5:3b` pode substituir o 7b em `criar_modelo_trava.py` com
 
 > **Guias completos:** [`TUTORIAL_EXECUCAO.md`](./TUTORIAL_EXECUCAO.md) · **Gabarito:** [`GABARITO_AVALIACAO.md`](./GABARITO_AVALIACAO.md) · **Relatório de Testes:** [`RELATORIO_CONSOLIDADO_TESTES.md`](./RELATORIO_CONSOLIDADO_TESTES.md)
 
+#### Executar o proxy CVM como serviço Docker
+
+O Ollama continua na porta padrão `11434`; o serviço `consultar_cvm` executa
+`src/proxy_cvm.py` na porta `11435` e encaminha as consultas para o Ollama,
+aplicando automaticamente os filtros e os modos CVM. Execute na raiz `SLM-CVM/`:
+
+```bash
+docker compose up -d postgres_vector ollama consultar_cvm
+docker exec ollama ollama pull qwen2.5:3b
+docker exec ollama ollama pull bge-m3
+curl http://127.0.0.1:11435/health
+```
+
+Consulta de exemplo pelo endpoint Ollama:
+
+```bash
+curl http://127.0.0.1:11435/api/chat \
+  -H "Content-Type: application/json" \
+  -d '{"model":"cvm-resolucoes","messages":[{"role":"user","content":"O que dispõe a Resolução CVM nº 1?"}],"stream":false}'
+```
+
+Para clientes Ollama/OpenAI apontados ao proxy, use `http://127.0.0.1:11435`
+como endereço-base. A porta `11434` permanece disponível para chamadas diretas ao
+Ollama. O proxy escuta somente localmente por padrão; altere `CVM_PROXY_PORT` para
+mudar a porta publicada. O modelo e as opções de CPU/GPU podem ser ajustados pelas
+variáveis `CVM_MODEL`, `CVM_NUM_GPU` e `CVM_NUM_THREAD`.
+
 #### Execução em Linux/macOS ou Codespaces (lote RAG)
 
 Execute na raiz `SLM-CVM/`. Use `qwen2.5:3b` se o modelo 7b não couber nos recursos

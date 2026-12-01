@@ -265,24 +265,27 @@ def garantir_ollama(espera_s: int = 20) -> None:
     try:
         with urllib.request.urlopen(f"{HOST}/api/tags", timeout=2):
             return
-    except Exception:
-        pass
+    except (OSError, urllib.error.URLError):
+        if os.name == "nt":
+            creationflags = (
+                getattr(subprocess, "CREATE_NO_WINDOW", 0)
+                | getattr(subprocess, "DETACHED_PROCESS", 0)
+            )
+            env_serve = {**os.environ, "OLLAMA_HOST": HOST}
+            subprocess.Popen(
+                ["ollama.exe", "serve"],
+                stdout=subprocess.DEVNULL,
+                stderr=subprocess.DEVNULL,
+                env=env_serve,
+                creationflags=creationflags,
+            )
 
-    creationflags = getattr(subprocess, "CREATE_NO_WINDOW", 0) | getattr(subprocess, "DETACHED_PROCESS", 0)
-    env_serve = {**os.environ, "OLLAMA_HOST": HOST}
-    subprocess.Popen(
-        ["ollama.exe", "serve"],
-        stdout=subprocess.DEVNULL,
-        stderr=subprocess.DEVNULL,
-        env=env_serve,
-        creationflags=creationflags,
-    )
     limite = time.time() + espera_s
     while time.time() < limite:
         try:
             with urllib.request.urlopen(f"{HOST}/api/tags", timeout=2):
                 return
-        except Exception:
+        except (OSError, urllib.error.URLError):
             time.sleep(0.5)
     raise RuntimeError(f"Ollama não respondeu em {HOST} após {espera_s}s.")
 
